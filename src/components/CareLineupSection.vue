@@ -35,10 +35,10 @@
         <div class="lineup-split" style="margin-bottom: 24px;">
           <div class="glass-card" style="overflow: hidden;">
             <img
-              src="/images/articel-duo.png"
+              src="/images/articel-water.jpg"
               alt="ARTICEL Recovery Ampoule & Recovery Cream Duo"
               class="lineup-hero-img"
-              style="object-position: center 42%;"
+              style="object-position: center center;"
             />
             <div style="padding: 32px;">
               <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 12px; flex-wrap: wrap;">
