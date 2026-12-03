@@ -125,6 +125,9 @@
         </a>
         <nav class="nav-links" :class="{ open: mobileOpen }">
           <a v-for="item in navItems" :key="item.href" :href="item.href" class="nav-link" @click="mobileOpen = false">{{ item.label }}</a>
+          <a href="./public/members.html" target="_blank" rel="noopener" class="nav-link nav-member-link" title="승인된 멤버 외 접근 제한" @click="mobileOpen = false">
+            🔒 멤버 전용 <span class="nav-member-note">승인된 멤버 외 접근 제한</span>
+          </a>
           <a href="#partner" class="btn btn-primary btn-sm" @click="mobileOpen = false">파트너 도입 문의</a>
         </nav>
         <button class="nav-toggle" type="button" aria-label="메뉴 열기" @click="mobileOpen = !mobileOpen">
