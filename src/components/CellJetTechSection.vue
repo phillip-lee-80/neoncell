@@ -102,16 +102,25 @@
             </div>
             <div class="depth-bars">
               <div class="depth-item">
-                <span>Laser (표피층)</span>
-                <div class="depth-track"><div class="depth-fill laser" style="width: 30%;">0.5mm</div></div>
+                <div class="depth-header">
+                  <span>Laser (표피층)</span>
+                  <strong class="depth-val">0.5mm</strong>
+                </div>
+                <div class="depth-track"><div class="depth-fill laser" style="width: 24%;"></div></div>
               </div>
               <div class="depth-item">
-                <span>RF / 초음파</span>
-                <div class="depth-track"><div class="depth-fill rf" style="width: 58%;">1.5mm</div></div>
+                <div class="depth-header">
+                  <span>RF / 초음파</span>
+                  <strong class="depth-val">1.5mm</strong>
+                </div>
+                <div class="depth-track"><div class="depth-fill rf" style="width: 54%;"></div></div>
               </div>
               <div class="depth-item">
-                <span style="color: var(--neon-cyan); font-weight: 800;">THE CELLJET</span>
-                <div class="depth-track"><div class="depth-fill celljet" style="width: 96%;">3.0mm+ SMAS</div></div>
+                <div class="depth-header">
+                  <span style="color: var(--neon-cyan); font-weight: 800;">THE CELLJET</span>
+                  <strong class="depth-val" style="color: var(--neon-cyan);">3.0mm+ SMAS</strong>
+                </div>
+                <div class="depth-track"><div class="depth-fill celljet" style="width: 96%;"></div></div>
               </div>
             </div>
           </div>
@@ -127,8 +136,8 @@
         </div>
       </div>
 
-      <!-- Comparison Table -->
-      <div class="table-wrap">
+      <!-- Comparison Table (Desktop & Tablet) -->
+      <div class="table-wrap compare-desktop">
         <table class="compare-table">
           <thead>
             <tr>
@@ -147,6 +156,27 @@
             </tr>
           </tbody>
         </table>
+      </div>
+
+      <!-- Comparison Stacked Cards (Mobile, No Horizontal Scroll) -->
+      <div class="compare-mobile-cards">
+        <div v-for="row in cellJetComparison" :key="row.metric" class="glass-card compare-m-card">
+          <div class="compare-m-title">{{ row.metric }}</div>
+          <div class="compare-m-neon">
+            <span class="compare-m-badge">NEON CELL × THE CELLJET</span>
+            <div class="compare-m-neon-val">{{ row.neon }}</div>
+          </div>
+          <div class="compare-m-others">
+            <div class="compare-m-other-row">
+              <span class="compare-m-other-lbl">수술 · 침습</span>
+              <span class="compare-m-other-val">{{ row.surgery }}</span>
+            </div>
+            <div class="compare-m-other-row">
+              <span class="compare-m-other-lbl">에어젯 / HIFU</span>
+              <span class="compare-m-other-val">{{ row.hifu }}</span>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -221,35 +251,42 @@ const estimatedDepth = computed(() => (0.9 + intensity.value * 0.25).toFixed(1))
 .depth-bars {
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 14px;
 }
 
 .depth-item {
-  display: grid;
-  grid-template-columns: 140px 1fr;
-  align-items: center;
-  gap: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.depth-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 10px;
   font-size: 0.94rem;
   color: var(--text-secondary);
 }
 
+.depth-val {
+  font-family: var(--font-mono);
+  font-size: 0.92rem;
+  font-weight: 700;
+  white-space: nowrap;
+  color: var(--text-primary);
+}
+
 .depth-track {
-  height: 28px;
+  height: 14px;
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.06);
+  background: rgba(255, 255, 255, 0.07);
   overflow: hidden;
 }
 
 .depth-fill {
   height: 100%;
   border-radius: 999px;
-  display: flex;
-  align-items: center;
-  justify-content: flex-end;
-  padding-right: 12px;
-  font-family: var(--font-mono);
-  font-size: 0.82rem;
-  font-weight: 800;
 }
 
 .depth-fill.laser {

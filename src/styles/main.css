@@ -743,6 +743,10 @@ img {
   color: var(--neon-cyan);
 }
 
+.compare-mobile-cards {
+  display: none;
+}
+
 /* Care Lineup Tabs */
 .tab-bar {
   display: inline-flex;
@@ -995,6 +999,9 @@ img {
   .ph-scale-bar {
     grid-template-columns: repeat(4, minmax(0, 1fr));
   }
+  .compare-table {
+    min-width: 0;
+  }
 }
 
 /* ==================== MOBILE (<= 640px) ==================== */
@@ -1098,13 +1105,64 @@ img {
     border-radius: 10px;
     text-align: center;
   }
-  .compare-table {
-    min-width: 520px;
+  .compare-desktop {
+    display: none;
   }
-  .compare-table th,
-  .compare-table td {
+  .compare-mobile-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-top: 28px;
+  }
+  .compare-m-card {
+    padding: 18px 16px;
+  }
+  .compare-m-title {
+    font-size: 1.02rem;
+    font-weight: 800;
+    color: var(--text-primary);
+    margin-bottom: 12px;
+  }
+  .compare-m-neon {
     padding: 12px 14px;
-    font-size: 0.85rem;
+    border-radius: 12px;
+    background: rgba(0, 240, 216, 0.09);
+    border: 1px solid rgba(0, 240, 216, 0.35);
+    margin-bottom: 12px;
+  }
+  .compare-m-badge {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    font-weight: 800;
+    color: var(--neon-cyan);
+    display: block;
+    margin-bottom: 4px;
+  }
+  .compare-m-neon-val {
+    font-size: 0.98rem;
+    font-weight: 700;
+    color: #ffffff;
+  }
+  .compare-m-others {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .compare-m-other-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    font-size: 0.88rem;
+  }
+  .compare-m-other-lbl {
+    color: var(--text-muted);
+    font-weight: 600;
+    flex-shrink: 0;
+  }
+  .compare-m-other-val {
+    color: var(--text-secondary);
+    text-align: right;
   }
   .ph-scale-bar {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1116,10 +1174,6 @@ img {
 
 /* ==================== SMALL MOBILE (<= 440px) ==================== */
 @media (max-width: 440px) {
-  .depth-item {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 6px;
-  }
   .st1-stats-strip {
     grid-template-columns: repeat(3, minmax(0, 1fr));
     padding: 16px 10px;

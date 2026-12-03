@@ -38,10 +38,12 @@
     .check-list li { display: flex; gap: 10px; font-size: 0.98rem; color: var(--text-secondary); align-items: flex-start; }
     .check-dot { color: var(--neon-cyan); font-weight: 800; }
     .depth-box { padding: 22px; border-radius: 16px; background: rgba(6,11,20,0.7); border: 1px solid var(--border-subtle); }
-    .depth-bars { display: flex; flex-direction: column; gap: 12px; }
-    .depth-item { display: grid; grid-template-columns: 140px 1fr; align-items: center; gap: 14px; font-size: 0.94rem; color: var(--text-secondary); }
-    .depth-track { height: 28px; border-radius: 999px; background: rgba(255,255,255,0.06); overflow: hidden; }
-    .depth-fill { height: 100%; border-radius: 999px; display: flex; align-items: center; justify-content: flex-end; padding-right: 12px; font-family: var(--font-mono); font-size: 0.82rem; font-weight: 800; }
+    .depth-bars { display: flex; flex-direction: column; gap: 14px; }
+    .depth-item { display: flex; flex-direction: column; gap: 6px; }
+    .depth-header { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; font-size: 0.94rem; color: var(--text-secondary); }
+    .depth-val { font-family: var(--font-mono); font-size: 0.92rem; font-weight: 700; white-space: nowrap; color: var(--text-primary); }
+    .depth-track { height: 14px; border-radius: 999px; background: rgba(255,255,255,0.07); overflow: hidden; }
+    .depth-fill { height: 100%; border-radius: 999px; }
     .depth-fill.laser { background: rgba(148,179,214,0.32); color: #f1f5f9; }
     .depth-fill.rf { background: rgba(123,97,255,0.6); color: #fff; }
     .depth-fill.celljet { background: linear-gradient(90deg, var(--neon-cyan), var(--neon-violet)); color: #041017; }
@@ -299,9 +301,18 @@
               <div class="depth-box">
                 <div style="font-family:var(--font-mono);font-size:0.82rem;font-weight:700;color:var(--text-secondary);margin-bottom:14px;">PENETRATION DEPTH (표피 → 진피 → SMAS 3.0mm+)</div>
                 <div class="depth-bars">
-                  <div class="depth-item"><span>Laser (표피층)</span><div class="depth-track"><div class="depth-fill laser" style="width:30%;">0.5mm</div></div></div>
-                  <div class="depth-item"><span>RF / 초음파</span><div class="depth-track"><div class="depth-fill rf" style="width:58%;">1.5mm</div></div></div>
-                  <div class="depth-item"><span style="color:var(--neon-cyan);font-weight:800;">THE CELLJET</span><div class="depth-track"><div class="depth-fill celljet" style="width:96%;">3.0mm+ SMAS</div></div></div>
+                  <div class="depth-item">
+                    <div class="depth-header"><span>Laser (표피층)</span><strong class="depth-val">0.5mm</strong></div>
+                    <div class="depth-track"><div class="depth-fill laser" style="width:24%;"></div></div>
+                  </div>
+                  <div class="depth-item">
+                    <div class="depth-header"><span>RF / 초음파</span><strong class="depth-val">1.5mm</strong></div>
+                    <div class="depth-track"><div class="depth-fill rf" style="width:54%;"></div></div>
+                  </div>
+                  <div class="depth-item">
+                    <div class="depth-header"><span style="color:var(--neon-cyan);font-weight:800;">THE CELLJET</span><strong class="depth-val" style="color:var(--neon-cyan);">3.0mm+ SMAS</strong></div>
+                    <div class="depth-track"><div class="depth-fill celljet" style="width:96%;"></div></div>
+                  </div>
                 </div>
               </div>
             </div>
@@ -313,7 +324,7 @@
               <p style="font-size:0.96rem;color:var(--text-secondary);line-height:1.68;">{{ f.desc }}</p>
             </div>
           </div>
-          <div class="table-wrap">
+          <div class="table-wrap compare-desktop">
             <table class="compare-table">
               <thead><tr><th>구분</th><th>수술 · 침습 시술</th><th>기존 에어젯 / HIFU</th><th class="col-neon">NEON CELL × THE CELLJET</th></tr></thead>
               <tbody>
@@ -325,6 +336,19 @@
                 </tr>
               </tbody>
             </table>
+          </div>
+          <div class="compare-mobile-cards">
+            <div v-for="row in cellJetComparison" :key="row.metric" class="glass-card compare-m-card">
+              <div class="compare-m-title">{{ row.metric }}</div>
+              <div class="compare-m-neon">
+                <span class="compare-m-badge">NEON CELL × THE CELLJET</span>
+                <div class="compare-m-neon-val">{{ row.neon }}</div>
+              </div>
+              <div class="compare-m-others">
+                <div class="compare-m-other-row"><span class="compare-m-other-lbl">수술 · 침습</span><span class="compare-m-other-val">{{ row.surgery }}</span></div>
+                <div class="compare-m-other-row"><span class="compare-m-other-lbl">에어젯 / HIFU</span><span class="compare-m-other-val">{{ row.hifu }}</span></div>
+              </div>
+            </div>
           </div>
         </div>
       </section>
