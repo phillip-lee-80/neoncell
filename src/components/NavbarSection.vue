@@ -23,7 +23,7 @@
           title="승인된 멤버 외 접근 제한"
           @click="mobileOpen = false"
         >
-          🔒 멤버 전용 <span class="nav-member-note">승인된 멤버 외 접근 제한</span>
+          🔒 메디컬 솔루션 <span class="nav-member-note">승인된 멤버 외 접근 제한</span>
         </a>
         <a href="#partner" class="btn btn-primary btn-sm" @click="mobileOpen = false">
           파트너 도입 문의
