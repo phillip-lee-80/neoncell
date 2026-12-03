@@ -6,7 +6,7 @@
           <NeonCellLogo variant="dark" :size="40" />
           <p style="font-size: 0.88rem; color: var(--text-muted); margin-top: 16px; max-width: 340px; line-height: 1.7;">
             NEON CELL은 세포배양 원천기술 기반 재생의료 기업 주식회사 에스티원(ST1)이 선보이는
-            차세대 비침습 재생 바이오 통합 브랜드입니다.
+            차세대 재생 바이오 통합 브랜드입니다.
           </p>
         </div>
 

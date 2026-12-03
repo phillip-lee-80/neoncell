@@ -14,7 +14,7 @@ export const heroMetrics = [
   {
     value: '3.0',
     unit: 'mm+',
-    label: '무바늘 비침습 정밀 침투',
+    label: '무바늘 정밀 침투',
     sub: '진피·SMAS층 통증/다운타임 Zero'
   },
   {
@@ -36,7 +36,7 @@ export const brandColors = [
     name: 'Neon Bio-Cyan',
     role: 'Primary Brand Accent',
     hex: '#00F0D8',
-    desc: '고순도 와튼젤리 엑소좀의 생명력과 비침습 에어젯의 청정 전달력을 상징'
+    desc: '고순도 와튼젤리 엑소좀의 생명력과 에어젯의 청정 전달력을 상징'
   },
   {
     name: 'Cellular Violet',
@@ -222,7 +222,7 @@ export const cellJetComparison = [
   { metric: '효과 발현', surgery: '시술 2주 후', hifu: '시술 1개월 후', neon: '시술 직후 즉각 확인' },
   { metric: '통증 수준', surgery: '●●●●● (매우 높음)', hifu: '●●●○○ (중간)', neon: '●○○○○ (통증 거의 없음)' },
   { metric: '시술 시간', surgery: '부위별 장시간 소요', hifu: '약 20~30분', neon: '부위당 5분 이내' },
-  { metric: '부작용 / 회복', surgery: '붓기·멍·흉터 가능', hifu: '색소침착·화상 가능성', neon: '비침습 · 다운타임 없이 즉시 일상복귀' }
+  { metric: '부작용 / 회복', surgery: '붓기·멍·흉터 가능', hifu: '색소침착·화상 가능성', neon: '다운타임 없이 즉시 일상복귀' }
 ]
 
 export const articelProducts = [
@@ -351,7 +351,7 @@ export const partnerSteps = [
   {
     num: '02',
     title: '2차 NEON CELL 재생 프로토콜',
-    desc: '진단 결과에 맞춰 와튼젤리 고순도 엑소좀, 무바늘 더셀젯, 더마핑크 멜라닌케어, 위너스템셀 등 고부가가치 맞춤형 비침습 솔루션을 적용합니다.'
+    desc: '진단 결과에 맞춰 와튼젤리 고순도 엑소좀, 무바늘 더셀젯, 더마핑크 멜라닌케어, 위너스템셀 등 고부가가치 맞춤형 솔루션을 적용합니다.'
   },
   {
     num: '03',
