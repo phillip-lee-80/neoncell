@@ -45,6 +45,7 @@ const navItems = [
   { label: '엑소좀 사이언스', href: '#science' },
   { label: '더셀젯 기술', href: '#tech' },
   { label: '케어 라인업', href: '#solutions' },
+  { label: '뇌파진단 32FX', href: '#qeeg' },
   { label: 'ST1 파트너십', href: '#partner' }
 ]
 

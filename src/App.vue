@@ -7,6 +7,7 @@
       <ExosomeScienceSection />
       <CellJetTechSection />
       <CareLineupSection />
+      <QeegBrainSection />
       <PartnerEcosystemSection @notify="showToast" />
     </main>
     <FooterSection />
@@ -27,6 +28,7 @@ import BrandIdentitySection from './components/BrandIdentitySection.vue'
 import ExosomeScienceSection from './components/ExosomeScienceSection.vue'
 import CellJetTechSection from './components/CellJetTechSection.vue'
 import CareLineupSection from './components/CareLineupSection.vue'
+import QeegBrainSection from './components/QeegBrainSection.vue'
 import PartnerEcosystemSection from './components/PartnerEcosystemSection.vue'
 import FooterSection from './components/FooterSection.vue'
 
