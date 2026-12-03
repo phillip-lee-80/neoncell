@@ -37,7 +37,8 @@
             <img
               src="/images/articel-duo.png"
               alt="ARTICEL Recovery Ampoule & Recovery Cream Duo"
-              style="width: 100%; height: 390px; object-fit: cover; object-position: center 42%;"
+              class="lineup-hero-img"
+              style="object-position: center 42%;"
             />
             <div style="padding: 32px;">
               <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 12px; flex-wrap: wrap;">
@@ -102,7 +103,7 @@
       <div v-if="activeTab === 'dermapink'">
         <div class="lineup-split">
           <div class="glass-card" style="overflow: hidden;">
-            <img src="/images/dermapink-kit.jpg" alt="DermaPink Ampoule & Cream Kit" style="width: 100%; height: 360px; object-fit: cover;" />
+            <img src="/images/dermapink-kit.jpg" alt="DermaPink Ampoule & Cream Kit" class="lineup-hero-img" />
             <div style="padding: 32px;">
               <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 10px;">
                 <span class="rose-badge">단 3일 생기 변화</span>
@@ -142,7 +143,7 @@
               </div>
             </div>
 
-            <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px;">
+            <div class="derma-products-grid">
               <div v-for="p in dermaPinkProducts" :key="p.name" class="glass-card" style="padding: 24px;">
                 <div style="font-family: var(--font-display); font-weight: 800; font-size: 1.2rem; color: var(--neon-cyan);">
                   {{ p.name }}
@@ -160,7 +161,7 @@
 
       <!-- TAB 2: Winer Stem Cell & Lacto W -->
       <div v-if="activeTab === 'winer'">
-        <div class="glass-card" style="padding: 38px; margin-bottom: 24px;">
+        <div class="glass-card card-pad" style="margin-bottom: 24px;">
           <div style="display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 18px; margin-bottom: 30px;">
             <div>
               <div style="font-family: var(--font-mono); font-size: 0.82rem; color: var(--neon-rose); letter-spacing: 0.14em;">
@@ -379,9 +380,9 @@ const tabs = [
   font-weight: 800;
 }
 
-@media (max-width: 768px) {
+@media (max-width: 640px) {
   .two-col-benefits {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 </style>

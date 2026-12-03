@@ -48,7 +48,7 @@
         </div>
 
         <!-- Right: Interactive Consultation Form -->
-        <div class="glass-card" style="padding: 36px;">
+        <div class="glass-card card-pad">
           <div style="font-family: var(--font-mono); font-size: 0.82rem; color: var(--neon-cyan); letter-spacing: 0.14em;">
             PARTNERSHIP &amp; DEMO REQUEST
           </div>

@@ -76,10 +76,10 @@
         </div>
 
         <!-- Right Column: Device Visual + Depth & Benefits -->
-        <div class="glass-card" style="padding: 34px; display: flex; flex-direction: column; justify-content: space-between; gap: 24px;">
-          <div style="display: grid; grid-template-columns: 0.92fr 1.08fr; gap: 22px; align-items: center;">
+        <div class="glass-card" style="padding: 28px; display: flex; flex-direction: column; justify-content: space-between; gap: 24px;">
+          <div class="device-benefit-grid">
             <div style="border-radius: 18px; overflow: hidden; border: 1px solid var(--border-subtle); background: #0b1829;">
-              <img src="/images/celljet-device.png" alt="THE CELLJET Needle-Free Injector" style="width: 100%; height: 260px; object-fit: cover; object-position: top;" />
+              <img src="/images/celljet-device.png" alt="THE CELLJET Needle-Free Injector" style="width: 100%; height: 250px; object-fit: cover; object-position: top;" />
             </div>
             <div>
               <div style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--neon-cyan); letter-spacing: 0.12em;">

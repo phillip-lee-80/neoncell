@@ -146,12 +146,14 @@ const subColor = computed(() => {
   align-items: center;
   gap: 12px;
   user-select: none;
+  max-width: 100%;
 }
 
 .nc-wordmark-wrap {
   display: flex;
   flex-direction: column;
   line-height: 1.05;
+  min-width: 0;
 }
 
 .nc-wordmark {
@@ -173,5 +175,23 @@ const subColor = computed(() => {
   font-weight: 600;
   letter-spacing: 0.2em;
   margin-top: 3px;
+}
+
+@media (max-width: 480px) {
+  .nc-logo {
+    gap: 8px;
+  }
+  .nc-logo svg {
+    max-width: 46px;
+    max-height: 46px;
+  }
+  .nc-wordmark {
+    letter-spacing: 0.08em;
+    font-size: 1.2rem !important;
+  }
+  .nc-sub {
+    letter-spacing: 0.1em;
+    font-size: 8px;
+  }
 }
 </style>

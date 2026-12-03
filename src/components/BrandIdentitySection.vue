@@ -49,7 +49,7 @@
             </div>
           </div>
 
-          <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px;">
+          <div class="bi-anatomy-grid">
             <div class="bi-anatomy-item">
               <div class="bi-anatomy-num">01</div>
               <div class="bi-anatomy-title">Hexagonal Matrix</div>
@@ -74,27 +74,27 @@
             <div style="font-family: var(--font-mono); font-size: 0.82rem; color: var(--neon-cyan); letter-spacing: 0.14em;">
               TYPOGRAPHY &amp; VOICE
             </div>
-            <h3 style="font-size: 1.4rem; margin-top: 4px;">서체 시스템 &amp; 브랜드 슬로건</h3>
+            <h3 style="font-size: 1.35rem; margin-top: 4px;">서체 시스템 &amp; 브랜드 슬로건</h3>
           </div>
 
           <div class="type-specimen">
             <div class="type-row">
               <div class="type-meta">DISPLAY / WORDMARK</div>
-              <div style="font-family: var(--font-display); font-weight: 800; font-size: 1.95rem; letter-spacing: 0.08em;">
+              <div style="font-family: var(--font-display); font-weight: 800; font-size: clamp(1.35rem, 3vw, 1.95rem); letter-spacing: 0.06em;">
                 Outfit · NEON CELL
               </div>
             </div>
 
             <div class="type-row">
               <div class="type-meta">KOREAN EDITORIAL</div>
-              <div style="font-family: var(--font-body); font-weight: 700; font-size: 1.38rem;">
+              <div style="font-family: var(--font-body); font-weight: 700; font-size: clamp(1.1rem, 2.2vw, 1.38rem);">
                 Pretendard · 통증 없이 세포를 깨우다
               </div>
             </div>
 
             <div class="type-row">
               <div class="type-meta">CLINICAL TELEMETRY</div>
-              <div style="font-family: var(--font-mono); font-weight: 700; font-size: 1.2rem; color: var(--neon-cyan);">
+              <div style="font-family: var(--font-mono); font-weight: 700; font-size: clamp(0.92rem, 1.8vw, 1.2rem); color: var(--neon-cyan); word-break: break-all;">
                 5.84e+08 · 115.8nm · 630nm · pH 4.3
               </div>
             </div>
