@@ -125,7 +125,7 @@ onUnmounted(stopTimer)
 
 <style scoped>
 .banner-slider-section {
-  padding-top: 74px;
+  padding-top: 76px;
   background: #060b14;
   border-bottom: 1px solid var(--border-subtle);
 }
@@ -134,7 +134,7 @@ onUnmounted(stopTimer)
   position: relative;
   width: 100%;
   aspect-ratio: 3 / 1;
-  min-height: 360px;
+  min-height: 380px;
   max-height: 580px;
   overflow: hidden;
   background: #060b14;
@@ -178,7 +178,7 @@ onUnmounted(stopTimer)
 
 .banner-copy {
   max-width: 560px;
-  padding-right: 16px;
+  padding: 12px 16px 34px 0;
 }
 
 .banner-eyebrow {
