@@ -333,7 +333,7 @@ export const expansionPrograms = [
   {
     category: '병·의원 진단 연계 (수가/실손)',
     icon: '◈',
-    items: ['뉴런플렉스 / QEEG-32FX 뇌파검사 (8·16·24ch)', 'PRP 신의료기술 (실손 연계)', '3D 바디스캐너 인체종합보고서', '코로나이저 심혈관 정밀검사', '헤마퓨어 광양자 혈액정화 시스템']
+    items: ['뉴로브레인 뇌파분석 · 뉴로피드백 시스템', '다이나믹 밸런스 자동평형검사 (FX731 요양급여)', 'PRP 신의료기술 (실손 연계)', '3D 바디스캐너 인체종합보고서', '헤마퓨어 광양자 혈액정화 시스템']
   },
   {
     category: '와튼젤리 & 차세대 파이프라인',
@@ -342,137 +342,81 @@ export const expansionPrograms = [
   }
 ]
 
-export const qeegWorkflowTabs = {
-  awake: {
-    id: 'awake',
-    code: 'STEP 01',
-    label: '각성 뇌파 (Awake)',
-    title: '간편한 캡(Cap) 방식 · 3분 약식 측정 & 실시간 잡음 제거',
-    desc: '개별 센서 부착 없이 전용 QEEG Cap으로 10~50kΩ 임피던스를 실시간 확인한 뒤 측정합니다. 개안/폐안(Eyes Open/Closed) 알파파 억제 평가와 AI 자동 잡음 제거로 깨끗한 Raw EEG 데이터를 확보합니다.',
-    points: ['전용 QEEG Cap 적용 (개별 센서 방식도 지원)', '실시간 AI 잡음 제거 (움직임·근전도·눈깜빡임)', '약식 측정 기능으로 3분 내 신속 검사 가능', '실시간 2D/3D 브레인 맵핑 및 데이터 신뢰지수(Good Data Ratio) 제공']
-  },
-  ps: {
-    id: 'ps',
-    code: 'STEP 02',
-    label: '광자극 검사 (PS)',
-    title: '환자 맞춤형 시퀀스 · 보험수가 필수 광자극(Photic Stimulation)',
-    desc: '2Hz~22Hz 등 개별 환자 상태에 최적화된 주파수 시퀀스를 자유롭게 설정할 수 있으며, 광자극 ON/OFF 상태 표시와 알파 방추파(Spindle) 반응 패턴을 정밀 분석합니다.',
-    points: ['개별 환자 맞춤형 광자극 주파수·시간 시퀀스 설정', '건강보험 요양급여 청구 필수 요건 충족', '광자극 가이드 및 반응 파형 실시간 시각화', '간질·두통·광과민성 신경 반응 정밀 평가']
-  },
-  hv: {
-    id: 'hv',
-    code: 'STEP 03',
-    label: '과호흡 검사 (HV)',
-    title: '과호흡(Hyperventilation) 가이드 & 대뇌 피질 반응 평가',
-    desc: '일반호흡과 과호흡 상태를 직관적으로 표시하고 검사 가이드를 제공하여, 광자극 검사와 함께 건강보험 급여 적용을 위한 필수 프로토콜을 32FX 한 대로 원스톱 완료합니다.',
-    points: ['일반호흡 / 과호흡 상태 실시간 마킹 및 가이드', '광자극 + 과호흡 원스톱 진행으로 보험 삭감 예방', 'Monopolar / Bipolar 다양한 커스텀 몽타주 지원', '뇌혈류 변화에 따른 서파 출현 및 이상 패턴 포착']
-  },
-  ai: {
-    id: 'ai',
-    code: 'STEP 04',
-    label: 'AI 정량 리포트',
-    title: '연령별 표준맵 비교 · 딥러닝 AI 요약 리포트 & 실시간 AI 채팅',
-    desc: '연령별 정상 표준맵(Reference Map)과 환자맵(Patient Map)을 원클릭 비교하고, PDR·Coherence·Reactivity·AP Gradient 등 핵심 지표에 대한 AI 임상 요약 리포트와 치료 전후 비교를 제공합니다.',
-    points: ['2D/3D Brain Map · LORETA MRI 템플릿 · BEAM 리포트', 'AI 분석 리포트(임상 요약) 및 AI 실시간 질의응답 채팅', '원클릭 치료 전/후 경과 비교 및 온라인 결과 확인', '국제 표준 EDF 포맷 지원 (NeuroGuide · eLORETA 완벽 호환)']
-  }
-}
+export const neuroBrainStats = [
+  { stat: '95%', title: '원신호 대비 정확성', desc: 'One Chip 기술 하모닉 노이즈 최소화 · 115,200bps 전송' },
+  { stat: '0.5초', title: '초고속 피드백', desc: '이동평균법 역치 자동 조절 · 훈련 오류 제로화' },
+  { stat: '25+편', title: '학술·학위 논문 검증', desc: 'SCI급(Brain Sciences 2021) 포함 국내외 연구 입증' },
+  { stat: '2분', title: '즉시 보고서 생성', desc: 'BFAR·BLEA 2P/12P 자동 분석 & AI 서술형 리포트' }
+]
 
-export const qeegHealthIndices = [
+export const neuroBrainDevices = [
   {
-    code: 'INDEX 01',
-    title: '주의력 · 집행기능 지수',
-    en: 'Attention / Executive',
-    desc: '집중력 유지, 계획 수립 및 과제 수행 등 전두엽 실행·통제 능력을 정량 평가합니다.',
-    tags: ['ADHD', '학습장애', 'Peak Performance']
+    code: 'DEVICE 01',
+    title: '2채널 블루투스 헤드밴드',
+    tag: '전전두엽 측정 · 훈련',
+    desc: '무선 블루투스 방식으로 유선 흔들림 잡파를 최소화하고, 전전두엽 뇌파 측정과 뉴로피드백 훈련을 간편하게 수행합니다.'
   },
   {
-    code: 'INDEX 02',
-    title: '감정조절 · 정서안정 지수',
-    en: 'Emotion Regulation',
-    desc: 'ACC 비율 및 감정 조절 관련 뇌 영역의 기능적 균형과 정서 안정도를 분석합니다.',
-    tags: ['우울증', '불안·강박', 'PTSD·스트레스']
+    code: 'DEVICE 02',
+    title: '2채널 전문가용 측정기',
+    tag: '10-20 국제표준 전극',
+    desc: '국제표준 10-20 전극배치법에 따라 뇌 전체 부위의 뇌파를 정밀 측정·분석하고 맞춤형 훈련을 제공합니다.'
   },
   {
-    code: 'INDEX 03',
-    title: '뇌 노화 · 발달 유지 지수',
-    en: 'Brain Aging & Reserve',
-    desc: '연령별 표준 DB 대비 현재 뇌 노화 속도와 인지 기능 유지 수준을 종합 평가합니다.',
-    tags: ['치매 조기경향', '경도인지장애', '뇌 노화']
+    code: 'DEVICE 03',
+    title: '뉴로옵티마 (Neuroptima)',
+    tag: 'PC 없는 단독 훈련 · 특허출원',
+    desc: '컴퓨터 없이 헤드밴드 자체만으로 5가지 모드(Alpha·SMR·Beta·Othmer·Balance) 청각 피드백 훈련이 가능합니다.'
   },
   {
-    code: 'INDEX 04',
-    title: '각성 · 수면 밸런스 지수',
-    en: 'Arousal / Sleep Balance',
-    desc: '낮 동안의 적정 각성(SEF-90)과 밤의 안정적 수면 리듬 균형을 평가합니다.',
-    tags: ['수면장애', '만성피로', '과각성·저각성']
-  },
-  {
-    code: 'INDEX 05',
-    title: '스트레스 · 통증 저항 지수',
-    en: 'Stress-Pain Vulnerability',
-    desc: '스트레스 자극 민감도와 만성·신경성 통증에 대한 대뇌 저항력을 분석합니다.',
-    tags: ['만성통증', '편두통·두통', '어지럼증']
-  },
-  {
-    code: 'INDEX 06',
-    title: '종합 뇌 웰니스 지수',
-    en: 'Brain Wellness Index',
-    desc: '전반적인 두뇌 건강 점수(100점 만점)와 뇌파 품질지수로 예방·항노화 관리를 설계합니다.',
-    tags: ['두뇌건강점수', '질병 예방', '항노화 연계']
+    code: 'DEVICE 04',
+    title: '뇌파 제어 완구 & NeuroBOT',
+    tag: '특허등록 · AI 코칭 로드맵',
+    desc: '뇌파로 제어하는 자동차·기차·로봇(특허 제10-1857175호)과 실시간 움직임·잡파를 코칭하는 NeuroBOT AI 시스템으로 확장합니다.'
   }
 ]
 
-export const qeegInsuranceTable = [
+export const neuroBrainReports = [
   {
-    category: '나-614가(2)',
-    code: 'FA141010',
-    desc: '각성뇌파 디지털 18채널 이상 (성인)',
-    clinic: '153,280원',
-    hospital: '132,970원',
-    koreanMed: '161,790원',
-    highlight: true
+    badge: 'BFAR · 일반/성인',
+    title: '뇌 기능 분석 보고서 (12P / 2P)',
+    items: ['3D 뇌파 그래프 & Power Spectrum', '인지기능 · 기본 뇌 활용능력 · 주의력 · 집중력', '좌우뇌 균형 · 뇌 안정도 · 정서/행동 성향', '수면문제 · 산만도 · 정신/육체적 스트레스 점수화']
   },
   {
-    category: '나-614가(2)',
-    code: 'FA141610',
-    desc: '각성뇌파 디지털 18채널 이상 (6세 미만 50% 가산)',
-    clinic: '204,370원',
-    hospital: '177,300원',
-    koreanMed: '215,720원',
-    highlight: true
-  },
-  {
-    category: '나-614',
-    code: 'F6141010',
-    desc: '각성뇌파 디지털 18채널 미만 (성인)',
-    clinic: '105,240원',
-    hospital: '91,300원',
-    koreanMed: '111,080원',
-    highlight: false
-  },
-  {
-    category: '나-614',
-    code: 'F6141610',
-    desc: '각성뇌파 디지털 18채널 미만 (6세 미만 50% 가산)',
-    clinic: '140,320원',
-    hospital: '121,730원',
-    koreanMed: '148,110원',
-    highlight: false
+    badge: 'BLEA · 학생/학원',
+    title: '뇌 기반 학습효율 분석 보고서',
+    items: ['2분 BWM 개폐안 검사로 즉시 출력 (한·영·중)', '학습 동기 · 기본 학습능력 · 학습 방해요인 진단', 'AI 자동 해석 서술형 보고서 및 개선 우선순위 제시', '입학 상담·정기 추적·학부모 피드백 활용']
   }
 ]
 
-export const qeegSpecs = [
-  { stat: '8~32 ch', title: '유연한 멀티 채널 구성', desc: '8·16·24·32ch 디지털 EEG + EOG·ECG·EMG 3보조채널 지원' },
-  { stat: '24-bit', title: '초정밀 저잡음 계측', desc: '내부잡음 <0.2μVrms · CMRR >100dB · 최대 2,000 SPS/ch' },
-  { stat: '2 min', title: '자동 보정기 무상 제공', desc: '국내 유일 자동 캘리브레이터 기본 제공으로 초기 정확도 영구 유지' },
-  { stat: '79.8%', title: '딥러닝 AI 임상 검증', desc: '동국대·서강대 AI 공동연구(592명 ADHD) 및 서울대병원 신경과 임상협약' }
+export const neuroBrainTargets = [
+  { target: '학원 · 교육기관', need: '주의력·집중력 향상, 학습동기 진단', usage: '입학 상담, BLEA 정기 진단, 맞춤형 훈련' },
+  { target: '아동발달 · 심리상담소', need: 'ADHD·정서·행동 비약물 솔루션', usage: '뇌파 평가 + 감각-운동(S-M) 기능성 게임 10종' },
+  { target: '고령자 복지 · 치매센터', need: '인지기능 저하 및 치매 예방', usage: '성인·노인 BFAR 보고서 + 인지 뉴로피드백' },
+  { target: '건기식 · 약국 · B2C', need: '섭취 전후 효과 검증 및 홈케어', usage: '2P 뇌파 비교 보고서, 모바일 Top Brain Club' }
+]
+
+export const dynamicBalanceModes = [
+  { mode: 'Mode 1', title: '바로 선 자세', desc: '양발이 바닥에 닿은 기본 자세에서 체중심(COP) 분포와 미세 흔들림을 측정합니다.' },
+  { mode: 'Mode 2', title: '옆 굽힘 자세', desc: '상체를 좌우로 기울이는 동작 중 체중심 변화를 측정해 좌우 비대칭성을 분석합니다.' },
+  { mode: 'Mode 3', title: '앞뒤 굽힘 자세', desc: '상체를 앞뒤로 기울이는 동작 중 전후 방향 균형 제어 특성을 정밀 평가합니다.' },
+  { mode: 'Mode 4', title: '쪼그려 앉고 일어서기', desc: '고관절·무릎·발목의 굽힘과 폄 동작에서 발생하는 균형 불안정성을 확인합니다.' },
+  { mode: 'Mode 5', title: '한 발 서기 자세', desc: '한발 지지 상태의 체중심 변화를 양발 지지와 비교해 취약 방향을 도출합니다.' }
+]
+
+export const dynamicBalanceProtocols = [
+  { step: '01', name: '눈 뜨고 30초 검사', target: '기본평형 능력', senses: '시각 · 전정감각 · 고유수용성' },
+  { step: '02', name: '눈 감고 30초 검사', target: '체성감각 능력', senses: '전정감각 · 고유수용성' },
+  { step: '03', name: '폼패드, 눈 뜨고 30초', target: '시각 및 전정기관', senses: '시각 · 전정감각' },
+  { step: '04', name: '폼패드, 눈 감고 30초', target: '전정기관 단독 능력', senses: '전정감각 집중 평가' },
+  { step: '05', name: '균형 5-Mode 검사', target: '기능적 동작 균형', senses: '압력중심(COP) · 체형 분석' }
 ]
 
 export const partnerSteps = [
   {
     num: '01',
     title: '1차 정밀 진단 & 원내 유입',
-    desc: '뇌파검사(QEEG), 경동맥 초음파, 골밀도, 3D 바디스캐너 등 기존 보유 장비 및 급여·실손 연계 항목으로 환자 1차 정밀 데이터를 확보합니다.'
+    desc: '뉴로브레인 뇌파분석, 다이나믹 밸런스(FX731 자동평형검사), 3D 바디스캐너 등 급여·비급여 연계 장비로 환자 1차 정밀 데이터를 확보합니다.'
   },
   {
     num: '02',

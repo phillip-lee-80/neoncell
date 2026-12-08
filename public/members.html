@@ -202,13 +202,13 @@
 
     .tab-bar {
       display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 8px;
       padding: 8px;
       border-radius: 18px;
       background: rgba(255, 255, 255, 0.04);
       border: 1px solid var(--border-subtle);
-      max-width: 820px;
+      max-width: 620px;
       margin: 0 auto 40px;
     }
     .tab-btn {
@@ -356,15 +356,16 @@
           <span class="chip">ST1 × NEON CELL · AUTHORIZED MEMBERS ONLY</span>
           <h1 class="portal-title">메디컬 솔루션 <span class="gradient-text">프리미엄 라인업 브리핑</span></h1>
           <p style="color:var(--text-secondary);max-width:720px;margin:0 auto;">
-            자가혈 미토콘드리아 <strong>MitoTov SR·JR</strong>, 요양급여 자동평형검사 <strong>다이나믹 밸런스</strong>,
-            그리고 <strong>ST1 VIP 항노화·한방 특화 프로그램</strong> 및 패키지 안내 자료입니다.
+            자가혈 미토콘드리아 <strong>MitoTov SR·JR</strong>과
+            <strong>ST1 VIP 항노화·한방 특화 프로그램</strong> 및 패키지 안내 자료입니다.
+            <br />
+            <span style="font-size:0.86rem;color:var(--text-muted);">(다이나믹 밸런스는 메인 사이트 DEVICE &gt; 다이나믹 밸런스 페이지로 이동되었습니다.)</span>
           </p>
         </section>
 
-        <!-- 3 Category Tabs -->
+        <!-- 2 Category Tabs -->
         <div class="tab-bar">
           <button type="button" class="tab-btn" :class="{ active: activeTab === 'mitotov' }" @click="activeTab = 'mitotov'">MitoTov SR · JR</button>
-          <button type="button" class="tab-btn" :class="{ active: activeTab === 'balance' }" @click="activeTab = 'balance'">다이나믹 밸런스 (급여)</button>
           <button type="button" class="tab-btn" :class="{ active: activeTab === 'vip' }" @click="activeTab = 'vip'">ST1 VIP 항노화 · 가격표</button>
         </div>
 
@@ -441,65 +442,7 @@
           </div>
         </div>
 
-        <!-- ==================== TAB 2: DYNAMIC BALANCE ==================== -->
-        <div v-if="activeTab === 'balance'">
-          <div class="glass-card section-block">
-            <div class="mono-tag">COMPUTERIZED STABILOMETRY · 요양급여 대상 확인 (2026.8.12)</div>
-            <h2 style="font-size:1.65rem;margin:6px 0 10px;">다이나믹 밸런스 — <span class="gradient-text">자동평형검사(FX731) &amp; 정적·동적 균형 분석</span></h2>
-            <p style="color:var(--text-secondary);margin-bottom:20px;">
-              m-CTSIB 검사를 자동화해 전정기능을 평가하고, 5가지 측정 모드(정적 1종·동적 4종)로 동작 중 체중심(COP) 변화를 정밀 분석하는 <strong>행위요양급여 확인 의료기기</strong>입니다.
-            </p>
-            <div class="chip-row" style="margin-bottom:22px;">
-              <span class="chip">요양급여 코드 FX731 (접수번호 W2601193)</span>
-              <span class="chip">의료기기 1등급 (제신 25-260호)</span>
-              <span class="chip violet">GS인증 1등급 · KC인증 · 국내특허</span>
-              <span class="chip gold">대상: 이석증 · 전정신경염 · 메니에르병 · 어지럼증</span>
-            </div>
-            <div class="grid-4">
-              <div class="sub-box"><div class="stat-xl">5 Mode</div><div style="font-weight:700;margin-top:4px;">정적 1종 · 동적 4종</div><div style="font-size:0.84rem;color:var(--text-muted);">양발·한발 지지 결과 비교</div></div>
-              <div class="sub-box"><div class="stat-xl">FX731</div><div style="font-weight:700;margin-top:4px;">행위요양급여 확인</div><div style="font-size:0.84rem;color:var(--text-muted);">이비인후과·신경과·재활의학과</div></div>
-              <div class="sub-box"><div class="stat-xl">4.4 kg</div><div style="font-weight:700;margin-top:4px;">DB-5M-24001 초경량</div><div style="font-size:0.84rem;color:var(--text-muted);">557×436×33mm · 충전식 배터리</div></div>
-              <div class="sub-box"><div class="stat-xl">PDF</div><div style="font-weight:700;margin-top:4px;">상세 리포트 &amp; 게임</div><div style="font-size:0.84rem;color:var(--text-muted);">화면 조회·PDF 저장·출력·타겟게임</div></div>
-            </div>
-          </div>
-
-          <div class="grid-2 section-block">
-            <div class="glass-card">
-              <div class="mono-tag">5 MEASUREMENT MODES</div>
-              <h3 style="font-size:1.3rem;margin:6px 0 16px;">기능적 동작 5가지 측정 모드</h3>
-              <ul class="bullet">
-                <li><strong>Mode 1 바로 선 자세</strong> — 양발 지지 기본 자세에서 체중심 분포·변화 측정</li>
-                <li><strong>Mode 2 옆 굽힘 자세</strong> — 상체 좌우 기울임 시 좌우 방향 비대칭 성능 확인</li>
-                <li><strong>Mode 3 앞뒤 굽힘 자세</strong> — 상체 전후 기울임 시 전후 방향 균형 특성 확인</li>
-                <li><strong>Mode 4 쪼그려 앉고 일어서기</strong> — 고관절·무릎·발목 굽힘/폄 균형 불안정성 확인</li>
-                <li><strong>Mode 5 한 발 서기 자세</strong> — 한발 지지 체중심 변화 및 취약 방향 도출</li>
-              </ul>
-            </div>
-            <div class="glass-card">
-              <div class="mono-tag">m-CTSIB PROTOCOL (FX731)</div>
-              <h3 style="font-size:1.3rem;margin:6px 0 16px;">자동평형검사 5단계 프로토콜</h3>
-              <ul class="bullet">
-                <li><strong>1단계 눈 뜨고 30초</strong> — 시각 · 전정감각 · 고유수용성 감각 (기본평형)</li>
-                <li><strong>2단계 눈 감고 30초</strong> — 전정감각 · 고유수용성 감각 (체성감각 능력)</li>
-                <li><strong>3단계 폼패드, 눈 뜨고 30초</strong> — 시각 · 전정감각 (시각 및 전정기관 능력)</li>
-                <li><strong>4단계 폼패드, 눈 감고 30초</strong> — 전정감각 단독 (전정기관 능력)</li>
-                <li><strong>5단계 균형 검사</strong> — Mode 1~5 동작별 압력중심(COP) 및 체형 타입 분석</li>
-              </ul>
-            </div>
-          </div>
-
-          <div class="glass-card">
-            <div class="mono-tag">CLINICAL VALIDATION &amp; REPORT</div>
-            <h3 style="font-size:1.25rem;margin:6px 0 14px;">분석 리포트 &amp; 학술 검증 자료</h3>
-            <div class="grid-3">
-              <div class="sub-box"><strong>4대 핵심 분석 지표</strong><p style="font-size:0.88rem;color:var(--text-secondary);margin-top:6px;">좌우·앞뒤 체중 분포, 균형 등급화(Z-score 기준), 체형 타입 분류, COP 이동 경로 패턴</p></div>
-              <div class="sub-box"><strong>임상연구 논문 검증</strong><p style="font-size:0.88rem;color:var(--text-secondary);margin-top:6px;">Int J Environ Res Public Health(2025) 유방절제술 환자 균형 연구 · Int J Sports Exercise(2023) 동적 균형 검증</p></div>
-              <div class="sub-box"><strong>다양한 도입 현장</strong><p style="font-size:0.88rem;color:var(--text-secondary);margin-top:6px;">병원·한방병원·한의원·보건기관 실증, 학교·공공기관 건강 체험존, 기업 건강관리 프로그램</p></div>
-            </div>
-          </div>
-        </div>
-
-        <!-- ==================== TAB 3: ST1 VIP ANTI-AGING ==================== -->
+        <!-- ==================== TAB 2: ST1 VIP ANTI-AGING ==================== -->
         <div v-if="activeTab === 'vip'">
           <!-- WJ Live Cell vs Secretome Concentration -->
           <div class="glass-card section-block">

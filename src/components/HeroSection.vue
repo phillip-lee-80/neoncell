@@ -20,17 +20,20 @@
         </h1>
 
         <p class="hero-subtitle">
-          고순도 와튼젤리 엑소좀과 무바늘 인젝터 <strong>더셀젯</strong>,
-          더마핑크·Y존 이너케어, 병·의원 정밀진단까지 하나로 통합한
-          <strong>에스티원(ST1)</strong>의 차세대 재생 바이오 플랫폼입니다.
+          고순도 와튼젤리 엑소좀과 아티셀·더마핑크·위너스템셀 <strong>MATERIAL</strong>,
+          무바늘 인젝터 <strong>더셀젯</strong>·<strong>뉴로브레인</strong>·<strong>다이나믹 밸런스</strong> <strong>DEVICE</strong>를
+          하나로 통합한 <strong>에스티원(ST1)</strong>의 차세대 재생 바이오 플랫폼입니다.
         </p>
 
         <div class="hero-actions">
-          <a href="#solutions" class="btn btn-primary">
-            토탈 솔루션 살펴보기 →
+          <a href="#/material/exosome" class="btn btn-primary">
+            솔루션 살펴보기 →
           </a>
-          <a href="#bi" class="btn btn-secondary">
+          <a href="#/brand/bi" class="btn btn-secondary">
             NEON CELL BI 가이드
+          </a>
+          <a href="#/partners" class="btn btn-secondary">
+            파트너 도입 문의
           </a>
         </div>
       </div>

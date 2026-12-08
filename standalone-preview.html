@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>NEON CELL | ST1 재생바이오</title>
-  <meta name="description" content="주식회사 에스티원(ST1)의 차세대 재생 바이오 브랜드 NEON CELL. 상위 1~5% 와튼젤리 고순도 엑소좀, 무바늘 인젝터 더셀젯, 아티셀 스킨 리커버리, 더마핑크 멜라닌케어, 위너스템셀 이너케어 및 병·의원 파트너 솔루션." />
-  <meta name="keywords" content="NEON CELL, 네온셀, ST1, 에스티원, 와튼젤리 엑소좀, 더셀젯, 니들프리 인젝터, 아티셀, 더마핑크, 위너스템셀, 재생의료, 항노화" />
+  <meta name="description" content="주식회사 에스티원(ST1)의 차세대 재생 바이오 브랜드 NEON CELL. 상위 1~5% 와튼젤리 고순도 엑소좀, 무바늘 인젝터 더셀젯, 아티셀 스킨 리커버리, 더마핑크 멜라닌케어, 위너스템셀 이너케어, 뉴로브레인, 다이나믹 밸런스 및 병·의원 파트너 솔루션." />
+  <meta name="keywords" content="NEON CELL, 네온셀, ST1, 에스티원, 와튼젤리 엑소좀, 더셀젯, 뉴로브레인, 다이나믹 밸런스, 아티셀, 더마핑크, 위너스템셀, 재생의료, 항노화" />
   <meta name="author" content="주식회사 에스티원 (ST1 INC.)" />
   <meta name="theme-color" content="#060B14" />
   <link rel="icon" type="image/svg+xml" href="./public/logo-neon-cell.svg" />
@@ -45,6 +45,23 @@
       .nc-wordmark { letter-spacing: 0.08em; font-size: 1.2rem !important; }
       .nc-sub { letter-spacing: 0.1em; font-size: 8px; }
     }
+    .home-summary-section { padding-top: 88px; }
+    .home-pillar-card { padding: 30px; display: flex; flex-direction: column; gap: 14px; }
+    .pillar-head { display: flex; justify-content: space-between; align-items: center; font-family: var(--font-mono); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.12em; }
+    .pillar-count { color: var(--text-muted); }
+    .pillar-title { font-family: var(--font-display); font-size: 1.65rem; font-weight: 800; letter-spacing: 0.04em; }
+    .pillar-desc { font-size: 0.94rem; color: var(--text-secondary); line-height: 1.65; margin-bottom: 6px; }
+    .pillar-links { display: flex; flex-direction: column; gap: 10px; margin-top: auto; }
+    .pillar-link-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 13px 15px; border-radius: 14px; background: rgba(6,11,20,0.62); border: 1px solid var(--border-subtle); transition: all 0.22s ease; }
+    .pillar-link-row:hover { border-color: rgba(0,240,216,0.45); background: rgba(0,240,216,0.08); transform: translateX(3px); }
+    .pillar-link-name { font-weight: 700; font-size: 0.98rem; color: var(--text-primary); display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .pillar-link-sub { font-size: 0.82rem; color: var(--text-muted); margin-top: 2px; line-height: 1.45; }
+    .pillar-mini-badge { font-family: var(--font-mono); font-size: 0.66rem; font-weight: 800; padding: 2px 7px; border-radius: 999px; background: rgba(0,240,216,0.16); color: var(--neon-cyan); border: 1px solid rgba(0,240,216,0.35); }
+    .pillar-arrow { font-family: var(--font-mono); color: var(--neon-cyan); font-weight: 700; flex-shrink: 0; }
+    .home-cta-strip { margin-top: 32px; padding: 34px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 24px; border-color: rgba(0,240,216,0.25); background: linear-gradient(135deg, rgba(14,24,42,0.9), rgba(10,18,34,0.85)); }
+    .home-cta-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .org-empty-card { max-width: 720px; margin: 0 auto; padding: 64px 28px; text-align: center; border-style: dashed; border-color: rgba(0,240,216,0.3); }
+    .org-empty-icon { width: 64px; height: 64px; margin: 0 auto 20px; border-radius: 18px; display: flex; align-items: center; justify-content: center; font-size: 1.8rem; color: var(--neon-cyan); background: rgba(0,240,216,0.1); border: 1px solid rgba(0,240,216,0.32); }
     .bi-anatomy-item { padding: 18px; border-radius: 14px; background: rgba(255,255,255,0.04); border: 1px solid var(--border-subtle); }
     .bi-anatomy-num { font-family: var(--font-mono); font-size: 0.85rem; font-weight: 700; color: var(--neon-cyan); margin-bottom: 6px; }
     .bi-anatomy-title { font-size: 1rem; font-weight: 700; margin-bottom: 4px; }
@@ -68,9 +85,9 @@
     .depth-val { font-family: var(--font-mono); font-size: 0.92rem; font-weight: 700; white-space: nowrap; color: var(--text-primary); }
     .depth-track { height: 14px; border-radius: 999px; background: rgba(255,255,255,0.07); overflow: hidden; }
     .depth-fill { height: 100%; border-radius: 999px; }
-    .depth-fill.laser { background: rgba(148,179,214,0.32); color: #f1f5f9; }
-    .depth-fill.rf { background: rgba(123,97,255,0.6); color: #fff; }
-    .depth-fill.celljet { background: linear-gradient(90deg, var(--neon-cyan), var(--neon-violet)); color: #041017; }
+    .depth-fill.laser { background: rgba(148,179,214,0.32); }
+    .depth-fill.rf { background: rgba(123,97,255,0.6); }
+    .depth-fill.celljet { background: linear-gradient(90deg, var(--neon-cyan), var(--neon-violet)); }
     .articel-tip-bar { display: flex; flex-direction: column; gap: 4px; padding: 14px 16px; border-radius: 12px; background: rgba(0,240,216,0.07); border: 1px solid rgba(0,240,216,0.25); }
     .rose-badge { font-family: var(--font-mono); font-size: 0.82rem; font-weight: 700; padding: 5px 12px; border-radius: 999px; background: rgba(255,77,141,0.16); color: #ff8fb8; border: 1px solid rgba(255,77,141,0.36); }
     .area-tags { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
@@ -79,105 +96,208 @@
     .step-pill { font-family: var(--font-mono); font-size: 0.82rem; font-weight: 800; color: var(--neon-rose); background: rgba(255,77,141,0.16); padding: 6px 12px; border-radius: 10px; white-space: nowrap; }
     .cert-pill { font-family: var(--font-mono); font-size: 0.84rem; font-weight: 700; padding: 7px 14px; border-radius: 999px; background: rgba(0,240,216,0.12); color: var(--neon-cyan); border: 1px solid rgba(0,240,216,0.34); }
     .inner-card { padding: 26px; border-radius: 18px; background: rgba(6,11,20,0.62); border: 1px solid var(--border-subtle); }
-    .two-col-benefits { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
-    .bullet-list { list-style: none; display: flex; flex-direction: column; gap: 12px; }
-    .bullet-list li { position: relative; padding-left: 18px; font-size: 1rem; color: var(--text-secondary); line-height: 1.65; }
+    .two-col-benefits, .two-col-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
+    .bullet-list { list-style: none; display: flex; flex-direction: column; gap: 11px; }
+    .bullet-list li { position: relative; padding-left: 18px; font-size: 0.98rem; color: var(--text-secondary); line-height: 1.65; }
     .bullet-list li::before { content: '•'; position: absolute; left: 0; color: var(--neon-cyan); font-weight: 800; }
     .partner-num { font-family: var(--font-mono); font-size: 1.1rem; font-weight: 800; color: #041017; background: linear-gradient(135deg, var(--neon-cyan), var(--neon-violet)); width: 48px; height: 48px; border-radius: 14px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
     .st1-stats-strip { padding: 26px 28px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; text-align: center; }
     .st1-stat-val { font-family: var(--font-mono); font-size: 1.65rem; font-weight: 800; color: var(--neon-cyan); }
     .st1-stat-lbl { font-size: 0.9rem; color: var(--text-secondary); margin-top: 6px; }
     .success-panel { padding: 40px 24px; text-align: center; border-radius: 18px; background: rgba(0,240,216,0.07); border: 1px solid rgba(0,240,216,0.3); }
-    .qeeg-cert-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
-    .cert-chip { font-family: var(--font-mono); font-size: 0.82rem; font-weight: 700; padding: 6px 14px; border-radius: 999px; background: rgba(0,240,216,0.12); color: var(--neon-cyan); border: 1px solid rgba(0,240,216,0.34); }
-    .cert-chip.violet { background: rgba(123,97,255,0.18); color: #d4c8ff; border-color: rgba(123,97,255,0.42); }
-    .qeeg-tab-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-bottom: 20px; }
-    .qeeg-detail-box { padding: 22px; border-radius: 16px; background: rgba(6,11,20,0.65); border: 1px solid var(--border-subtle); }
-    .qeeg-check-list { list-style: none; display: flex; flex-direction: column; gap: 9px; }
-    .qeeg-check-list li { display: flex; gap: 10px; font-size: 0.94rem; color: var(--text-secondary); align-items: flex-start; }
-    .wave-bars { display: flex; flex-direction: column; gap: 14px; }
-    .wave-item { display: flex; flex-direction: column; gap: 6px; }
-    .wave-header { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; font-size: 0.94rem; color: var(--text-secondary); }
-    .wave-hz { font-family: var(--font-mono); font-size: 0.88rem; color: var(--text-primary); white-space: nowrap; }
-    .wave-track { height: 12px; border-radius: 999px; background: rgba(255,255,255,0.07); overflow: hidden; }
-    .wave-fill { height: 100%; border-radius: 999px; }
-    .qeeg-specs-mini { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
-    .qeeg-spec-tile { padding: 16px; border-radius: 14px; background: rgba(6,11,20,0.62); border: 1px solid var(--border-subtle); }
-    .qeeg-tag-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
-    .qeeg-tag { font-size: 0.82rem; font-weight: 600; padding: 4px 10px; border-radius: 999px; background: rgba(123,97,255,0.16); color: #d4c8ff; border: 1px solid rgba(123,97,255,0.34); }
-    .qeeg-warn-pill { font-size: 0.86rem; font-weight: 600; padding: 8px 14px; border-radius: 12px; background: rgba(255,77,141,0.12); color: #ff9ec2; border: 1px solid rgba(255,77,141,0.32); }
-    .qeeg-m-price-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
-    .qeeg-m-price-box { padding: 10px 8px; border-radius: 10px; background: rgba(255,255,255,0.04); border: 1px solid var(--border-subtle); text-align: center; display: flex; flex-direction: column; gap: 4px; }
-    .qeeg-m-price-box.highlight { background: rgba(0,240,216,0.08); border-color: rgba(0,240,216,0.34); }
-    .qeeg-m-lbl { font-size: 0.76rem; color: var(--text-muted); font-weight: 600; }
-    .qeeg-m-val { font-family: var(--font-mono); font-size: 0.88rem; color: var(--text-primary); }
-    .qeeg-m-price-box.highlight .qeeg-m-val { color: var(--neon-cyan); }
-    @media (max-width: 640px) { .two-col-benefits, .qeeg-tab-grid, .qeeg-specs-mini { grid-template-columns: minmax(0, 1fr); } }
+    .error-banner { padding: 14px 16px; border-radius: 14px; background: rgba(255,77,141,0.12); border: 1px solid rgba(255,77,141,0.36); color: #ffb3cd; font-size: 0.9rem; line-height: 1.6; }
+    .activation-note { padding: 12px 16px; border-radius: 12px; background: rgba(123,97,255,0.14); border: 1px solid rgba(123,97,255,0.38); color: #e4dcff; font-size: 0.88rem; line-height: 1.6; text-align: left; }
+    .nb-tag { font-family: var(--font-mono); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.12em; color: var(--neon-cyan); }
+    .nb-pill { font-family: var(--font-mono); font-size: 0.8rem; font-weight: 700; padding: 5px 12px; border-radius: 999px; background: rgba(0,240,216,0.12); color: var(--neon-cyan); border: 1px solid rgba(0,240,216,0.32); }
+    .nb-flow-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+    .nb-flow-step { padding: 16px 14px; border-radius: 14px; background: rgba(6,11,20,0.65); border: 1px solid var(--border-subtle); text-align: center; }
+    .nb-subbox { padding: 20px; border-radius: 16px; background: rgba(6,11,20,0.62); border: 1px solid var(--border-subtle); }
+    .score-rows { display: flex; flex-direction: column; gap: 8px; }
+    .score-row { display: flex; justify-content: space-between; align-items: center; padding: 8px 12px; border-radius: 10px; background: rgba(255,255,255,0.03); font-size: 0.92rem; }
+    .db-badge-row { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 24px; }
+    .db-chip { font-family: var(--font-mono); font-size: 0.82rem; font-weight: 700; padding: 7px 14px; border-radius: 999px; background: rgba(0,240,216,0.12); color: var(--neon-cyan); border: 1px solid rgba(0,240,216,0.34); }
+    .db-chip.violet { background: rgba(123,97,255,0.16); color: #d4c8ff; border-color: rgba(123,97,255,0.38); }
+    .db-chip.rose { background: rgba(255,77,141,0.14); color: #ff9ec2; border-color: rgba(255,77,141,0.35); }
+    .db-list-card { display: flex; gap: 14px; align-items: flex-start; padding: 15px 16px; border-radius: 14px; background: rgba(6,11,20,0.62); border: 1px solid var(--border-subtle); }
+    .db-mode-badge { font-family: var(--font-mono); font-size: 0.78rem; font-weight: 800; padding: 5px 10px; border-radius: 9px; background: rgba(0,240,216,0.14); color: var(--neon-cyan); white-space: nowrap; flex-shrink: 0; }
+    .db-mode-badge.violet { background: rgba(123,97,255,0.18); color: #d4c8ff; }
+    .db-insurance-box { margin-top: 18px; padding: 18px; border-radius: 14px; background: rgba(0,240,216,0.07); border: 1px solid rgba(0,240,216,0.28); }
+    .db-spec-rows { display: flex; flex-direction: column; gap: 10px; }
+    .db-spec-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding-bottom: 8px; border-bottom: 1px solid var(--border-subtle); font-size: 0.93rem; }
+    .db-spec-row span { color: var(--text-muted); }
+    @media (max-width: 1024px) { .nb-flow-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 640px) {
+      .two-col-benefits, .two-col-grid, .nb-flow-grid { grid-template-columns: minmax(0, 1fr); }
+      .home-pillar-card, .home-cta-strip { padding: 22px 16px; }
+      .home-cta-actions, .home-cta-actions .btn { width: 100%; }
+    }
   </style>
 </head>
 <body>
   <div id="app">
     <!-- Navbar -->
-    <header class="navbar" :class="{ scrolled: isScrolled }">
+    <header class="navbar" :class="{ scrolled: isScrolled || currentRoute !== '/' }">
       <div class="container nav-inner">
-        <a href="#top" aria-label="NEON CELL Home">
-          <neon-cell-logo variant="dark" :size="40"></neon-cell-logo>
+        <a href="#/" aria-label="NEON CELL Home" @click="closeAll">
+          <neon-cell-logo variant="dark" :size="38"></neon-cell-logo>
         </a>
+
         <nav class="nav-links" :class="{ open: mobileOpen }">
-          <a v-for="item in navItems" :key="item.href" :href="item.href" class="nav-link" @click="mobileOpen = false">{{ item.label }}</a>
-          <a href="./public/members.html" target="_blank" rel="noopener" class="nav-link nav-member-link" title="승인된 멤버 외 접근 제한" @click="mobileOpen = false">
+          <div
+            v-for="group in menuGroups"
+            :key="group.key"
+            class="nav-dropdown"
+            :class="{ open: openGroup === group.key, active: isGroupActive(group) }"
+            @mouseenter="onDesktopEnter(group.key)"
+            @mouseleave="onDesktopLeave"
+          >
+            <button
+              type="button"
+              class="nav-link nav-dropdown-trigger"
+              :class="{ active: isGroupActive(group) }"
+              @click="toggleGroup(group.key)"
+            >
+              {{ group.label }}
+              <span class="nav-caret">▾</span>
+            </button>
+
+            <div class="nav-dropdown-menu">
+              <a
+                v-for="child in group.children"
+                :key="child.route"
+                :href="'#' + child.route"
+                class="nav-dropdown-item"
+                :class="{ active: currentRoute === child.route }"
+                @click="closeAll"
+              >
+                <span>{{ child.label }}</span>
+                <span v-if="child.badge" class="nav-item-badge">{{ child.badge }}</span>
+              </a>
+            </div>
+          </div>
+
+          <a href="#/partners" class="nav-link" :class="{ active: currentRoute === '/partners' }" @click="closeAll">PARTNERS</a>
+
+          <a href="./public/members.html" target="_blank" rel="noopener" class="nav-link nav-member-link" title="승인된 멤버 외 접근 제한" @click="closeAll">
             🔒 메디컬 솔루션 <span class="nav-member-note">승인된 멤버 외 접근 제한</span>
           </a>
-          <a href="#partner" class="btn btn-primary btn-sm" @click="mobileOpen = false">파트너 도입 문의</a>
         </nav>
+
         <button class="nav-toggle" type="button" aria-label="메뉴 열기" @click="mobileOpen = !mobileOpen">
           <span v-if="!mobileOpen">☰</span><span v-else>✕</span>
         </button>
       </div>
     </header>
 
-    <main>
-      <!-- Hero -->
-      <section id="top" class="hero">
-        <div class="hero-bg">
-          <img src="./public/images/hero-biocell.jpg" alt="NEON CELL Nano-Exosome Bio-Cell Visualization" />
-          <div class="hero-overlay"></div>
-          <div class="hero-grid-bg"></div>
-        </div>
-        <div class="container">
-          <div class="hero-content">
-            <div class="eyebrow"><span class="eyebrow-dot"></span>ST1 REGENERATIVE BIO FLAGSHIP BRAND</div>
-            <h1 class="hero-title">
-              빛과 세포가 여는<br />
-              <span class="gradient-text">정밀 재생의 기준</span>,<br />
-              NEON CELL
-            </h1>
-            <p class="hero-subtitle">
-              고순도 와튼젤리 엑소좀과 무바늘 인젝터 <strong>더셀젯</strong>,
-              더마핑크·Y존 이너케어, 병·의원 정밀진단까지 하나로 통합한
-              <strong>에스티원(ST1)</strong>의 차세대 재생 바이오 플랫폼입니다.
-            </p>
-            <div class="hero-actions">
-              <a href="#solutions" class="btn btn-primary">토탈 솔루션 살펴보기 →</a>
-              <a href="#bi" class="btn btn-secondary">NEON CELL BI 가이드</a>
-            </div>
+    <main :class="{ 'page-shell': currentRoute !== '/' }">
+      <!-- Unified Sub-Page Breadcrumb -->
+      <div v-if="activeMeta" class="page-subnav-wrap">
+        <div class="container page-subnav-bar">
+          <div class="page-crumb">
+            <a href="#/">HOME</a>
+            <span>/</span>
+            <strong>{{ activeMeta.group }}</strong>
+            <span>/</span>
+            <span class="page-crumb-cur">{{ activeMeta.label }}</span>
           </div>
-          <div class="hero-metrics">
-            <div v-for="m in heroMetrics" :key="m.label" class="metric-card">
-              <div class="metric-value">{{ m.value }}<span class="metric-unit">{{ m.unit }}</span></div>
-              <div class="metric-label">{{ m.label }}</div>
-              <div class="metric-sub">{{ m.sub }}</div>
-            </div>
+          <div v-if="activeMeta.siblings.length > 1" class="subnav-pills">
+            <a
+              v-for="s in activeMeta.siblings"
+              :key="s.route"
+              :href="'#' + s.route"
+              class="pill-btn"
+              :class="{ active: currentRoute === s.route }"
+            >
+              {{ s.label }}
+            </a>
           </div>
         </div>
-      </section>
+      </div>
 
-      <!-- BI System -->
-      <section id="bi" class="section">
+      <!-- ==================== HOME PAGE ==================== -->
+      <div v-if="currentRoute === '/'">
+        <section id="top" class="hero">
+          <div class="hero-bg">
+            <img src="./public/images/hero-biocell.jpg" alt="NEON CELL Nano-Exosome Bio-Cell Visualization" />
+            <div class="hero-overlay"></div>
+            <div class="hero-grid-bg"></div>
+          </div>
+          <div class="container">
+            <div class="hero-content">
+              <div class="eyebrow"><span class="eyebrow-dot"></span>ST1 REGENERATIVE BIO FLAGSHIP BRAND</div>
+              <h1 class="hero-title">
+                빛과 세포가 여는<br />
+                <span class="gradient-text">정밀 재생의 기준</span>,<br />
+                NEON CELL
+              </h1>
+              <p class="hero-subtitle">
+                고순도 와튼젤리 엑소좀과 아티셀·더마핑크·위너스템셀 <strong>MATERIAL</strong>,
+                무바늘 인젝터 <strong>더셀젯</strong>·<strong>뉴로브레인</strong>·<strong>다이나믹 밸런스</strong> <strong>DEVICE</strong>를
+                하나로 통합한 <strong>에스티원(ST1)</strong>의 차세대 재생 바이오 플랫폼입니다.
+              </p>
+              <div class="hero-actions">
+                <a href="#/material/exosome" class="btn btn-primary">솔루션 살펴보기 →</a>
+                <a href="#/brand/bi" class="btn btn-secondary">NEON CELL BI 가이드</a>
+                <a href="#/partners" class="btn btn-secondary">파트너 도입 문의</a>
+              </div>
+            </div>
+            <div class="hero-metrics">
+              <div v-for="m in heroMetrics" :key="m.label" class="metric-card">
+                <div class="metric-value">{{ m.value }}<span class="metric-unit">{{ m.unit }}</span></div>
+                <div class="metric-label">{{ m.label }}</div>
+                <div class="metric-sub">{{ m.sub }}</div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section home-summary-section">
+          <div class="container">
+            <div class="section-header center">
+              <div class="eyebrow"><span class="eyebrow-dot"></span>NEON CELL ARCHITECTURE</div>
+              <h2 class="section-title">브랜드·바이오 원료·정밀 디바이스<br /><span class="gradient-text">핵심 솔루션 한눈에 보기</span></h2>
+              <p class="section-desc">각 영역의 세부 페이지에서 임상 데이터, 작동 원리, 도입 프로토콜을 자세히 확인하실 수 있습니다.</p>
+            </div>
+            <div class="three-col-grid">
+              <div v-for="pillar in homePillars" :key="pillar.code" class="glass-card home-pillar-card">
+                <div class="pillar-head">
+                  <span :style="{ color: pillar.accent }">{{ pillar.code }}</span>
+                  <span class="pillar-count">{{ pillar.links.length }} PAGES</span>
+                </div>
+                <h3 class="pillar-title">{{ pillar.title }}</h3>
+                <p class="pillar-desc">{{ pillar.desc }}</p>
+                <div class="pillar-links">
+                  <a v-for="link in pillar.links" :key="link.href" :href="link.href" class="pillar-link-row">
+                    <div>
+                      <div class="pillar-link-name">{{ link.label }} <span v-if="link.badge" class="pillar-mini-badge">{{ link.badge }}</span></div>
+                      <div class="pillar-link-sub">{{ link.sub }}</div>
+                    </div>
+                    <span class="pillar-arrow">→</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="glass-card home-cta-strip">
+              <div>
+                <div class="eyebrow" style="margin-bottom:10px;"><span class="eyebrow-dot"></span>B2B NETWORK &amp; AUTHORIZED ACCESS</div>
+                <h3 style="font-size:1.55rem;margin-bottom:8px;">병·의원 &amp; 에스테틱 <span class="gradient-text">턴키 도입 파트너십</span></h3>
+                <p style="font-size:0.98rem;color:var(--text-secondary);max-width:640px;">전국 30+ 파트너 병·의원 네트워크, 표준 영업제안서, 데모 시연 및 교육 아카데미까지 주식회사 에스티원(ST1)이 원스톱으로 지원합니다.</p>
+              </div>
+              <div class="home-cta-actions">
+                <a href="#/partners" class="btn btn-primary">PARTNERS 도입 문의 →</a>
+                <a href="./public/members.html" target="_blank" rel="noopener" class="btn btn-secondary">🔒 메디컬 솔루션 (멤버 전용)</a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- ==================== BRAND / BI ==================== -->
+      <section v-else-if="currentRoute === '/brand/bi'" class="section">
         <div class="container">
           <div class="section-header">
             <div class="eyebrow"><span class="eyebrow-dot"></span>BRAND IDENTITY SYSTEM</div>
-            <h2 class="section-title"><span class="gradient-text">NEON CELL</span> 브랜드 아이덴티티</h2>
+            <h1 class="section-title"><span class="gradient-text">NEON CELL</span> 브랜드 아이덴티티</h1>
             <p class="section-desc">
               <strong>NEO(새로운 재생) · NEON(630nm 빛 에너지) · CELL(고순도 엑소좀)</strong>.<br />
               메디컬의 신뢰감과 미래적 바이오 감도를 하나로 통합한 ST1 공식 브랜드 시스템입니다.
@@ -188,7 +308,7 @@
               <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px;">
                 <div>
                   <div style="font-family:var(--font-mono);font-size:0.82rem;color:var(--neon-cyan);letter-spacing:0.14em;">PRIMARY LOGO LOCKUP</div>
-                  <h3 style="font-size:1.4rem;margin-top:4px;">Hex-Nucleus 심볼 &amp; 워드마크</h3>
+                  <h2 style="font-size:1.4rem;margin-top:4px;">Hex-Nucleus 심볼 &amp; 워드마크</h2>
                 </div>
                 <div class="bi-theme-tabs">
                   <button v-for="t in biThemes" :key="t.id" class="pill-btn" :class="{ active: activeTheme === t.id }" type="button" @click="activeTheme = t.id">{{ t.label }}</button>
@@ -209,21 +329,12 @@
             <div class="glass-card bi-preview-box">
               <div>
                 <div style="font-family:var(--font-mono);font-size:0.82rem;color:var(--neon-cyan);letter-spacing:0.14em;">TYPOGRAPHY &amp; VOICE</div>
-                <h3 style="font-size:1.35rem;margin-top:4px;">서체 시스템 &amp; 브랜드 슬로건</h3>
+                <h2 style="font-size:1.35rem;margin-top:4px;">서체 시스템 &amp; 브랜드 슬로건</h2>
               </div>
               <div class="type-specimen">
-                <div class="type-row">
-                  <div class="type-meta">DISPLAY / WORDMARK</div>
-                  <div style="font-family:var(--font-display);font-weight:800;font-size:clamp(1.35rem,3vw,1.95rem);letter-spacing:0.06em;">Outfit · NEON CELL</div>
-                </div>
-                <div class="type-row">
-                  <div class="type-meta">KOREAN EDITORIAL</div>
-                  <div style="font-family:var(--font-body);font-weight:700;font-size:clamp(1.1rem,2.2vw,1.38rem);">Pretendard · 통증 없이 세포를 깨우다</div>
-                </div>
-                <div class="type-row">
-                  <div class="type-meta">CLINICAL TELEMETRY</div>
-                  <div style="font-family:var(--font-mono);font-weight:700;font-size:clamp(0.92rem,1.8vw,1.2rem);color:var(--neon-cyan);word-break:break-all;">5.84e+08 · 115.8nm · 630nm · pH 4.3</div>
-                </div>
+                <div class="type-row"><div class="type-meta">DISPLAY / WORDMARK</div><div style="font-family:var(--font-display);font-weight:800;font-size:clamp(1.35rem,3vw,1.95rem);letter-spacing:0.06em;">Outfit · NEON CELL</div></div>
+                <div class="type-row"><div class="type-meta">KOREAN EDITORIAL</div><div style="font-family:var(--font-body);font-weight:700;font-size:clamp(1.1rem,2.2vw,1.38rem);">Pretendard · 통증 없이 세포를 깨우다</div></div>
+                <div class="type-row"><div class="type-meta">CLINICAL TELEMETRY</div><div style="font-family:var(--font-mono);font-weight:700;font-size:clamp(0.92rem,1.8vw,1.2rem);color:var(--neon-cyan);word-break:break-all;">5.84e+08 · 115.8nm · 630nm · pH 4.3</div></div>
               </div>
               <div class="bi-tagline-bar">
                 <span style="color:var(--neon-cyan);font-weight:700;">SLOGAN</span>
@@ -242,15 +353,33 @@
         </div>
       </section>
 
-      <!-- Exosome Science -->
-      <section id="science" class="section">
+      <!-- ==================== BRAND / ORGANIZATION (EMPTY) ==================== -->
+      <section v-else-if="currentRoute === '/brand/organization'" class="section">
+        <div class="container">
+          <div class="section-header center">
+            <div class="eyebrow"><span class="eyebrow-dot"></span>BRAND · ORGANIZATION</div>
+            <h1 class="section-title">ST1 · NEON CELL <span class="gradient-text">조직도</span></h1>
+            <p class="section-desc">주식회사 에스티원(ST1) 및 NEON CELL 사업본부 조직 구성 안내 페이지입니다.</p>
+          </div>
+          <div class="glass-card org-empty-card">
+            <div class="org-empty-icon">◇</div>
+            <h2 style="font-size:1.45rem;margin-bottom:10px;">조직도 콘텐츠 준비 중입니다</h2>
+            <p style="font-size:0.98rem;color:var(--text-secondary);max-width:480px;margin:0 auto 26px;">최신 조직 개편 및 사업부별 담당 체계를 반영하여 곧 업데이트될 예정입니다.</p>
+            <div style="display:flex;justify-content:center;gap:12px;flex-wrap:wrap;">
+              <a href="#/brand/bi" class="btn btn-primary btn-sm">BI 가이드 보기</a>
+              <a href="#/" class="btn btn-secondary btn-sm">홈으로 돌아가기</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== MATERIAL / EXOSOME ==================== -->
+      <section v-else-if="currentRoute === '/material/exosome'" class="section">
         <div class="container">
           <div class="section-header">
-            <div class="eyebrow"><span class="eyebrow-dot"></span>CORE BIO SCIENCE · HIGH-PURITY EXOSOME</div>
-            <h2 class="section-title">선별된 엘리트 줄기세포 <span class="gradient-text">1~5%</span>,<br />데이터로 증명하는 고순도 엑소좀</h2>
-            <p class="section-desc">
-              글루타치온 모니터링 기반 품질 선별 플랫폼(PCT 특허 25건)으로 정제한 50~200nm 초균일 나노 엑소좀이 피부와 두피 깊숙이 도달합니다.
-            </p>
+            <div class="eyebrow"><span class="eyebrow-dot"></span>MATERIAL · HIGH-PURITY EXOSOME</div>
+            <h1 class="section-title">선별된 엘리트 줄기세포 <span class="gradient-text">1~5%</span>,<br />데이터로 증명하는 고순도 엑소좀</h1>
+            <p class="section-desc">글루타치온 모니터링 기반 품질 선별 플랫폼(PCT 특허 25건)으로 정제한 50~200nm 초균일 나노 엑소좀이 피부와 두피 깊숙이 도달합니다.</p>
           </div>
           <div class="science-grid">
             <div class="science-visual">
@@ -267,7 +396,7 @@
             <div class="glass-card chart-panel">
               <div>
                 <div style="font-family:var(--font-mono);font-size:0.82rem;color:var(--neon-cyan);letter-spacing:0.14em;">NTA CLINICAL BENCHMARK DATA</div>
-                <h3 style="font-size:1.45rem;margin-top:6px;margin-bottom:20px;">타사 엑소좀 대비 정밀 입자 분석</h3>
+                <h2 style="font-size:1.45rem;margin-top:6px;margin-bottom:20px;">타사 엑소좀 대비 정밀 입자 분석</h2>
                 <div class="bi-theme-tabs" style="margin-bottom:28px;">
                   <button v-for="(metric, key) in exosomeBenchmarks" :key="key" type="button" class="pill-btn" :class="{ active: activeMetric === key }" @click="activeMetric = key">{{ metric.label }}</button>
                 </div>
@@ -276,9 +405,7 @@
                     <span :style="{ fontWeight: item.highlight ? 800 : 600, color: item.highlight ? '#00F0D8' : '#B6C7DC' }">{{ item.name }}</span>
                     <span style="font-family:var(--font-mono);font-weight:800;font-size:1.12rem;" :style="{ color: item.highlight ? '#00F0D8' : '#B6C7DC' }">{{ item.display }}</span>
                   </div>
-                  <div class="bar-track">
-                    <div class="bar-fill" :class="item.highlight ? 'highlight' : 'muted'" :style="{ width: Math.min(100, Math.round((item.value / item.max) * 100)) + '%' }"></div>
-                  </div>
+                  <div class="bar-track"><div class="bar-fill" :class="item.highlight ? 'highlight' : 'muted'" :style="{ width: Math.min(100, Math.round((item.value / item.max) * 100)) + '%' }"></div></div>
                 </div>
               </div>
               <div class="insight-box">
@@ -297,24 +424,174 @@
         </div>
       </section>
 
-      <!-- CellJet Tech -->
-      <section id="tech" class="section">
+      <!-- ==================== MATERIAL / ARTICEL ==================== -->
+      <section v-else-if="currentRoute === '/material/articel'" class="section">
         <div class="container">
           <div class="section-header">
-            <div class="eyebrow"><span class="eyebrow-dot"></span>NON-INVASIVE DELIVERY · THE CELLJET</div>
-            <h2 class="section-title">통증 없이, 바늘 없이<br />진피 <span class="gradient-text">3.0mm</span>까지 정밀 전달</h2>
-            <p class="section-desc">
-              특허 2건 등록 니들프리 인젝터 <strong>더셀젯(THE CELLJET)</strong>.<br />
-              특수 공기압 · 1MHz 고주파 · 630nm 레드 LED로 다운타임 없는 즉각 리프팅과 유효성분 전달을 구현합니다.
-            </p>
+            <div class="eyebrow"><span class="eyebrow-dot"></span>MATERIAL · STEM CELL SKIN RECOVERY</div>
+            <h1 class="section-title">아티셀 <span class="gradient-text">스킨 리커버리</span></h1>
+            <p class="section-desc">의학·생물학·공학 3분야 박사 협업으로 탄생한 병원급 줄기세포 배양액 스킨 리커버리 듀오.</p>
+          </div>
+          <div class="lineup-split" style="margin-bottom:24px;">
+            <div class="glass-card" style="overflow:hidden;">
+              <img src="./public/images/articel-water.jpg" alt="ARTICEL Recovery Ampoule &amp; Recovery Cream Duo" class="lineup-hero-img" style="object-position:center center;" />
+              <div style="padding:32px;">
+                <div style="display:flex;align-items:center;gap:10px;margin-bottom:12px;flex-wrap:wrap;">
+                  <span class="cert-pill">의학 · 생물학 · 공학 협업</span>
+                  <span class="cert-pill">미백 · 주름 · 보습 3중 기능성</span>
+                  <span class="cert-pill">에어리스 산화차단</span>
+                </div>
+                <h2 style="font-size:1.65rem;margin-bottom:10px;">아티셀 <span class="gradient-text">Awaken the Memory of Light</span></h2>
+                <p style="font-size:1rem;color:var(--text-secondary);line-height:1.75;">ST1 줄기세포 연구소에서 의학박사·생물학 전문가·기계공학박사가 직접 개발한 <strong>병원급 줄기세포 스킨 리커버리 듀오</strong>. 병·의원 시술용 줄기세포 배양액을 그대로 담아 세포 본연의 빛과 자생력을 되살립니다.</p>
+                <div class="area-tags"><span v-for="t in ['Gentle Touch','Balanced Care','Stem Cell Science','시술 후 회복','노화·민감성 피부']" :key="t" class="cert-pill" style="font-size:0.82rem;">#{{ t }}</span></div>
+              </div>
+            </div>
+            <div style="display:flex;flex-direction:column;gap:20px;">
+              <div v-for="prod in articelProducts" :key="prod.name" class="glass-card" style="padding:30px;">
+                <div style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:12px;margin-bottom:14px;">
+                  <div>
+                    <div style="font-family:var(--font-mono);font-size:0.82rem;font-weight:700;color:var(--neon-cyan);">{{ prod.step }} · {{ prod.volume }}</div>
+                    <h3 style="font-size:1.38rem;margin-top:4px;">{{ prod.ko }}</h3>
+                    <div style="font-family:var(--font-display);font-size:0.92rem;color:var(--text-muted);">{{ prod.name }}</div>
+                  </div>
+                  <div style="text-align:right;"><div class="stat-badge-xl">{{ prod.ppm }}</div><div style="font-size:0.82rem;color:var(--text-muted);margin-top:2px;">줄기세포 배양액</div></div>
+                </div>
+                <ul class="bullet-list" style="margin-bottom:16px;"><li v-for="h in prod.highlights" :key="h">{{ h }}</li></ul>
+                <div class="articel-tip-bar"><span style="font-family:var(--font-mono);font-size:0.78rem;font-weight:800;color:var(--neon-cyan);">{{ prod.tipLabel }}</span><span style="font-size:0.92rem;color:var(--text-primary);">{{ prod.tip }}</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="three-col-grid">
+            <div v-for="p in articelPillars" :key="p.num" class="glass-card" style="padding:28px;">
+              <div class="stat-badge-xl" style="margin-bottom:10px;">{{ p.num }}</div>
+              <div style="font-size:1.18rem;font-weight:800;margin-bottom:8px;">{{ p.title }}</div>
+              <p style="font-size:0.96rem;color:var(--text-secondary);line-height:1.68;">{{ p.desc }}</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== MATERIAL / DERMAPINK ==================== -->
+      <section v-else-if="currentRoute === '/material/dermapink'" class="section">
+        <div class="container">
+          <div class="section-header">
+            <div class="eyebrow"><span class="eyebrow-dot"></span>MATERIAL · MELANIN RHYTHM CARE</div>
+            <h1 class="section-title">더마핑크 <span class="gradient-rose">멜라닌케어</span></h1>
+            <p class="section-desc">억지 탈색이 아닌 피부 턴오버 리듬을 회복해 단 3일 만에 자연스러운 핑크빛 생기를 되찾는 저자극 임상 프로토콜.</p>
+          </div>
+          <div class="lineup-split">
+            <div class="glass-card" style="overflow:hidden;">
+              <img src="./public/images/dermapink-kit.jpg" alt="DermaPink Ampoule &amp; Cream Kit" class="lineup-hero-img" />
+              <div style="padding:32px;">
+                <div style="display:flex;align-items:center;gap:10px;margin-bottom:10px;flex-wrap:wrap;"><span class="rose-badge">단 3일 생기 변화</span><span class="rose-badge">무통 · 저자극</span></div>
+                <h2 style="font-size:1.6rem;margin-bottom:12px;">더마핑크 <span class="gradient-rose">핑크빛 3단계 멜라닌 케어</span></h2>
+                <p style="font-size:1rem;color:var(--text-secondary);line-height:1.75;">억지 미백이 아닌 멜라닌 흐름을 부드럽게 정돈하는 임상 프로토콜. 전문가용 앰플(2ml×10)과 홈케어 크림(10g)으로 자연스러운 핑크빛 혈색을 완성합니다.</p>
+                <div class="area-tags"><span v-for="a in ['유륜','입술','팔꿈치','무릎','겨드랑이','Y존·외음부','엉덩이밑','뒷목']" :key="a" class="area-tag">#{{ a }}</span></div>
+              </div>
+            </div>
+            <div style="display:flex;flex-direction:column;gap:20px;">
+              <div class="glass-card" style="padding:30px;">
+                <div style="font-family:var(--font-mono);font-size:0.82rem;font-weight:700;color:var(--neon-rose);margin-bottom:16px;">3-STEP MELANIN REGULATION</div>
+                <div style="display:flex;flex-direction:column;gap:16px;">
+                  <div v-for="s in dermaPinkSteps" :key="s.step" class="step-row">
+                    <div class="step-pill">{{ s.step }}</div>
+                    <div>
+                      <div style="font-weight:800;font-size:1.12rem;">{{ s.ko }} <span style="font-family:var(--font-mono);font-size:0.82rem;color:var(--text-muted);margin-left:6px;">{{ s.en }}</span></div>
+                      <p style="font-size:0.96rem;color:var(--text-secondary);margin-top:5px;">{{ s.desc }}</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="derma-products-grid">
+                <div v-for="p in dermaPinkProducts" :key="p.name" class="glass-card" style="padding:24px;">
+                  <div style="font-family:var(--font-display);font-weight:800;font-size:1.2rem;color:var(--neon-cyan);">{{ p.name }}</div>
+                  <div style="font-size:0.9rem;color:var(--text-muted);margin:4px 0 14px;">{{ p.spec }}</div>
+                  <div v-for="g in p.groups" :key="g.cat" style="margin-bottom:12px;">
+                    <div style="font-size:0.92rem;font-weight:700;color:var(--text-primary);">{{ g.cat }}</div>
+                    <div style="font-size:0.88rem;color:var(--text-secondary);line-height:1.55;">{{ g.ing }}</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== MATERIAL / WINER ==================== -->
+      <section v-else-if="currentRoute === '/material/winer'" class="section">
+        <div class="container">
+          <div class="section-header">
+            <div class="eyebrow"><span class="eyebrow-dot"></span>MATERIAL · Y-ZONE &amp; INNER CELLULAR ANTI-AGING</div>
+            <h1 class="section-title">위너스템셀 · <span class="gradient-rose">Y존 이너케어</span></h1>
+            <p class="section-desc">여성 시크릿 존 항염·탄력 회복부터 남성 골반저·전립선 활력까지 — US FDA NDC 승인 원료와 특허 질 유산균 pH 4.3 솔루션.</p>
+          </div>
+          <div class="glass-card card-pad" style="margin-bottom:24px;">
+            <div style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:18px;margin-bottom:30px;">
+              <div>
+                <div style="font-family:var(--font-mono);font-size:0.82rem;color:var(--neon-rose);letter-spacing:0.14em;">WINER STEM CELL &amp; LACTO W BEAUTY CARE</div>
+                <h2 style="font-size:1.65rem;margin-top:6px;">위너스템셀(Winer Stem Cell) &amp; 락토W뷰티케어</h2>
+                <p style="font-size:1rem;color:var(--text-secondary);margin-top:8px;max-width:740px;"><strong>미국 FDA NDC 승인 원료</strong>와 <strong>KCL 품질검사</strong>, 글로벌 특허 질 유산균 4종과 면역세포 배양액 콤플렉스로 안전성과 효능을 입증했습니다.</p>
+              </div>
+              <div style="display:flex;gap:10px;flex-wrap:wrap;"><span class="cert-pill">US FDA NDC 승인</span><span class="cert-pill">KCL 시험성적서</span><span class="cert-pill">약산성 pH 4.3</span></div>
+            </div>
+            <div class="three-col-grid">
+              <div v-for="ing in winerCoreIngredients" :key="ing.title" class="inner-card">
+                <div style="font-family:var(--font-mono);font-size:0.84rem;font-weight:700;color:var(--neon-cyan);margin-bottom:10px;">{{ ing.badge }}</div>
+                <div style="font-weight:800;font-size:1.2rem;margin-bottom:10px;">{{ ing.title }}</div>
+                <p style="font-size:0.96rem;color:var(--text-secondary);line-height:1.7;">{{ ing.desc }}</p>
+              </div>
+            </div>
+            <div style="margin-top:26px;padding:22px 24px;border-radius:16px;background:rgba(6,11,20,0.65);border:1px solid var(--border-subtle);">
+              <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+                <strong style="font-size:1.05rem;">특허 질 유산균 4종이 지키는 건강한 약산성 생태계</strong>
+                <span style="font-family:var(--font-mono);color:var(--neon-cyan);font-weight:700;">OPTIMAL pH 4.3</span>
+              </div>
+              <div class="ph-scale-bar">
+                <div class="ph-step">pH 2.0<br />강산성</div>
+                <div class="ph-step active">pH 4.3<br />★ 최적 약산성</div>
+                <div class="ph-step">pH 5.5<br />약산성</div>
+                <div class="ph-step">pH 7.0<br />중성</div>
+                <div class="ph-step">pH 8.5<br />약알칼리</div>
+                <div class="ph-step">pH 10<br />알칼리</div>
+                <div class="ph-step">pH 12<br />강알칼리</div>
+              </div>
+            </div>
+          </div>
+          <div class="two-col-benefits">
+            <div class="glass-card" style="padding:32px;">
+              <div style="font-weight:800;font-size:1.24rem;color:var(--neon-rose);margin-bottom:16px;">♀ 여성 시크릿 존 · 항노화 솔루션</div>
+              <ul class="bullet-list">
+                <li>직접 분사형 특허 질 유산균(락토W)으로 압도적 도달 효율</li>
+                <li>질 세포 면역 강화, 항염·항균 케어 및 콜라겐 조직 복원</li>
+                <li>골반저근 탄력 정상화 및 생식 노화 근본 예방</li>
+                <li>자극·알레르기·내성 걱정 없는 일상 케어 가능</li>
+              </ul>
+            </div>
+            <div class="glass-card" style="padding:32px;">
+              <div style="font-weight:800;font-size:1.24rem;color:var(--neon-cyan);margin-bottom:16px;">♂ 남성 골반저 · 전립선 활력 솔루션</div>
+              <ul class="bullet-list">
+                <li>꼬리뼈~치골 골반저근 강화 및 코어 체형 정상화</li>
+                <li>자율신경 연계 전립선·비뇨생식기 활력 증진</li>
+                <li>척추·요통·둔부 근육 활성화 및 다운에이징 시너지</li>
+                <li>더셀젯 스페셜 모드 결합 시 심부 케어 극대화</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== DEVICE / CELLJET ==================== -->
+      <section v-else-if="currentRoute === '/device/celljet'" class="section">
+        <div class="container">
+          <div class="section-header">
+            <div class="eyebrow"><span class="eyebrow-dot"></span>DEVICE · NON-INVASIVE DELIVERY · THE CELLJET</div>
+            <h1 class="section-title">통증 없이, 바늘 없이<br />진피 <span class="gradient-text">3.0mm</span>까지 정밀 전달</h1>
+            <p class="section-desc">특허 2건 등록 니들프리 인젝터 <strong>더셀젯(THE CELLJET)</strong>. 특수 공기압 · 1MHz 고주파 · 630nm 레드 LED로 다운타임 없는 즉각 리프팅과 유효성분 전달을 구현합니다.</p>
           </div>
           <div class="sim-grid">
             <div class="glass-card sim-console">
               <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:22px;gap:12px;">
-                <div>
-                  <div style="font-family:var(--font-mono);font-size:0.82rem;color:var(--neon-cyan);letter-spacing:0.14em;">INTERACTIVE SIMULATOR</div>
-                  <h3 style="font-size:1.38rem;margin-top:4px;">4대 스마트 모드 &amp; 9단계 강도</h3>
-                </div>
+                <div><div style="font-family:var(--font-mono);font-size:0.82rem;color:var(--neon-cyan);letter-spacing:0.14em;">INTERACTIVE SIMULATOR</div><h2 style="font-size:1.38rem;margin-top:4px;">4대 스마트 모드 &amp; 9단계 강도</h2></div>
                 <span class="status-live">● READY</span>
               </div>
               <div class="mode-grid">
@@ -345,25 +622,16 @@
                 </div>
                 <div>
                   <div style="font-family:var(--font-mono);font-size:0.8rem;color:var(--neon-cyan);letter-spacing:0.12em;">{{ currentMode.name }} BENEFITS</div>
-                  <h4 style="font-size:1.32rem;margin:6px 0 14px;">{{ currentMode.ko }} 기대 효과</h4>
+                  <h3 style="font-size:1.32rem;margin:6px 0 14px;">{{ currentMode.ko }} 기대 효과</h3>
                   <ul class="check-list"><li v-for="b in currentMode.benefits" :key="b"><span class="check-dot">✓</span><span>{{ b }}</span></li></ul>
                 </div>
               </div>
               <div class="depth-box">
                 <div style="font-family:var(--font-mono);font-size:0.82rem;font-weight:700;color:var(--text-secondary);margin-bottom:14px;">PENETRATION DEPTH (표피 → 진피 → SMAS 3.0mm+)</div>
                 <div class="depth-bars">
-                  <div class="depth-item">
-                    <div class="depth-header"><span>Laser (표피층)</span><strong class="depth-val">0.5mm</strong></div>
-                    <div class="depth-track"><div class="depth-fill laser" style="width:24%;"></div></div>
-                  </div>
-                  <div class="depth-item">
-                    <div class="depth-header"><span>RF / 초음파</span><strong class="depth-val">1.5mm</strong></div>
-                    <div class="depth-track"><div class="depth-fill rf" style="width:54%;"></div></div>
-                  </div>
-                  <div class="depth-item">
-                    <div class="depth-header"><span style="color:var(--neon-cyan);font-weight:800;">THE CELLJET</span><strong class="depth-val" style="color:var(--neon-cyan);">3.0mm+ SMAS</strong></div>
-                    <div class="depth-track"><div class="depth-fill celljet" style="width:96%;"></div></div>
-                  </div>
+                  <div class="depth-item"><div class="depth-header"><span>Laser (표피층)</span><strong class="depth-val">0.5mm</strong></div><div class="depth-track"><div class="depth-fill laser" style="width:24%;"></div></div></div>
+                  <div class="depth-item"><div class="depth-header"><span>RF / 초음파</span><strong class="depth-val">1.5mm</strong></div><div class="depth-track"><div class="depth-fill rf" style="width:54%;"></div></div></div>
+                  <div class="depth-item"><div class="depth-header"><span style="color:var(--neon-cyan);font-weight:800;">THE CELLJET</span><strong class="depth-val" style="color:var(--neon-cyan);">3.0mm+ SMAS</strong></div><div class="depth-track"><div class="depth-fill celljet" style="width:96%;"></div></div></div>
                 </div>
               </div>
             </div>
@@ -391,10 +659,7 @@
           <div class="compare-mobile-cards">
             <div v-for="row in cellJetComparison" :key="row.metric" class="glass-card compare-m-card">
               <div class="compare-m-title">{{ row.metric }}</div>
-              <div class="compare-m-neon">
-                <span class="compare-m-badge">NEON CELL × THE CELLJET</span>
-                <div class="compare-m-neon-val">{{ row.neon }}</div>
-              </div>
+              <div class="compare-m-neon"><span class="compare-m-badge">NEON CELL × THE CELLJET</span><div class="compare-m-neon-val">{{ row.neon }}</div></div>
               <div class="compare-m-others">
                 <div class="compare-m-other-row"><span class="compare-m-other-lbl">수술 · 침습</span><span class="compare-m-other-val">{{ row.surgery }}</span></div>
                 <div class="compare-m-other-row"><span class="compare-m-other-lbl">에어젯 / HIFU</span><span class="compare-m-other-val">{{ row.hifu }}</span></div>
@@ -404,267 +669,135 @@
         </div>
       </section>
 
-      <!-- Care Lineup -->
-      <section id="solutions" class="section">
+      <!-- ==================== DEVICE / NEUROBRAIN ==================== -->
+      <section v-else-if="currentRoute === '/device/neurobrain'" class="section">
         <div class="container">
-          <div class="section-header center">
-            <div class="eyebrow"><span class="eyebrow-dot"></span>SPECIALIZED CARE PORTFOLIO</div>
-            <h2 class="section-title">피부·멜라닌·Y존·병의원 확장까지<br /><span class="gradient-text">NEON CELL 토탈 라인업</span></h2>
-            <p class="section-desc">클리닉과 에스테틱 현장에서 즉시 수익화할 수 있는 검증된 특화 솔루션 포트폴리오입니다.</p>
+          <div class="section-header">
+            <div class="eyebrow"><span class="eyebrow-dot"></span>DEVICE · NEUROBRAIN EEG &amp; NEUROFEEDBACK</div>
+            <h1 class="section-title">뉴로브레인 <span class="gradient-text">뇌파분석 &amp; 자동화 뉴로피드백</span></h1>
+            <p class="section-desc">원신호 대비 <strong>95% 정확성</strong>의 무선 뇌파 계측과 <strong>0.5초 초고속 피드백</strong>, AWS 클라우드 원격 제어 및 AI 자동 해석 보고서(BFAR·BLEA)를 결합한 차세대 두뇌건강 증진 플랫폼입니다.</p>
+          </div>
+          <div class="hero-metrics" style="margin-bottom:36px;">
+            <div v-for="item in neuroBrainStats" :key="item.title" class="metric-card">
+              <div class="metric-value">{{ item.stat }}</div>
+              <div class="metric-label">{{ item.title }}</div>
+              <div class="metric-sub">{{ item.desc }}</div>
+            </div>
           </div>
           <div style="text-align:center;">
             <div class="tab-bar">
-              <button v-for="tab in solutionTabs" :key="tab.id" type="button" class="tab-btn" :class="{ active: activeTab === tab.id }" @click="activeTab = tab.id">{{ tab.label }}</button>
+              <button v-for="t in nbTabs" :key="t.id" type="button" class="tab-btn" :class="{ active: activeNbTab === t.id }" @click="activeNbTab = t.id">{{ t.label }}</button>
             </div>
           </div>
-          <div v-if="activeTab === 'articel'">
-            <div class="lineup-split" style="margin-bottom:24px;">
-              <div class="glass-card" style="overflow:hidden;">
-                <img src="./public/images/articel-water.jpg" alt="ARTICEL Recovery Ampoule &amp; Recovery Cream Duo" class="lineup-hero-img" style="object-position:center center;" />
-                <div style="padding:32px;">
-                  <div style="display:flex;align-items:center;gap:10px;margin-bottom:12px;flex-wrap:wrap;">
-                    <span class="cert-pill">의학 · 생물학 · 공학 협업</span>
-                    <span class="cert-pill">미백 · 주름 · 보습 3중 기능성</span>
-                    <span class="cert-pill">에어리스 산화차단</span>
-                  </div>
-                  <h3 style="font-size:1.72rem;margin-bottom:10px;">아티셀 <span class="gradient-text">Awaken the Memory of Light</span></h3>
-                  <p style="font-size:1.02rem;color:var(--text-secondary);line-height:1.75;">ST1 줄기세포 연구소에서 의학박사·생물학 전문가·기계공학박사가 직접 개발한 <strong>병원급 줄기세포 스킨 리커버리 듀오</strong>. 병·의원 시술용 줄기세포 배양액을 그대로 담아 세포 본연의 빛과 자생력을 되살립니다.</p>
-                  <div class="area-tags">
-                    <span v-for="t in ['Gentle Touch','Balanced Care','Stem Cell Science','시술 후 회복','노화·민감성 피부']" :key="t" class="cert-pill" style="font-size:0.82rem;">#{{ t }}</span>
-                  </div>
-                </div>
-              </div>
-              <div style="display:flex;flex-direction:column;gap:20px;">
-                <div v-for="prod in articelProducts" :key="prod.name" class="glass-card" style="padding:30px;">
-                  <div style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:12px;margin-bottom:14px;">
-                    <div>
-                      <div style="font-family:var(--font-mono);font-size:0.82rem;font-weight:700;color:var(--neon-cyan);">{{ prod.step }} · {{ prod.volume }}</div>
-                      <h4 style="font-size:1.38rem;margin-top:4px;">{{ prod.ko }}</h4>
-                      <div style="font-family:var(--font-display);font-size:0.92rem;color:var(--text-muted);">{{ prod.name }}</div>
-                    </div>
-                    <div style="text-align:right;">
-                      <div class="stat-badge-xl">{{ prod.ppm }}</div>
-                      <div style="font-size:0.82rem;color:var(--text-muted);margin-top:2px;">줄기세포 배양액</div>
-                    </div>
-                  </div>
-                  <ul class="bullet-list" style="margin-bottom:16px;"><li v-for="h in prod.highlights" :key="h">{{ h }}</li></ul>
-                  <div class="articel-tip-bar">
-                    <span style="font-family:var(--font-mono);font-size:0.78rem;font-weight:800;color:var(--neon-cyan);">{{ prod.tipLabel }}</span>
-                    <span style="font-size:0.92rem;color:var(--text-primary);">{{ prod.tip }}</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="three-col-grid">
-              <div v-for="p in articelPillars" :key="p.num" class="glass-card" style="padding:28px;">
-                <div class="stat-badge-xl" style="margin-bottom:10px;">{{ p.num }}</div>
-                <div style="font-size:1.18rem;font-weight:800;margin-bottom:8px;">{{ p.title }}</div>
-                <p style="font-size:0.96rem;color:var(--text-secondary);line-height:1.68;">{{ p.desc }}</p>
-              </div>
-            </div>
-          </div>
-          <div v-if="activeTab === 'dermapink'">
-            <div class="lineup-split">
-              <div class="glass-card" style="overflow:hidden;">
-                <img src="./public/images/dermapink-kit.jpg" alt="DermaPink Ampoule &amp; Cream Kit" class="lineup-hero-img" />
-                <div style="padding:32px;">
-                  <div style="display:flex;align-items:center;gap:10px;margin-bottom:10px;">
-                    <span class="rose-badge">단 3일 생기 변화</span>
-                    <span class="rose-badge">무통 · 저자극</span>
-                  </div>
-                  <h3 style="font-size:1.65rem;margin-bottom:12px;">더마핑크 <span class="gradient-rose">핑크빛 3단계 멜라닌 케어</span></h3>
-                  <p style="font-size:1.02rem;color:var(--text-secondary);line-height:1.75;">억지 미백이 아닌 멜라닌 흐름을 부드럽게 정돈하는 임상 프로토콜. 전문가용 앰플(2ml×10)과 홈케어 크림(10g)으로 자연스러운 핑크빛 혈색을 완성합니다.</p>
-                  <div class="area-tags"><span v-for="a in ['유륜','입술','팔꿈치','무릎','겨드랑이','Y존·외음부','엉덩이밑','뒷목']" :key="a" class="area-tag">#{{ a }}</span></div>
-                </div>
-              </div>
-              <div style="display:flex;flex-direction:column;gap:20px;">
-                <div class="glass-card" style="padding:30px;">
-                  <div style="font-family:var(--font-mono);font-size:0.82rem;font-weight:700;color:var(--neon-rose);margin-bottom:16px;">3-STEP MELANIN REGULATION</div>
-                  <div style="display:flex;flex-direction:column;gap:16px;">
-                    <div v-for="s in dermaPinkSteps" :key="s.step" class="step-row">
-                      <div class="step-pill">{{ s.step }}</div>
-                      <div>
-                        <div style="font-weight:800;font-size:1.12rem;">{{ s.ko }} <span style="font-family:var(--font-mono);font-size:0.82rem;color:var(--text-muted);margin-left:6px;">{{ s.en }}</span></div>
-                        <p style="font-size:0.96rem;color:var(--text-secondary);margin-top:5px;">{{ s.desc }}</p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div class="derma-products-grid">
-                  <div v-for="p in dermaPinkProducts" :key="p.name" class="glass-card" style="padding:24px;">
-                    <div style="font-family:var(--font-display);font-weight:800;font-size:1.2rem;color:var(--neon-cyan);">{{ p.name }}</div>
-                    <div style="font-size:0.9rem;color:var(--text-muted);margin:4px 0 14px;">{{ p.spec }}</div>
-                    <div v-for="g in p.groups" :key="g.cat" style="margin-bottom:12px;">
-                      <div style="font-size:0.92rem;font-weight:700;color:var(--text-primary);">{{ g.cat }}</div>
-                      <div style="font-size:0.88rem;color:var(--text-secondary);line-height:1.55;">{{ g.ing }}</div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div v-if="activeTab === 'winer'">
+
+          <div v-if="activeNbTab === 'devices'">
             <div class="glass-card card-pad" style="margin-bottom:24px;">
-              <div style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:18px;margin-bottom:30px;">
-                <div>
-                  <div style="font-family:var(--font-mono);font-size:0.82rem;color:var(--neon-rose);letter-spacing:0.14em;">Y-ZONE &amp; INNER CELLULAR ANTI-AGING</div>
-                  <h3 style="font-size:1.75rem;margin-top:6px;">위너스템셀(Winer Stem Cell) &amp; 락토W뷰티케어</h3>
-                  <p style="font-size:1.04rem;color:var(--text-secondary);margin-top:8px;max-width:740px;">여성 시크릿 존 항염·탄력 회복부터 남성 골반저·전립선 활력까지 — <strong>미국 FDA NDC 승인 원료</strong>와 <strong>KCL 품질검사</strong>로 안전성을 입증했습니다.</p>
-                </div>
-                <div style="display:flex;gap:10px;flex-wrap:wrap;">
-                  <span class="cert-pill">US FDA NDC 승인</span><span class="cert-pill">KCL 시험성적서</span><span class="cert-pill">약산성 pH 4.3</span>
-                </div>
+              <div class="nb-tag">NASA BIOFEEDBACK ORIGIN · STRUCTURAL BRAIN PLASTICITY</div>
+              <h2 style="font-size:1.5rem;margin:8px 0 12px;">비약물 뉴로피드백 원리 &amp; MRI 검증 뇌 구조 변화</h2>
+              <p style="color:var(--text-secondary);font-size:0.98rem;margin-bottom:22px;">1960년대 미국 NASA 우주비행사 치료에서 발전한 뇌파 바이오피드백으로, 필요한 뇌파는 강화하고 불필요한 뇌파는 억제해 뇌의 항상성과 자기조절능력을 높입니다. (<em>Ghaziri et al.</em> MRI 검증)</p>
+              <div class="nb-flow-grid" style="margin-bottom:22px;">
+                <div v-for="(step, idx) in mriSteps" :key="step" class="nb-flow-step"><div class="nb-tag">STEP 0{{ idx + 1 }}</div><div style="font-weight:700;margin-top:4px;">{{ step }}</div></div>
               </div>
-              <div class="three-col-grid">
-                <div v-for="ing in winerCoreIngredients" :key="ing.title" class="inner-card">
-                  <div style="font-family:var(--font-mono);font-size:0.84rem;font-weight:700;color:var(--neon-cyan);margin-bottom:10px;">{{ ing.badge }}</div>
-                  <div style="font-weight:800;font-size:1.2rem;margin-bottom:10px;">{{ ing.title }}</div>
-                  <p style="font-size:0.96rem;color:var(--text-secondary);line-height:1.7;">{{ ing.desc }}</p>
-                </div>
-              </div>
-              <div style="margin-top:26px;padding:22px 24px;border-radius:16px;background:rgba(6,11,20,0.65);border:1px solid var(--border-subtle);">
-                <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
-                  <strong style="font-size:1.05rem;">특허 질 유산균 4종이 지키는 건강한 약산성 생태계</strong>
-                  <span style="font-family:var(--font-mono);color:var(--neon-cyan);font-weight:700;">OPTIMAL pH 4.3</span>
-                </div>
-                <div class="ph-scale-bar">
-                  <div class="ph-step">pH 2.0<br />강산성</div>
-                  <div class="ph-step active">pH 4.3<br />★ 최적 약산성</div>
-                  <div class="ph-step">pH 5.5<br />약산성</div>
-                  <div class="ph-step">pH 7.0<br />중성</div>
-                  <div class="ph-step">pH 8.5<br />약알칼리</div>
-                  <div class="ph-step">pH 10<br />알칼리</div>
-                  <div class="ph-step">pH 12<br />강알칼리</div>
-                </div>
+              <div class="two-col-grid">
+                <div class="nb-subbox"><div style="font-weight:800;color:var(--neon-cyan);margin-bottom:8px;">건강 개선 영역</div><p style="font-size:0.94rem;color:var(--text-secondary);">ADHD, 틱, 자폐 스펙트럼, 간질, 치매 예방, 우울감, 불면증(불면 시 치매 확률 50%↑), 만성 스트레스 완화</p></div>
+                <div class="nb-subbox"><div style="font-weight:800;color:#c4b5fd;margin-bottom:8px;">학습 · 퍼포먼스 개선</div><p style="font-size:0.94rem;color:var(--text-secondary);">학습부진 해소, 주의집중력·작업기억력 강화, 정서 안정 및 사회성·성적 향상</p></div>
               </div>
             </div>
-            <div class="two-col-benefits">
-              <div class="glass-card" style="padding:32px;">
-                <div style="font-weight:800;font-size:1.24rem;color:var(--neon-rose);margin-bottom:16px;">♀ 여성 시크릿 존 · 항노화 솔루션</div>
-                <ul class="bullet-list">
-                  <li>직접 분사형 특허 질 유산균(락토W)으로 압도적 도달 효율</li>
-                  <li>질 세포 면역 강화, 항염·항균 케어 및 콜라겐 조직 복원</li>
-                  <li>골반저근 탄력 정상화 및 생식 노화 근본 예방</li>
-                  <li>자극·알레르기·내성 걱정 없는 일상 케어 가능</li>
-                </ul>
-              </div>
-              <div class="glass-card" style="padding:32px;">
-                <div style="font-weight:800;font-size:1.24rem;color:var(--neon-cyan);margin-bottom:16px;">♂ 남성 골반저 · 전립선 활력 솔루션</div>
-                <ul class="bullet-list">
-                  <li>꼬리뼈~치골 골반저근 강화 및 코어 체형 정상화</li>
-                  <li>자율신경 연계 전립선·비뇨생식기 활력 증진</li>
-                  <li>척추·요통·둔부 근육 활성화 및 다운에이징 시너지</li>
-                  <li>더셀젯 스페셜 모드 결합 시 심부 케어 극대화</li>
-                </ul>
+            <div class="two-col-grid">
+              <div v-for="dev in neuroBrainDevices" :key="dev.code" class="glass-card" style="padding:28px;">
+                <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px;"><span class="nb-tag">{{ dev.code }}</span><span class="nb-pill">{{ dev.tag }}</span></div>
+                <h3 style="font-size:1.28rem;margin-bottom:10px;">{{ dev.title }}</h3>
+                <p style="font-size:0.95rem;color:var(--text-secondary);line-height:1.7;">{{ dev.desc }}</p>
               </div>
             </div>
           </div>
-          <div v-if="activeTab === 'expansion'">
-            <div class="three-col-grid">
-              <div v-for="prog in expansionPrograms" :key="prog.category" class="glass-card" style="padding:32px;">
-                <div style="font-size:2rem;color:var(--neon-cyan);margin-bottom:14px;">{{ prog.icon }}</div>
-                <h3 style="font-size:1.32rem;margin-bottom:18px;">{{ prog.category }}</h3>
-                <ul class="bullet-list"><li v-for="item in prog.items" :key="item">{{ item }}</li></ul>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
 
-      <!-- QEEG-32FX Brain Diagnostics -->
-      <section id="qeeg" class="section">
-        <div class="container">
-          <div class="section-header">
-            <div class="eyebrow"><span class="eyebrow-dot"></span>BRAIN MAPPING &amp; AI DIAGNOSTICS · QEEG-32FX</div>
-            <h2 class="section-title">MRI·CT로 보이지 않는 뇌의 조기 신호,<br /><span class="gradient-text">디지털·정량화 뇌파검사 32FX</span></h2>
-            <p class="section-desc">각성 뇌파·광자극(PS)·과호흡(HV) 검사부터 2D/3D 브레인 맵핑 및 AI 임상 요약 리포트까지 한 대로 완성하는 <strong>건강보험 급여 적용 하이브리드 뇌파 진단 시스템</strong>입니다.</p>
-            <div class="qeeg-cert-row">
-              <span class="cert-chip">KFDA 의료기기 인증 (제인 16-4863호)</span>
-              <span class="cert-chip">GMP · ISO 13485</span>
-              <span class="cert-chip violet">대한신경과의사회 · 서울대병원 임상협약</span>
-              <span class="cert-chip">건강보험 요양급여 적용</span>
+          <div v-if="activeNbTab === 'reports'">
+            <div class="two-col-grid" style="margin-bottom:24px;">
+              <div v-for="rep in neuroBrainReports" :key="rep.title" class="glass-card" style="padding:30px;">
+                <span class="nb-pill" style="margin-bottom:12px;display:inline-block;">{{ rep.badge }}</span>
+                <h3 style="font-size:1.35rem;margin-bottom:14px;">{{ rep.title }}</h3>
+                <ul class="bullet-list"><li v-for="item in rep.items" :key="item">{{ item }}</li></ul>
+              </div>
             </div>
-          </div>
-          <div class="sim-grid" style="margin-bottom:32px;">
             <div class="glass-card card-pad">
-              <div style="font-family:var(--font-mono);font-size:0.82rem;font-weight:700;color:var(--neon-cyan);letter-spacing:0.14em;">ONE-STOP INSURANCE PROTOCOL</div>
-              <h3 style="font-size:1.38rem;margin:4px 0 18px;">32FX 한 대로 끝내는 4단계 뇌파 검사</h3>
-              <div class="qeeg-tab-grid">
-                <button v-for="(tab, key) in qeegWorkflowTabs" :key="key" type="button" class="mode-btn" :class="{ active: activeQeegStep === key }" @click="activeQeegStep = key">
-                  <div style="font-family:var(--font-mono);font-size:0.78rem;font-weight:700;color:var(--neon-cyan);">{{ tab.code }}</div>
-                  <div style="font-weight:800;font-size:1.04rem;margin-top:2px;">{{ tab.label }}</div>
-                </button>
-              </div>
-              <div class="qeeg-detail-box">
-                <div style="font-weight:800;font-size:1.15rem;color:var(--text-primary);margin-bottom:8px;">{{ currentQeegStep.title }}</div>
-                <p style="font-size:0.96rem;color:var(--text-secondary);line-height:1.7;margin-bottom:14px;">{{ currentQeegStep.desc }}</p>
-                <ul class="qeeg-check-list"><li v-for="pt in currentQeegStep.points" :key="pt"><span style="color:var(--neon-cyan);font-weight:800;">✓</span><span>{{ pt }}</span></li></ul>
-              </div>
-            </div>
-            <div class="glass-card card-pad" style="display:flex;flex-direction:column;justify-content:space-between;gap:22px;">
-              <div>
-                <div style="font-family:var(--font-mono);font-size:0.82rem;font-weight:700;color:var(--neon-cyan);letter-spacing:0.14em;">QUANTITATIVE SPECTRUM ANALYSIS</div>
-                <h3 style="font-size:1.38rem;margin:4px 0 18px;">주파수 대역별 정량 브레인 맵핑</h3>
-                <div class="wave-bars">
-                  <div v-for="w in brainWaves" :key="w.name" class="wave-item">
-                    <div class="wave-header"><span><strong :style="{ color: w.color }">{{ w.name }}</strong> · {{ w.role }}</span><strong class="wave-hz">{{ w.hz }}</strong></div>
-                    <div class="wave-track"><div class="wave-fill" :style="{ width: w.width, background: w.bg }"></div></div>
+              <div class="nb-tag">QUANTITATIVE SCORING &amp; AI NARRATIVE REPORT</div>
+              <h3 style="font-size:1.35rem;margin:8px 0 14px;">2분 개폐안 검사(BWM) · 5분 정밀검사 즉시 다국어 출력</h3>
+              <p style="font-size:0.96rem;color:var(--text-secondary);margin-bottom:20px;">검사 종료 즉시 한국어·영어·중국어 12P 정밀보고서 또는 2P 요약보고서와 함께 <strong>AI 자동 해석 서술형 리포트</strong>가 생성됩니다.</p>
+              <div class="two-col-grid">
+                <div class="nb-subbox">
+                  <div style="font-weight:800;color:var(--neon-cyan);margin-bottom:10px;">긍정 영향요인 평가 기준</div>
+                  <div class="score-rows">
+                    <div class="score-row"><span>86점 이상</span><strong style="color:var(--neon-cyan);">매우 우수</strong></div>
+                    <div class="score-row"><span>71 ~ 85점</span><strong>우수</strong></div>
+                    <div class="score-row"><span>56 ~ 70점</span><span style="color:var(--text-secondary);">보통</span></div>
+                    <div class="score-row"><span>41 ~ 55점</span><span style="color:#fbbf24;">부족</span></div>
+                    <div class="score-row"><span>40점 이하</span><span style="color:#ff7ba9;">매우 부족</span></div>
+                  </div>
+                </div>
+                <div class="nb-subbox">
+                  <div style="font-weight:800;color:var(--neon-rose);margin-bottom:10px;">방해요인 평가 기준</div>
+                  <div class="score-rows">
+                    <div class="score-row"><span>25점 이하</span><strong style="color:var(--neon-cyan);">매우 양호</strong></div>
+                    <div class="score-row"><span>26 ~ 50점</span><strong>양호 · 관리</strong></div>
+                    <div class="score-row"><span>51 ~ 75점</span><span style="color:#fbbf24;">주의 · 개선 권장</span></div>
+                    <div class="score-row"><span>76점 이상</span><strong style="color:#ff7ba9;">반드시 개선 필요</strong></div>
                   </div>
                 </div>
               </div>
-              <div class="qeeg-specs-mini">
-                <div v-for="s in qeegSpecs" :key="s.stat" class="qeeg-spec-tile">
-                  <div class="stat-badge-xl" style="font-size:1.32rem;">{{ s.stat }}</div>
-                  <div style="font-weight:700;font-size:0.96rem;margin:4px 0;">{{ s.title }}</div>
-                  <div style="font-size:0.84rem;color:var(--text-secondary);line-height:1.5;">{{ s.desc }}</div>
-                </div>
+            </div>
+          </div>
+
+          <div v-if="activeNbTab === 'training'">
+            <div class="glass-card card-pad" style="margin-bottom:24px;">
+              <div class="nb-tag">AWS GLOBAL CLOUD · ZERO-ERROR REMOTE TRAINING</div>
+              <h2 style="font-size:1.48rem;margin:8px 0 12px;">관리자·사용자 분리 운영 &amp; 글로벌 클라우드 원격 프로토콜</h2>
+              <p style="font-size:0.96rem;color:var(--text-secondary);margin-bottom:22px;">전문가(관리자)가 원격으로 훈련 프로토콜을 셋팅하면 사용자 단말에서 <strong>훈련 오류 Zero</strong>로 자동 실행됩니다. AWS 클라우드 서버를 통해 한국·중국·말레이시아·홍콩·태국·페루·우크라이나(전쟁피해자 트라우마 치유 사업)·방글라데시 등 전 세계 센터를 실시간 통합 관리합니다.</p>
+              <div class="three-col-grid">
+                <div class="nb-subbox"><div class="stat-badge-xl">20종</div><div style="font-weight:800;margin:6px 0 4px;">Basic Training 애니메이션</div><p style="font-size:0.88rem;color:var(--text-secondary);">직관적 시청각 피드백 및 영화·동영상 시청 훈련 지원</p></div>
+                <div class="nb-subbox"><div class="stat-badge-xl">10종</div><div style="font-weight:800;margin:6px 0 4px;">Sensory-Motor 기능성 게임</div><p style="font-size:0.88rem;color:var(--text-secondary);">사격·레이저·낚시·활쏘기·모양맞추기 등 SMR 활성화</p></div>
+                <div class="nb-subbox"><div class="stat-badge-xl">18종</div><div style="font-weight:800;margin:6px 0 4px;">표준 훈련 프로토콜</div><p style="font-size:0.88rem;color:var(--text-secondary);">회당 30분 · 주 3회 · 기본 30회 + 모바일 <strong>Top Brain Club</strong></p></div>
               </div>
             </div>
           </div>
-          <div style="margin-bottom:36px;">
-            <div style="margin-bottom:20px;">
-              <div style="font-family:var(--font-mono);font-size:0.82rem;font-weight:700;color:var(--neon-cyan);letter-spacing:0.14em;">QEEG-32FX AI SUMMARY REPORT</div>
-              <h3 style="font-size:1.5rem;margin-top:4px;">뇌파(QEEG)로 분석하는 6대 뇌건강 지수 &amp; 주요 적응증</h3>
-            </div>
-            <div class="features-6-grid" style="margin-top:0;">
-              <div v-for="idx in qeegHealthIndices" :key="idx.code" class="glass-card feature-card">
-                <div style="font-family:var(--font-mono);font-size:0.8rem;font-weight:700;color:var(--neon-cyan);">{{ idx.code }} · {{ idx.en }}</div>
-                <div style="font-size:1.16rem;font-weight:800;color:var(--text-primary);">{{ idx.title }}</div>
-                <p style="font-size:0.94rem;color:var(--text-secondary);line-height:1.65;">{{ idx.desc }}</p>
-                <div class="qeeg-tag-row"><span v-for="t in idx.tags" :key="t" class="qeeg-tag">#{{ t }}</span></div>
+
+          <div v-if="activeNbTab === 'evidence'">
+            <div class="three-col-grid" style="margin-bottom:24px;">
+              <div class="glass-card" style="padding:28px;">
+                <div class="nb-tag">ACADEMIC &amp; GOV PROJECTS</div>
+                <h3 style="font-size:1.24rem;margin:8px 0 12px;">학술 논문 25+편 &amp; 정부사업</h3>
+                <ul class="bullet-list">
+                  <li>SCI급 국제학술지(<em>Brain Sciences, 2021</em>) 등 논문 25여 편 검증</li>
+                  <li>2014~2026 다수 정부지원사업 선정 (사용적합성·헬스케어 실증·AI활용)</li>
+                  <li>개발: 한국비엔에스교육문화진흥원 · 한국뇌건강연구소 (이협의 원장)</li>
+                </ul>
+              </div>
+              <div class="glass-card" style="padding:28px;">
+                <div class="nb-tag">IP · CERTIFICATIONS</div>
+                <h3 style="font-size:1.24rem;margin:8px 0 12px;">특허 · 인증 · 상표권 7종</h3>
+                <ul class="bullet-list">
+                  <li>KC · CE 인증 획득</li>
+                  <li>뇌파 제어 완구 특허등록(제10-1857175호) &amp; 뉴로옵티마 특허출원(제10-2023-0090132호)</li>
+                  <li>상표권 7종 (뉴로브레인 · 탑브레인클럽 · 뉴로슬리핑 · 1% CLUB 등)</li>
+                </ul>
+              </div>
+              <div class="glass-card" style="padding:28px;">
+                <div class="nb-tag">EXPERT ACADEMY · 14 HOURS</div>
+                <h3 style="font-size:1.24rem;margin:8px 0 12px;">전문가 교육 &amp; 민간자격 5종</h3>
+                <ul class="bullet-list">
+                  <li>14시간 체계적 전문가 양성 교육 과정</li>
+                  <li>뇌교육상담사 · 브레인코칭 지도사 · 브레인 심리 상담사 · 메타인지 태권도 지도자 · 바른체형 지도사</li>
+                </ul>
               </div>
             </div>
-          </div>
-          <div>
-            <div style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:12px;margin-bottom:16px;">
-              <div>
-                <div style="font-family:var(--font-mono);font-size:0.82rem;font-weight:700;color:var(--neon-cyan);letter-spacing:0.14em;">HEALTH INSURANCE REIMBURSEMENT (2024 기준)</div>
-                <h3 style="font-size:1.48rem;margin-top:4px;">건강보험 요양급여 수가 안내</h3>
-              </div>
-              <span class="qeeg-warn-pill">※ 광자극(PS)·과호흡(HV) 검사 필수 병행 시 보험 급여 적용</span>
-            </div>
-            <div class="table-wrap compare-desktop" style="margin-top:0;">
-              <table class="compare-table">
-                <thead><tr><th>분류번호 / 코드</th><th>검사 항목</th><th class="col-neon">의원</th><th>병원 이상</th><th class="col-neon">한방병원</th></tr></thead>
-                <tbody>
-                  <tr v-for="row in qeegInsuranceTable" :key="row.code">
-                    <td><strong>{{ row.category }}</strong> <span style="font-family:var(--font-mono);font-size:0.86rem;color:var(--text-muted);margin-left:6px;">{{ row.code }}</span></td>
-                    <td>{{ row.desc }}</td>
-                    <td class="col-neon" style="font-family:var(--font-mono);">{{ row.clinic }}</td>
-                    <td style="font-family:var(--font-mono);color:var(--text-secondary);">{{ row.hospital }}</td>
-                    <td class="col-neon" style="font-family:var(--font-mono);">{{ row.koreanMed }}</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-            <div class="compare-mobile-cards" style="margin-top:0;">
-              <div v-for="row in qeegInsuranceTable" :key="row.code" class="glass-card compare-m-card">
-                <div class="compare-m-title">{{ row.category }} · <span style="font-family:var(--font-mono);color:var(--neon-cyan);">{{ row.code }}</span></div>
-                <div style="font-size:0.92rem;color:var(--text-secondary);margin-bottom:12px;">{{ row.desc }}</div>
-                <div class="qeeg-m-price-grid">
-                  <div class="qeeg-m-price-box highlight"><span class="qeeg-m-lbl">의원</span><strong class="qeeg-m-val">{{ row.clinic }}</strong></div>
-                  <div class="qeeg-m-price-box"><span class="qeeg-m-lbl">병원 이상</span><strong class="qeeg-m-val">{{ row.hospital }}</strong></div>
-                  <div class="qeeg-m-price-box highlight"><span class="qeeg-m-lbl">한방병원</span><strong class="qeeg-m-val">{{ row.koreanMed }}</strong></div>
+            <div class="glass-card card-pad">
+              <div class="nb-tag">TARGET MARKETS</div>
+              <h3 style="font-size:1.35rem;margin:8px 0 18px;">핵심 도입 시장 및 활용 시나리오</h3>
+              <div class="two-col-grid">
+                <div v-for="t in neuroBrainTargets" :key="t.target" class="nb-subbox">
+                  <div style="font-weight:800;font-size:1.08rem;color:var(--neon-cyan);margin-bottom:6px;">{{ t.target }}</div>
+                  <div style="font-size:0.92rem;margin-bottom:4px;"><strong>핵심 니즈:</strong> {{ t.need }}</div>
+                  <div style="font-size:0.9rem;color:var(--text-secondary);"><strong>활용 방안:</strong> {{ t.usage }}</div>
                 </div>
               </div>
             </div>
@@ -672,12 +805,94 @@
         </div>
       </section>
 
-      <!-- Partner Ecosystem -->
-      <section id="partner" class="section">
+      <!-- ==================== DEVICE / DYNAMIC BALANCE ==================== -->
+      <section v-else-if="currentRoute === '/device/dynamic-balance'" class="section">
         <div class="container">
           <div class="section-header">
-            <div class="eyebrow"><span class="eyebrow-dot"></span>ST1 B2B NETWORK &amp; ACADEMY</div>
-            <h2 class="section-title">전국 <span class="gradient-text">30+ 파트너 병·의원</span>과 함께하는<br />턴키(Turnkey) 재생 플랫폼</h2>
+            <div class="eyebrow"><span class="eyebrow-dot"></span>DEVICE · COMPUTERIZED STABILOMETRY (FX731)</div>
+            <h1 class="section-title">다이나믹 밸런스 <span class="gradient-text">자동평형검사 &amp; 동적 균형 분석</span></h1>
+            <p class="section-desc">m-CTSIB 검사를 자동화해 전정기능을 객관적으로 평가하고, 정적 1종·동적 4종의 5가지 측정 모드로 체중심(COP) 변화를 정밀 분석하는 <strong>요양급여 대상 확인 의료기기(코드 FX731)</strong>입니다.</p>
+          </div>
+          <div class="db-badge-row">
+            <span class="db-chip">요양급여 코드 FX731 (접수번호 W2601193)</span>
+            <span class="db-chip">의료기기 제조신고 1등급 (제신 25-260호)</span>
+            <span class="db-chip violet">GS인증 1등급 · KC인증 · 국내특허</span>
+            <span class="db-chip rose">이석증 · 전정신경염 · 메니에르병 · 어지럼증</span>
+          </div>
+          <div class="hero-metrics" style="margin-bottom:32px;">
+            <div class="metric-card"><div class="metric-value">5<span class="metric-unit">Mode</span></div><div class="metric-label">정적 1종 · 동적 4종</div><div class="metric-sub">양발·한발 지지 균형 비교</div></div>
+            <div class="metric-card"><div class="metric-value">FX731</div><div class="metric-label">행위요양급여 확인</div><div class="metric-sub">2026.8.12 심평원 대상 확인</div></div>
+            <div class="metric-card"><div class="metric-value">4.4<span class="metric-unit">kg</span></div><div class="metric-label">DB-5M-24001 초경량</div><div class="metric-sub">557×436×33mm · 충전식 배터리</div></div>
+            <div class="metric-card"><div class="metric-value">PDF</div><div class="metric-label">상세 리포트 &amp; 게임</div><div class="metric-sub">화면 조회 · PDF 저장 · 출력 · 타겟게임</div></div>
+          </div>
+          <div class="two-col-grid" style="margin-bottom:24px;">
+            <div class="glass-card card-pad">
+              <div class="nb-tag">5 MEASUREMENT MODES</div>
+              <h2 style="font-size:1.4rem;margin:8px 0 18px;">기능적 동작 5가지 측정 모드</h2>
+              <div style="display:flex;flex-direction:column;gap:12px;">
+                <div v-for="m in dynamicBalanceModes" :key="m.mode" class="db-list-card">
+                  <span class="db-mode-badge">{{ m.mode }}</span>
+                  <div><div style="font-weight:800;font-size:1.04rem;">{{ m.title }}</div><p style="font-size:0.92rem;color:var(--text-secondary);margin-top:3px;">{{ m.desc }}</p></div>
+                </div>
+              </div>
+            </div>
+            <div class="glass-card card-pad">
+              <div class="nb-tag">m-CTSIB PROTOCOL · FX731</div>
+              <h2 style="font-size:1.4rem;margin:8px 0 18px;">자동평형검사 5단계 프로토콜</h2>
+              <div style="display:flex;flex-direction:column;gap:12px;">
+                <div v-for="p in dynamicBalanceProtocols" :key="p.step" class="db-list-card">
+                  <span class="db-mode-badge violet">STEP {{ p.step }}</span>
+                  <div><div style="font-weight:800;font-size:1.04rem;">{{ p.name }} <span style="font-size:0.84rem;color:var(--neon-cyan);font-weight:600;margin-left:6px;">{{ p.target }}</span></div><p style="font-size:0.9rem;color:var(--text-secondary);margin-top:3px;">감각 평가: {{ p.senses }}</p></div>
+                </div>
+              </div>
+              <div class="db-insurance-box">
+                <div class="nb-tag">요양급여 대상 확인 (2026.8.12)</div>
+                <p style="font-size:0.9rem;color:var(--text-secondary);margin-top:6px;line-height:1.65;">건강보험심사평가원 「국민건강보험 요양급여의 기준에 관한 규칙」 제9조의2에 따라 다이나믹 밸런스(제8802호)를 <strong>행위 요양급여대상(너-731 자동평형검사 유사)</strong>으로 확인하였습니다.</p>
+              </div>
+            </div>
+          </div>
+          <div class="three-col-grid">
+            <div class="glass-card" style="padding:28px;">
+              <div class="nb-tag">HARDWARE SPECS</div>
+              <h3 style="font-size:1.22rem;margin:8px 0 14px;">제품 사양 (DB-5M-24001)</h3>
+              <div class="db-spec-rows">
+                <div class="db-spec-row"><span>품목명</span><strong>운동실조 모화기</strong></div>
+                <div class="db-spec-row"><span>측정 방식</span><strong>밸런스 인덱스 기반</strong></div>
+                <div class="db-spec-row"><span>본체 크기</span><strong>557 × 436 × 33 mm</strong></div>
+                <div class="db-spec-row"><span>본체 무게</span><strong>약 4.4 kg</strong></div>
+                <div class="db-spec-row"><span>전원</span><strong>DC 5V 1A / 충전식</strong></div>
+                <div class="db-spec-row"><span>결과 제공</span><strong>화면 · PDF · 출력</strong></div>
+              </div>
+            </div>
+            <div class="glass-card" style="padding:28px;">
+              <div class="nb-tag">REPORT &amp; VALIDATION</div>
+              <h3 style="font-size:1.22rem;margin:8px 0 14px;">4대 분석 지표 &amp; 임상 논문</h3>
+              <ul class="bullet-list">
+                <li><strong>4대 리포트 지표</strong>: 좌우·앞뒤 체중 분포, 균형 등급화(Z-score), 체형 타입 분류, COP 이동 경로</li>
+                <li><em>Int J Environ Res Public Health (2025)</em> 임상연구논문</li>
+                <li><em>Int J Sports Exercise (2023)</em> 정적·동적 균형 검증</li>
+                <li>일상환경 기반 실사용 검증 완료</li>
+              </ul>
+            </div>
+            <div class="glass-card" style="padding:28px;">
+              <div class="nb-tag">DEPLOYMENT SITES</div>
+              <h3 style="font-size:1.22rem;margin:8px 0 14px;">다양한 활용 현장</h3>
+              <ul class="bullet-list">
+                <li><strong>의료기관 실증 및 균형 평가</strong>: 병원 · 한방병원 · 한의원 · 보건기관</li>
+                <li><strong>학교 · 공공기관 건강 체험존</strong>: 학생, 교직원, 지역주민</li>
+                <li><strong>전시 · 기업 헬스케어</strong>: 학회 시연, 기업 임직원 건강관리</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== PARTNERS ==================== -->
+      <section v-else-if="currentRoute === '/partners'" class="section">
+        <div class="container">
+          <div class="section-header">
+            <div class="eyebrow"><span class="eyebrow-dot"></span>PARTNERS · B2B NETWORK &amp; ACADEMY</div>
+            <h1 class="section-title">전국 <span class="gradient-text">30+ 파트너 병·의원</span>과 함께하는<br />턴키(Turnkey) 재생 플랫폼</h1>
             <p class="section-desc">특허 41건 · 매출 31.9배 성장의 <strong>주식회사 에스티원(ST1)</strong>이 원천기술 공급부터 진단 연계, 아카데미 교육, 원내 마케팅까지 전 과정을 동행합니다.</p>
           </div>
           <div class="partner-layout">
@@ -685,10 +900,7 @@
               <div v-for="step in partnerSteps" :key="step.num" class="glass-card" style="padding:30px;">
                 <div style="display:flex;gap:18px;align-items:flex-start;">
                   <div class="partner-num">{{ step.num }}</div>
-                  <div>
-                    <h3 style="font-size:1.24rem;margin-bottom:8px;">{{ step.title }}</h3>
-                    <p style="font-size:0.98rem;color:var(--text-secondary);line-height:1.72;">{{ step.desc }}</p>
-                  </div>
+                  <div><h2 style="font-size:1.24rem;margin-bottom:8px;">{{ step.title }}</h2><p style="font-size:0.98rem;color:var(--text-secondary);line-height:1.72;">{{ step.desc }}</p></div>
                 </div>
               </div>
               <div class="glass-card st1-stats-strip">
@@ -699,13 +911,15 @@
             </div>
             <div class="glass-card card-pad">
               <div style="font-family:var(--font-mono);font-size:0.82rem;color:var(--neon-cyan);letter-spacing:0.14em;">PARTNERSHIP &amp; DEMO REQUEST</div>
-              <h3 style="font-size:1.5rem;margin:6px 0 10px;">NEON CELL 도입 · 제휴 상담 신청</h3>
+              <h2 style="font-size:1.5rem;margin:6px 0 10px;">NEON CELL 도입 · 제휴 상담 신청</h2>
               <p style="font-size:0.98rem;color:var(--text-secondary);margin-bottom:26px;">병·의원, 한방병원, 에스테틱 샵, 대리점 및 아카데미 문의를 남겨주시면 ST1 전담 컨설턴트가 맞춤형 제안서와 데모 일정을 안내해 드립니다.</p>
               <form v-if="!submitted" @submit.prevent="submitForm" class="form-grid">
+                <input v-model="form.botcheck" type="text" name="_honey" tabindex="-1" autocomplete="off" style="display:none;" />
                 <div class="form-field"><label class="form-label">기관 / 상호명 *</label><input v-model="form.org" type="text" class="form-input" placeholder="예: 명가 한방병원 / OO클리닉" required /></div>
                 <div class="form-field"><label class="form-label">담당자 성함 *</label><input v-model="form.name" type="text" class="form-input" placeholder="성함 및 직함" required /></div>
                 <div class="form-field"><label class="form-label">연락처 *</label><input v-model="form.phone" type="tel" class="form-input" placeholder="010-0000-0000" required /></div>
-                <div class="form-field">
+                <div class="form-field"><label class="form-label">회신 이메일 (선택)</label><input v-model="form.email" type="email" class="form-input" placeholder="name@clinic.com" /></div>
+                <div class="form-field full">
                   <label class="form-label">파트너 유형</label>
                   <select v-model="form.type" class="form-select">
                     <option value="병·의원 / 한방병원">병·의원 / 한방병원</option>
@@ -716,18 +930,34 @@
                 </div>
                 <div class="form-field full">
                   <label class="form-label">관심 분야 (복수 선택 가능)</label>
-                  <div class="chip-select-wrap">
-                    <button v-for="interest in interestOptions" :key="interest" type="button" class="chip-toggle" :class="{ selected: form.interests.includes(interest) }" @click="toggleInterest(interest)">{{ interest }}</button>
-                  </div>
+                  <div class="chip-select-wrap"><button v-for="interest in interestOptions" :key="interest" type="button" class="chip-toggle" :class="{ selected: form.interests.includes(interest) }" @click="toggleInterest(interest)">{{ interest }}</button></div>
                 </div>
                 <div class="form-field full"><label class="form-label">상세 문의 내용</label><textarea v-model="form.message" rows="3" class="form-textarea" placeholder="보유 장비 연계, 데모 시연 요청, 아카데미 일정 등 궁금한 내용을 남겨주세요."></textarea></div>
-                <div class="form-field full" style="margin-top:8px;"><button type="submit" class="btn btn-primary" style="width:100%;">NEON CELL 맞춤 제안서 요청하기</button></div>
+                <div v-if="sendError" class="form-field full">
+                  <div class="error-banner">
+                    <div>{{ sendError }}</div>
+                    <a :href="mailtoHref" class="btn btn-secondary btn-sm" style="margin-top:10px;">메일 앱으로 직접 발송하기 ({{ recipientEmail }})</a>
+                  </div>
+                </div>
+                <div class="form-field full" style="margin-top:8px;"><button type="submit" class="btn btn-primary" style="width:100%;" :disabled="isSending">{{ isSending ? '전송 중입니다...' : 'NEON CELL 맞춤 제안서 요청하기' }}</button></div>
               </form>
               <div v-else class="success-panel">
                 <div style="font-size:2.2rem;color:var(--neon-cyan);margin-bottom:10px;">✦</div>
-                <h4 style="font-size:1.35rem;margin-bottom:10px;">상담 신청이 정상 접수되었습니다</h4>
-                <p style="font-size:1rem;color:var(--text-secondary);margin-bottom:20px;"><strong>{{ form.org }}</strong> ({{ form.name }}) 담당자님, 선택하신 <strong>{{ form.interests.join(', ') || 'NEON CELL 토탈 솔루션' }}</strong>에 대한 표준 제안서와 함께 빠르게 연락드리겠습니다.</p>
-                <button type="button" class="btn btn-secondary btn-sm" @click="resetForm">추가 문의 작성하기</button>
+                <h3 style="font-size:1.35rem;margin-bottom:10px;">제안서 요청 메일이 발송되었습니다</h3>
+                <p style="font-size:1rem;color:var(--text-secondary);margin-bottom:16px;"><strong>{{ form.org }}</strong> ({{ form.name }}) 담당자님, 선택하신 <strong>{{ form.interests.join(', ') || 'NEON CELL 토탈 솔루션' }}</strong> 문의 내역이 ST1 담당 메일(<strong>{{ recipientEmail }}</strong>)로 전달되었습니다.</p>
+                <div v-if="needsActivation" class="activation-note">최초 1회 수신 인증 메일이 <strong>{{ recipientEmail }}</strong>로 발송되었습니다. 메일함(또는 스팸함)에서 <strong>Activate Form</strong>을 한 번 클릭해 주시면 이후 즉시 수신됩니다.</div>
+                <button type="button" class="btn btn-secondary btn-sm" style="margin-top:14px;" @click="resetForm">추가 문의 작성하기</button>
+              </div>
+            </div>
+          </div>
+
+          <div style="margin-top:44px;">
+            <div class="eyebrow" style="margin-bottom:16px;"><span class="eyebrow-dot"></span>CLINIC &amp; AESTHETIC EXPANSION PROGRAMS</div>
+            <div class="three-col-grid">
+              <div v-for="prog in expansionPrograms" :key="prog.category" class="glass-card" style="padding:30px;">
+                <div style="font-size:1.85rem;color:var(--neon-cyan);margin-bottom:12px;">{{ prog.icon }}</div>
+                <h3 style="font-size:1.24rem;margin-bottom:16px;">{{ prog.category }}</h3>
+                <ul class="bullet-list"><li v-for="item in prog.items" :key="item">{{ item }}</li></ul>
               </div>
             </div>
           </div>
@@ -740,19 +970,34 @@
       <div class="container">
         <div class="footer-grid">
           <div>
-            <neon-cell-logo variant="dark" :size="42"></neon-cell-logo>
-            <p style="font-size:0.95rem;color:var(--text-muted);margin-top:16px;max-width:360px;line-height:1.75;">NEON CELL은 세포배양 원천기술 기반 재생의료 기업 주식회사 에스티원(ST1)이 선보이는 차세대 재생 바이오 통합 브랜드입니다.</p>
+            <a href="#/" aria-label="NEON CELL Home"><neon-cell-logo variant="dark" :size="40"></neon-cell-logo></a>
+            <p style="font-size:0.9rem;color:var(--text-muted);margin-top:16px;max-width:340px;line-height:1.7;">NEON CELL은 세포배양 원천기술 기반 재생의료 기업 주식회사 에스티원(ST1)이 선보이는 차세대 재생 바이오 통합 브랜드입니다.</p>
           </div>
           <div>
             <div style="font-weight:700;font-size:1rem;margin-bottom:12px;">주식회사 에스티원 (ST1 INC.)</div>
             <div style="font-size:0.92rem;color:var(--text-muted);line-height:1.9;">대표자: 윤용준 · Tel: <a href="tel:055-322-3602" style="color:var(--neon-cyan);">055-322-3602</a><br />Email: <a href="mailto:sales2@artipore.com" style="color:var(--neon-cyan);">sales2@artipore.com</a><br />본사: 부산시 기장군 정관읍 용수공단2길 41<br />연구소·공장: 경남 김해시 주촌면 소망길 88 메디컬센터 201/202/501/502</div>
           </div>
           <div>
-            <div style="font-weight:700;font-size:1rem;margin-bottom:12px;">Official Channels</div>
-            <div style="font-size:0.92rem;color:var(--text-muted);line-height:1.95;">Web: <a href="http://www.st-1.co.kr" target="_blank" rel="noopener" style="color:var(--neon-cyan);">www.st-1.co.kr</a><br />Platform: <a href="http://www.artipore.com" target="_blank" rel="noopener" style="color:var(--neon-cyan);">www.artipore.com</a><br />인증: 벤처기업 · 의료기기 제조/판매 · 기업부설연구소</div>
+            <div style="font-weight:700;font-size:0.96rem;margin-bottom:12px;">Sitemap &amp; Channels</div>
+            <div class="footer-sitemap">
+              <a href="#/brand/bi">BRAND · BI</a>
+              <a href="#/brand/organization">BRAND · 조직도</a>
+              <a href="#/material/exosome">엑소좀 사이언스</a>
+              <a href="#/material/articel">아티셀 스킨 리커버리</a>
+              <a href="#/material/dermapink">더마핑크 멜라닌케어</a>
+              <a href="#/material/winer">위너스템셀 · Y존</a>
+              <a href="#/device/celljet">더셀젯</a>
+              <a href="#/device/neurobrain">뉴로브레인</a>
+              <a href="#/device/dynamic-balance">다이나믹 밸런스</a>
+              <a href="#/partners">PARTNERS</a>
+            </div>
+            <div style="font-size:0.84rem;color:var(--text-muted);line-height:1.8;margin-top:12px;">
+              Web: <a href="http://www.st-1.co.kr" target="_blank" rel="noopener" style="color:var(--neon-cyan);">www.st-1.co.kr</a> ·
+              <a href="http://www.artipore.com" target="_blank" rel="noopener" style="color:var(--neon-cyan);">www.artipore.com</a>
+            </div>
           </div>
         </div>
-        <div style="border-top:1px solid var(--border-subtle);padding-top:26px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:0.88rem;color:var(--text-muted);">
+        <div style="border-top:1px solid var(--border-subtle);padding-top:24px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:0.84rem;color:var(--text-muted);">
           <span>© 2026 ST1 INC. · NEON CELL. All rights reserved.</span>
           <span>Regenerative Bio × AI-Driven Anti-Aging Platform</span>
         </div>
@@ -816,18 +1061,46 @@
     createApp({
       components: { NeonCellLogo },
       setup() {
+        const menuGroups = [
+          { key: 'brand', label: 'BRAND', prefix: '/brand/', children: [{ label: 'BI', route: '/brand/bi' }, { label: '조직도', route: '/brand/organization' }] },
+          { key: 'material', label: 'MATERIAL', prefix: '/material/', children: [{ label: '엑소좀 사이언스', route: '/material/exosome' }, { label: '아티셀 스킨 리커버리', route: '/material/articel' }, { label: '더마핑크 멜라닌케어', route: '/material/dermapink' }, { label: '위너스템셀 · Y존 이너케어', route: '/material/winer' }] },
+          { key: 'device', label: 'DEVICE', prefix: '/device/', children: [{ label: '더셀젯', route: '/device/celljet' }, { label: '뉴로브레인', route: '/device/neurobrain' }, { label: '다이나믹 밸런스', route: '/device/dynamic-balance' }] }
+        ];
+
+        const routeCatalog = {};
+        menuGroups.forEach(g => {
+          g.children.forEach(c => {
+            routeCatalog[c.route] = { group: g.label, label: c.label, siblings: g.children };
+          });
+        });
+        routeCatalog['/partners'] = { group: 'PARTNERS', label: 'B2B 네트워크 & 도입 문의', siblings: [] };
+
+        const parseHash = () => {
+          const raw = window.location.hash.replace(/^#/, '');
+          if (!raw || raw === '/' || raw === 'top') return '/';
+          return routeCatalog[raw] ? raw : '/';
+        };
+
+        const currentRoute = ref(parseHash());
+        const activeMeta = computed(() => routeCatalog[currentRoute.value] || null);
         const isScrolled = ref(false);
         const mobileOpen = ref(false);
+        const openGroup = ref('');
         const activeTheme = ref('dark');
         const activeMetric = ref('concentration');
         const activeMode = ref('face');
         const intensity = ref(5);
         const shotHz = ref(3);
-        const activeTab = ref('articel');
-        const activeQeegStep = ref('awake');
+        const activeNbTab = ref('devices');
         const submitted = ref(false);
         const toastMsg = ref('');
         let toastTimer = null;
+
+        const isGroupActive = (group) => currentRoute.value.startsWith(group.prefix);
+        const onDesktopEnter = (key) => { if (window.innerWidth > 1024) openGroup.value = key; };
+        const onDesktopLeave = () => { if (window.innerWidth > 1024) openGroup.value = ''; };
+        const toggleGroup = (key) => { openGroup.value = openGroup.value === key ? '' : key; };
+        const closeAll = () => { mobileOpen.value = false; openGroup.value = ''; };
 
         const showToast = (msg) => {
           toastMsg.value = msg;
@@ -835,25 +1108,16 @@
           toastTimer = setTimeout(() => { toastMsg.value = ''; }, 2600);
         };
 
-        const navItems = [
-          { label: 'BI 시스템', href: '#bi' },
-          { label: '엑소좀 사이언스', href: '#science' },
-          { label: '더셀젯 기술', href: '#tech' },
-          { label: '케어 라인업', href: '#solutions' },
-          { label: '뇌파진단 32FX', href: '#qeeg' },
-          { label: 'ST1 파트너십', href: '#partner' }
+        const homePillars = [
+          { code: '01 · BRAND', title: 'BRAND', accent: '#00F0D8', desc: '빛과 세포의 정밀 재생 철학을 담은 NEON CELL 브랜드 아이덴티티와 ST1 조직 체계를 소개합니다.', links: [{ label: 'BI', href: '#/brand/bi', sub: '심볼 마크 · 컬러 팔레트 · 타이포그래피 가이드' }, { label: '조직도', href: '#/brand/organization', sub: 'ST1 · NEON CELL 조직 구성 안내' }] },
+          { code: '02 · MATERIAL', title: 'MATERIAL', accent: '#7B61FF', desc: '상위 1~5% 와튼젤리 엑소좀부터 병원급 스킨 리커버리, 멜라닌·Y존 이너케어 원천 포뮬러.', links: [{ label: '엑소좀 사이언스', href: '#/material/exosome', sub: '5.84×10⁸/mL 고순도 · 115.8nm 초균일 NTA 검증' }, { label: '아티셀 스킨 리커버리', href: '#/material/articel', sub: '줄기세포 배양액 100,000ppm 앰플 & 크림 듀오' }, { label: '더마핑크 멜라닌케어', href: '#/material/dermapink', sub: '단 3일 생기 변화 · 3단계 무통 멜라닌 리듬 케어' }, { label: '위너스템셀 · Y존 이너케어', href: '#/material/winer', sub: 'US FDA NDC 원료 · 특허 유산균 pH 4.3' }] },
+          { code: '03 · DEVICE', title: 'DEVICE', accent: '#FF4D8D', desc: '무바늘 정밀 약물 전달부터 뇌파 뉴로피드백, 요양급여 자동평형검사까지 검증된 메디컬 장비.', links: [{ label: '더셀젯', href: '#/device/celljet', sub: '무바늘 3mm+ 침투 · 1MHz 고주파 · 630nm LED' }, { label: '뉴로브레인', href: '#/device/neurobrain', sub: '95% 정확도 뇌파분석 · 원격 뉴로피드백 · AI 리포트' }, { label: '다이나믹 밸런스', href: '#/device/dynamic-balance', sub: '요양급여 FX731 자동평형검사 · 5-Mode 균형 분석' }] }
         ];
-        const biThemes = [
-          { id: 'dark', label: 'Obsidian Dark' },
-          { id: 'light', label: 'Clinical Light' },
-          { id: 'accent', label: 'Bio-Cyan' }
-        ];
-        const solutionTabs = [
-          { id: 'articel', label: '아티셀 스킨 리커버리' },
-          { id: 'dermapink', label: '더마핑크 멜라닌케어' },
-          { id: 'winer', label: '위너스템셀 · Y존 이너케어' },
-          { id: 'expansion', label: '병·의원 & 에스테틱 확장' }
-        ];
+
+        const biThemes = [{ id: 'dark', label: 'Obsidian Dark' }, { id: 'light', label: 'Clinical Light' }, { id: 'accent', label: 'Bio-Cyan' }];
+        const nbTabs = [{ id: 'devices', label: '원리 & 디바이스' }, { id: 'reports', label: 'BFAR·BLEA · AI 리포트' }, { id: 'training', label: '클라우드 · 자동 훈련' }, { id: 'evidence', label: '학술 · 자격 · 도입처' }];
+        const mriSteps = ['뇌세포 증가', '뇌세포 크기 증가', '신경 교세포 증가', '백질·회백질 구조 변화', '뇌기능 실질 개선'];
+
         const heroMetrics = [
           { value: '5.84×10⁸', unit: '/mL', label: '와튼젤리 고순도 엑소좀 농도', sub: '글루타치온 모니터링 선별' },
           { value: '115.8', unit: 'nm', label: '초균일 나노 엑소좀 입자', sub: '표준편차 34.0nm · 모공 대비 초미세' },
@@ -868,42 +1132,10 @@
           { name: 'Clinical Pearl', role: 'Pure Typography', hex: '#F4F8FC' }
         ];
         const exosomeBenchmarks = {
-          concentration: {
-            label: '파티클 농도 (/mL)', higherIsBetter: true,
-            insight: '선별된 상위 1~5% 엘리트 와튼젤리 줄기세포 유래 고농도 엑소좀 (타사 K 대비 2.9배)',
-            items: [
-              { name: 'NEON CELL (CEN EV)', display: '5.84e+08', value: 5.84, max: 6.5, highlight: true },
-              { name: '타사 E Exosome', display: '5.26e+08', value: 5.26, max: 6.5, highlight: false },
-              { name: '타사 K Exosome', display: '2.00e+08', value: 2.0, max: 6.5, highlight: false }
-            ]
-          },
-          meanSize: {
-            label: '평균 입자 크기 (nm)', higherIsBetter: false,
-            insight: '50~200nm 핵심 나노 구간에 정확히 안착한 115.8nm 초미세 입자로 높은 피부 침투율 구현',
-            items: [
-              { name: 'NEON CELL (CEN EV)', display: '115.8 nm', value: 115.8, max: 320, highlight: true },
-              { name: '타사 K Exosome', display: '189.6 nm', value: 189.6, max: 320, highlight: false },
-              { name: '타사 E Exosome', display: '302.2 nm', value: 302.2, max: 320, highlight: false }
-            ]
-          },
-          medianSize: {
-            label: '중간값 크기 (nm)', higherIsBetter: false,
-            insight: '중간값 106.5nm — 불순물 응집 없이 순수 나노 엑소좀 중심으로 정제됨을 입증',
-            items: [
-              { name: 'NEON CELL (CEN EV)', display: '106.5 nm', value: 106.5, max: 260, highlight: true },
-              { name: '타사 K Exosome', display: '126.2 nm', value: 126.2, max: 260, highlight: false },
-              { name: '타사 E Exosome', display: '235.4 nm', value: 235.4, max: 260, highlight: false }
-            ]
-          },
-          deviation: {
-            label: '입자 크기 편차 (nm)', higherIsBetter: false,
-            insight: '편차 34.0nm의 압도적 균일도 — 타사 E(123.9nm) 대비 3.6배 정밀한 단일 피크 분포',
-            items: [
-              { name: 'NEON CELL (CEN EV)', display: '34.0 nm', value: 34.0, max: 140, highlight: true },
-              { name: '타사 K Exosome', display: '89.9 nm', value: 89.9, max: 140, highlight: false },
-              { name: '타사 E Exosome', display: '123.9 nm', value: 123.9, max: 140, highlight: false }
-            ]
-          }
+          concentration: { label: '파티클 농도 (/mL)', higherIsBetter: true, insight: '선별된 상위 1~5% 엘리트 와튼젤리 줄기세포 유래 고농도 엑소좀 (타사 K 대비 2.9배)', items: [{ name: 'NEON CELL (CEN EV)', display: '5.84e+08', value: 5.84, max: 6.5, highlight: true }, { name: '타사 E Exosome', display: '5.26e+08', value: 5.26, max: 6.5, highlight: false }, { name: '타사 K Exosome', display: '2.00e+08', value: 2.0, max: 6.5, highlight: false }] },
+          meanSize: { label: '평균 입자 크기 (nm)', higherIsBetter: false, insight: '50~200nm 핵심 나노 구간에 정확히 안착한 115.8nm 초미세 입자로 높은 피부 침투율 구현', items: [{ name: 'NEON CELL (CEN EV)', display: '115.8 nm', value: 115.8, max: 320, highlight: true }, { name: '타사 K Exosome', display: '189.6 nm', value: 189.6, max: 320, highlight: false }, { name: '타사 E Exosome', display: '302.2 nm', value: 302.2, max: 320, highlight: false }] },
+          medianSize: { label: '중간값 크기 (nm)', higherIsBetter: false, insight: '중간값 106.5nm — 불순물 응집 없이 순수 나노 엑소좀 중심으로 정제됨을 입증', items: [{ name: 'NEON CELL (CEN EV)', display: '106.5 nm', value: 106.5, max: 260, highlight: true }, { name: '타사 K Exosome', display: '126.2 nm', value: 126.2, max: 260, highlight: false }, { name: '타사 E Exosome', display: '235.4 nm', value: 235.4, max: 260, highlight: false }] },
+          deviation: { label: '입자 크기 편차 (nm)', higherIsBetter: false, insight: '편차 34.0nm의 압도적 균일도 — 타사 E(123.9nm) 대비 3.6배 정밀한 단일 피크 분포', items: [{ name: 'NEON CELL (CEN EV)', display: '34.0 nm', value: 34.0, max: 140, highlight: true }, { name: '타사 K Exosome', display: '89.9 nm', value: 89.9, max: 140, highlight: false }, { name: '타사 E Exosome', display: '123.9 nm', value: 123.9, max: 140, highlight: false }] }
         };
         const exosomeQuestions = [
           { badge: 'TOP 1~5%', q: '엘리트 와튼젤리 줄기세포', a: '탯줄 와튼젤리 유래 줄기세포 중 세포 품질관리 시스템으로 엄선한 상위 1~5% 핵심 세포만 사용합니다.' },
@@ -954,52 +1186,64 @@
           { badge: '글로벌 특허 · pH 4.3', title: '특허 질 유산균 4종 (락토W뷰티케어)', desc: '한국(VG.Q1), 스웨덴(LB931), 이탈리아(IMC 501 / IMC 502) 특허 유산균 배합으로 건강한 약산성 pH 4.3 환경을 유지합니다.' },
           { badge: '세포 재생 펩타이드', title: '면역세포 배양액 콤플렉스', desc: 'Phyto-NEP, IFN-γ, EGF, aFGF, IGF-2 등 핵심 세포 신호 인자가 콜라겐 조직 재생과 골반저·생식계 탄력 및 면역 활력을 촉진합니다.' }
         ];
+        const neuroBrainStats = [
+          { stat: '95%', title: '원신호 대비 정확성', desc: 'One Chip 기술 하모닉 노이즈 최소화 · 115,200bps 전송' },
+          { stat: '0.5초', title: '초고속 피드백', desc: '이동평균법 역치 자동 조절 · 훈련 오류 제로화' },
+          { stat: '25+편', title: '학술·학위 논문 검증', desc: 'SCI급(Brain Sciences 2021) 포함 국내외 연구 입증' },
+          { stat: '2분', title: '즉시 보고서 생성', desc: 'BFAR·BLEA 2P/12P 자동 분석 & AI 서술형 리포트' }
+        ];
+        const neuroBrainDevices = [
+          { code: 'DEVICE 01', title: '2채널 블루투스 헤드밴드', tag: '전전두엽 측정 · 훈련', desc: '무선 블루투스 방식으로 유선 흔들림 잡파를 최소화하고, 전전두엽 뇌파 측정과 뉴로피드백 훈련을 간편하게 수행합니다.' },
+          { code: 'DEVICE 02', title: '2채널 전문가용 측정기', tag: '10-20 국제표준 전극', desc: '국제표준 10-20 전극배치법에 따라 뇌 전체 부위의 뇌파를 정밀 측정·분석하고 맞춤형 훈련을 제공합니다.' },
+          { code: 'DEVICE 03', title: '뉴로옵티마 (Neuroptima)', tag: 'PC 없는 단독 훈련 · 특허출원', desc: '컴퓨터 없이 헤드밴드 자체만으로 5가지 모드(Alpha·SMR·Beta·Othmer·Balance) 청각 피드백 훈련이 가능합니다.' },
+          { code: 'DEVICE 04', title: '뇌파 제어 완구 & NeuroBOT', tag: '특허등록 · AI 코칭 로드맵', desc: '뇌파로 제어하는 자동차·기차·로봇(특허 제10-1857175호)과 실시간 움직임·잡파를 코칭하는 NeuroBOT AI 시스템으로 확장합니다.' }
+        ];
+        const neuroBrainReports = [
+          { badge: 'BFAR · 일반/성인', title: '뇌 기능 분석 보고서 (12P / 2P)', items: ['3D 뇌파 그래프 & Power Spectrum', '인지기능 · 기본 뇌 활용능력 · 주의력 · 집중력', '좌우뇌 균형 · 뇌 안정도 · 정서/행동 성향', '수면문제 · 산만도 · 정신/육체적 스트레스 점수화'] },
+          { badge: 'BLEA · 학생/학원', title: '뇌 기반 학습효율 분석 보고서', items: ['2분 BWM 개폐안 검사로 즉시 출력 (한·영·중)', '학습 동기 · 기본 학습능력 · 학습 방해요인 진단', 'AI 자동 해석 서술형 보고서 및 개선 우선순위 제시', '입학 상담·정기 추적·학부모 피드백 활용'] }
+        ];
+        const neuroBrainTargets = [
+          { target: '학원 · 교육기관', need: '주의력·집중력 향상, 학습동기 진단', usage: '입학 상담, BLEA 정기 진단, 맞춤형 훈련' },
+          { target: '아동발달 · 심리상담소', need: 'ADHD·정서·행동 비약물 솔루션', usage: '뇌파 평가 + 감각-운동(S-M) 기능성 게임 10종' },
+          { target: '고령자 복지 · 치매센터', need: '인지기능 저하 및 치매 예방', usage: '성인·노인 BFAR 보고서 + 인지 뉴로피드백' },
+          { target: '건기식 · 약국 · B2C', need: '섭취 전후 효과 검증 및 홈케어', usage: '2P 뇌파 비교 보고서, 모바일 Top Brain Club' }
+        ];
+        const dynamicBalanceModes = [
+          { mode: 'Mode 1', title: '바로 선 자세', desc: '양발이 바닥에 닿은 기본 자세에서 체중심(COP) 분포와 미세 흔들림을 측정합니다.' },
+          { mode: 'Mode 2', title: '옆 굽힘 자세', desc: '상체를 좌우로 기울이는 동작 중 체중심 변화를 측정해 좌우 비대칭성을 분석합니다.' },
+          { mode: 'Mode 3', title: '앞뒤 굽힘 자세', desc: '상체를 앞뒤로 기울이는 동작 중 전후 방향 균형 제어 특성을 정밀 평가합니다.' },
+          { mode: 'Mode 4', title: '쪼그려 앉고 일어서기', desc: '고관절·무릎·발목의 굽힘과 폄 동작에서 발생하는 균형 불안정성을 확인합니다.' },
+          { mode: 'Mode 5', title: '한 발 서기 자세', desc: '한발 지지 상태의 체중심 변화를 양발 지지와 비교해 취약 방향을 도출합니다.' }
+        ];
+        const dynamicBalanceProtocols = [
+          { step: '01', name: '눈 뜨고 30초 검사', target: '기본평형 능력', senses: '시각 · 전정감각 · 고유수용성' },
+          { step: '02', name: '눈 감고 30초 검사', target: '체성감각 능력', senses: '전정감각 · 고유수용성' },
+          { step: '03', name: '폼패드, 눈 뜨고 30초', target: '시각 및 전정기관', senses: '시각 · 전정감각' },
+          { step: '04', name: '폼패드, 눈 감고 30초', target: '전정기관 단독 능력', senses: '전정감각 집중 평가' },
+          { step: '05', name: '균형 5-Mode 검사', target: '기능적 동작 균형', senses: '압력중심(COP) · 체형 분석' }
+        ];
         const expansionPrograms = [
           { category: '에스테틱 & 아카데미', icon: '✦', items: ['미백 · 주름 · 항노화 표준 영업제안서', '더마핑크 멜라닌 케어 (3일 내 변화)', '남녀 Y존 · 시크릿 존 이너 케어', '왁싱 · 반영구 · 문제성 발톱 프로그램', '더셀젯 교육 아카데미 & 자격증 관리'] },
-          { category: '병·의원 진단 연계 (수가/실손)', icon: '◈', items: ['뉴런플렉스 / QEEG-32FX 뇌파검사 (8·16·24ch)', 'PRP 신의료기술 (실손 연계)', '3D 바디스캐너 인체종합보고서', '코로나이저 심혈관 정밀검사', '헤마퓨어 광양자 혈액정화 시스템'] },
+          { category: '병·의원 진단 연계 (수가/실손)', icon: '◈', items: ['뉴로브레인 뇌파분석 · 뉴로피드백 시스템', '다이나믹 밸런스 자동평형검사 (FX731 요양급여)', 'PRP 신의료기술 (실손 연계)', '3D 바디스캐너 인체종합보고서', '헤마퓨어 광양자 혈액정화 시스템'] },
           { category: '와튼젤리 & 차세대 파이프라인', icon: '❖', items: ['첨생법 연계 와튼젤리 치료 · VIP 항노화', '퀀텀 발생기 (수액·앰플 처리기) & 치료기', '수면장애 전용 케어 디바이스 (샘플 완료)', '더마글루 (병의원 · 약국 · 가정용 · 기업용)', 'ST1 AI 맞춤 추천 · 경과 추적 CRM'] }
         ];
-        const qeegWorkflowTabs = {
-          awake: { code: 'STEP 01', label: '각성 뇌파 (Awake)', title: '간편한 캡(Cap) 방식 · 3분 약식 측정 & 실시간 잡음 제거', desc: '개별 센서 부착 없이 전용 QEEG Cap으로 10~50kΩ 임피던스를 실시간 확인한 뒤 측정합니다. 개안/폐안 알파파 억제 평가와 AI 자동 잡음 제거로 깨끗한 Raw EEG 데이터를 확보합니다.', points: ['전용 QEEG Cap 적용 (개별 센서 방식도 지원)', '실시간 AI 잡음 제거 (움직임·근전도·눈깜빡임)', '약식 측정 기능으로 3분 내 신속 검사 가능', '실시간 2D/3D 브레인 맵핑 및 데이터 신뢰지수 제공'] },
-          ps: { code: 'STEP 02', label: '광자극 검사 (PS)', title: '환자 맞춤형 시퀀스 · 보험수가 필수 광자극(Photic Stimulation)', desc: '2Hz~22Hz 등 개별 환자 상태에 최적화된 주파수 시퀀스를 자유롭게 설정할 수 있으며, 광자극 ON/OFF 상태 표시와 알파 방추파 반응 패턴을 정밀 분석합니다.', points: ['개별 환자 맞춤형 광자극 주파수·시간 시퀀스 설정', '건강보험 요양급여 청구 필수 요건 충족', '광자극 가이드 및 반응 파형 실시간 시각화', '간질·두통·광과민성 신경 반응 정밀 평가'] },
-          hv: { code: 'STEP 03', label: '과호흡 검사 (HV)', title: '과호흡(Hyperventilation) 가이드 & 대뇌 피질 반응 평가', desc: '일반호흡과 과호흡 상태를 직관적으로 표시하고 검사 가이드를 제공하여, 광자극 검사와 함께 건강보험 급여 적용을 위한 필수 프로토콜을 32FX 한 대로 원스톱 완료합니다.', points: ['일반호흡 / 과호흡 상태 실시간 마킹 및 가이드', '광자극 + 과호흡 원스톱 진행으로 보험 삭감 예방', 'Monopolar / Bipolar 다양한 커스텀 몽타주 지원', '뇌혈류 변화에 따른 서파 출현 및 이상 패턴 포착'] },
-          ai: { code: 'STEP 04', label: 'AI 정량 리포트', title: '연령별 표준맵 비교 · 딥러닝 AI 요약 리포트 & 실시간 AI 채팅', desc: '연령별 정상 표준맵과 환자맵을 원클릭 비교하고, PDR·Coherence·Reactivity·AP Gradient 등 핵심 지표에 대한 AI 임상 요약 리포트와 치료 전후 비교를 제공합니다.', points: ['2D/3D Brain Map · LORETA MRI 템플릿 · BEAM 리포트', 'AI 분석 리포트(임상 요약) 및 AI 실시간 질의응답 채팅', '원클릭 치료 전/후 경과 비교 및 온라인 결과 확인', '국제 표준 EDF 포맷 지원 (NeuroGuide · eLORETA 완벽 호환)'] }
-        };
-        const brainWaves = [
-          { name: 'Delta', role: '깊은 수면 · 회복', hz: '0.5 ~ 4 Hz', width: '42%', color: '#38BDF8', bg: 'linear-gradient(90deg, #0284C7, #38BDF8)' },
-          { name: 'Theta', role: '이완 · 기억 · 창의', hz: '4 ~ 8 Hz', width: '58%', color: '#A78BFA', bg: 'linear-gradient(90deg, #6D28D9, #A78BFA)' },
-          { name: 'Alpha', role: '안정 각성 · 집중 준비', hz: '8 ~ 12 Hz', width: '84%', color: '#00F0D8', bg: 'linear-gradient(90deg, #00B8A9, #00F0D8)' },
-          { name: 'Beta', role: '인지 처리 · 스트레스', hz: '12 ~ 30 Hz', width: '68%', color: '#FF4D8D', bg: 'linear-gradient(90deg, #DB2777, #FF4D8D)' }
-        ];
-        const qeegHealthIndices = [
-          { code: 'INDEX 01', title: '주의력 · 집행기능 지수', en: 'Attention / Executive', desc: '집중력 유지, 계획 수립 및 과제 수행 등 전두엽 실행·통제 능력을 정량 평가합니다.', tags: ['ADHD', '학습장애', 'Peak Performance'] },
-          { code: 'INDEX 02', title: '감정조절 · 정서안정 지수', en: 'Emotion Regulation', desc: 'ACC 비율 및 감정 조절 관련 뇌 영역의 기능적 균형과 정서 안정도를 분석합니다.', tags: ['우울증', '불안·강박', 'PTSD·스트레스'] },
-          { code: 'INDEX 03', title: '뇌 노화 · 발달 유지 지수', en: 'Brain Aging & Reserve', desc: '연령별 표준 DB 대비 현재 뇌 노화 속도와 인지 기능 유지 수준을 종합 평가합니다.', tags: ['치매 조기경향', '경도인지장애', '뇌 노화'] },
-          { code: 'INDEX 04', title: '각성 · 수면 밸런스 지수', en: 'Arousal / Sleep Balance', desc: '낮 동안의 적정 각성(SEF-90)과 밤의 안정적 수면 리듬 균형을 평가합니다.', tags: ['수면장애', '만성피로', '과각성·저각성'] },
-          { code: 'INDEX 05', title: '스트레스 · 통증 저항 지수', en: 'Stress-Pain Vulnerability', desc: '스트레스 자극 민감도와 만성·신경성 통증에 대한 대뇌 저항력을 분석합니다.', tags: ['만성통증', '편두통·두통', '어지럼증'] },
-          { code: 'INDEX 06', title: '종합 뇌 웰니스 지수', en: 'Brain Wellness Index', desc: '전반적인 두뇌 건강 점수(100점 만점)와 뇌파 품질지수로 예방·항노화 관리를 설계합니다.', tags: ['두뇌건강점수', '질병 예방', '항노화 연계'] }
-        ];
-        const qeegInsuranceTable = [
-          { category: '나-614가(2)', code: 'FA141010', desc: '각성뇌파 디지털 18채널 이상 (성인)', clinic: '153,280원', hospital: '132,970원', koreanMed: '161,790원' },
-          { category: '나-614가(2)', code: 'FA141610', desc: '각성뇌파 디지털 18채널 이상 (6세 미만 50% 가산)', clinic: '204,370원', hospital: '177,300원', koreanMed: '215,720원' },
-          { category: '나-614', code: 'F6141010', desc: '각성뇌파 디지털 18채널 미만 (성인)', clinic: '105,240원', hospital: '91,300원', koreanMed: '111,080원' },
-          { category: '나-614', code: 'F6141610', desc: '각성뇌파 디지털 18채널 미만 (6세 미만 50% 가산)', clinic: '140,320원', hospital: '121,730원', koreanMed: '148,110원' }
-        ];
-        const qeegSpecs = [
-          { stat: '8~32 ch', title: '유연한 멀티 채널 구성', desc: '8·16·24·32ch 디지털 EEG + EOG·ECG·EMG 3보조채널 지원' },
-          { stat: '24-bit', title: '초정밀 저잡음 계측', desc: '내부잡음 <0.2μVrms · CMRR >100dB · 최대 2,000 SPS/ch' },
-          { stat: '2 min', title: '자동 보정기 무상 제공', desc: '국내 유일 자동 캘리브레이터 기본 제공으로 초기 정확도 영구 유지' },
-          { stat: '79.8%', title: '딥러닝 AI 임상 검증', desc: '동국대·서강대 AI 공동연구(592명 ADHD) 및 서울대병원 신경과 임상협약' }
-        ];
-        const currentQeegStep = computed(() => qeegWorkflowTabs[activeQeegStep.value]);
         const partnerSteps = [
-          { num: '01', title: '1차 정밀 진단 & 원내 유입', desc: '뇌파검사(QEEG), 경동맥 초음파, 골밀도, 3D 바디스캐너 등 기존 보유 장비 및 급여·실손 연계 항목으로 환자 1차 정밀 데이터를 확보합니다.' },
+          { num: '01', title: '1차 정밀 진단 & 원내 유입', desc: '뉴로브레인 뇌파분석, 다이나믹 밸런스(FX731 자동평형검사), 3D 바디스캐너 등 급여·비급여 연계 장비로 환자 1차 정밀 데이터를 확보합니다.' },
           { num: '02', title: '2차 NEON CELL 재생 프로토콜', desc: '진단 결과에 맞춰 와튼젤리 고순도 엑소좀, 무바늘 더셀젯, 더마핑크 멜라닌케어, 위너스템셀 등 고부가가치 맞춤형 솔루션을 적용합니다.' },
           { num: '03', title: '아카데미 · 마케팅 · 소모품 원스톱', desc: '표준 영업제안서, 원내 마케팅 지원, 실무 교육 아카데미(자격증 관리) 및 전용 앰플·실린지 안정 공급까지 ST1이 전 과정을 동행합니다.' }
         ];
-        const interestOptions = ['아티셀(ARTICEL) 스킨 리커버리 입점', '와튼젤리 고순도 엑소좀', '더셀젯(니들프리 인젝터)', '더마핑크 멜라닌케어', '위너스템셀 · 락토W', '뇌파(QEEG) · 병의원 진단연계', '교육 아카데미 · 자격증'];
+        const interestOptions = ['아티셀(ARTICEL) 스킨 리커버리 입점', '와튼젤리 고순도 엑소좀', '더셀젯(니들프리 인젝터)', '더마핑크 멜라닌케어', '위너스템셀 · 락토W', '뉴로브레인 · 다이나믹 밸런스', '교육 아카데미 · 자격증'];
 
-        const form = reactive({ org: '', name: '', phone: '', type: '병·의원 / 한방병원', interests: ['와튼젤리 고순도 엑소좀', '더셀젯(니들프리 인젝터)'], message: '' });
+        const recipientEmail = 'loveforeun@gmail.com';
+        const form = reactive({ org: '', name: '', phone: '', email: '', type: '병·의원 / 한방병원', interests: ['와튼젤리 고순도 엑소좀', '더셀젯(니들프리 인젝터)'], message: '', botcheck: '' });
+        const isSending = ref(false);
+        const sendError = ref('');
+        const needsActivation = ref(false);
+        const mailtoHref = computed(() => {
+          const subject = `[NEON CELL 파트너 상담] ${form.org} (${form.name})`;
+          const body = [`기관 / 상호명: ${form.org}`, `담당자 성함: ${form.name}`, `연락처: ${form.phone}`, `회신 이메일: ${form.email || '미입력'}`, `파트너 유형: ${form.type}`, `관심 분야: ${form.interests.join(', ') || 'NEON CELL 토탈 솔루션'}`, '', '상세 문의 내용:', form.message || '(내용 없음)'].join('\n');
+          return `mailto:${recipientEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+        });
 
         const currentBenchmark = computed(() => exosomeBenchmarks[activeMetric.value]);
         const currentMode = computed(() => cellJetModes[activeMode.value]);
@@ -1017,18 +1261,71 @@
           const i = form.interests.indexOf(item);
           if (i >= 0) form.interests.splice(i, 1); else form.interests.push(item);
         };
-        const submitForm = () => { submitted.value = true; showToast('NEON CELL 파트너 상담 신청이 접수되었습니다.'); };
-        const resetForm = () => { form.org = ''; form.name = ''; form.phone = ''; form.message = ''; submitted.value = false; };
+        const submitForm = async () => {
+          if (isSending.value) return;
+          isSending.value = true;
+          sendError.value = '';
+          needsActivation.value = false;
+          try {
+            if (window.location.protocol === 'file:') throw new Error('FILE_PROTOCOL');
+            const payload = {
+              _subject: `[NEON CELL 파트너 상담] ${form.org} (${form.name})`,
+              _template: 'table',
+              _captcha: 'false',
+              _honey: form.botcheck || '',
+              기관_상호명: form.org,
+              담당자_성함: form.name,
+              연락처: form.phone,
+              이메일: form.email || '미입력',
+              파트너_유형: form.type,
+              관심_분야: form.interests.join(', ') || 'NEON CELL 토탈 솔루션',
+              상세_문의_내용: form.message || '(내용 없음)',
+              접수_페이지: window.location.href
+            };
+            if (form.email && form.email.trim()) payload._replyto = form.email.trim();
+            const res = await fetch(`https://formsubmit.co/ajax/${recipientEmail}`, {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+              body: JSON.stringify(payload)
+            });
+            const data = await res.json().catch(() => ({}));
+            const ok = res.ok && (data.success === true || data.success === 'true' || data.ok === true);
+            if (!ok) throw new Error(data.message || 'MAIL_SEND_FAILED');
+            needsActivation.value = typeof data.message === 'string' && /activat/i.test(data.message);
+            submitted.value = true;
+            showToast(`${recipientEmail}로 맞춤 제안서 요청이 발송되었습니다.`);
+          } catch (err) {
+            sendError.value = err.message === 'FILE_PROTOCOL'
+              ? '로컬 파일(file://) 환경에서는 웹 메일 API가 제한됩니다. 아래 버튼으로 메일 앱을 열어 발송하거나 배포 사이트에서 이용해 주세요.'
+              : '메일 서버 연결 중 일시적인 오류가 발생했습니다. 잠시 후 다시 시도하시거나 아래 버튼으로 직접 발송해 주세요.';
+          } finally {
+            isSending.value = false;
+          }
+        };
+        const resetForm = () => { form.org = ''; form.name = ''; form.phone = ''; form.email = ''; form.message = ''; form.botcheck = ''; sendError.value = ''; needsActivation.value = false; submitted.value = false; };
 
         const onScroll = () => { isScrolled.value = window.scrollY > 24; };
-        onMounted(() => window.addEventListener('scroll', onScroll, { passive: true }));
-        onUnmounted(() => window.removeEventListener('scroll', onScroll));
+        const onHashChange = () => {
+          currentRoute.value = parseHash();
+          window.scrollTo({ top: 0, behavior: 'auto' });
+        };
+
+        onMounted(() => {
+          window.addEventListener('scroll', onScroll, { passive: true });
+          window.addEventListener('hashchange', onHashChange);
+        });
+        onUnmounted(() => {
+          window.removeEventListener('scroll', onScroll);
+          window.removeEventListener('hashchange', onHashChange);
+        });
 
         return {
-          isScrolled, mobileOpen, activeTheme, activeMetric, activeMode, intensity, shotHz, activeTab, activeQeegStep, submitted, toastMsg,
-          navItems, biThemes, solutionTabs, heroMetrics, brandColors, exosomeBenchmarks, exosomeQuestions,
+          menuGroups, currentRoute, activeMeta, isScrolled, mobileOpen, openGroup, activeTheme, activeMetric, activeMode, intensity, shotHz, activeNbTab, submitted, toastMsg,
+          isGroupActive, onDesktopEnter, onDesktopLeave, toggleGroup, closeAll,
+          homePillars, biThemes, nbTabs, mriSteps, heroMetrics, brandColors, exosomeBenchmarks, exosomeQuestions,
           cellJetModes, cellJetFeatures, cellJetComparison, articelProducts, articelPillars, dermaPinkSteps, dermaPinkProducts, winerCoreIngredients,
-          expansionPrograms, qeegWorkflowTabs, currentQeegStep, brainWaves, qeegHealthIndices, qeegInsuranceTable, qeegSpecs, partnerSteps, interestOptions, form, currentBenchmark, currentMode, activeLevelBand, estimatedDepth,
+          neuroBrainStats, neuroBrainDevices, neuroBrainReports, neuroBrainTargets, dynamicBalanceModes, dynamicBalanceProtocols,
+          expansionPrograms, partnerSteps, interestOptions, recipientEmail, form, isSending, sendError, needsActivation, mailtoHref, currentBenchmark, currentMode, activeLevelBand, estimatedDepth,
           copyColor, toggleInterest, submitForm, resetForm
         };
       }

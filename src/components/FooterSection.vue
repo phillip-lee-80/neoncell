@@ -3,7 +3,9 @@
     <div class="container">
       <div class="footer-grid">
         <div>
-          <NeonCellLogo variant="dark" :size="40" />
+          <a href="#/" aria-label="NEON CELL Home">
+            <NeonCellLogo variant="dark" :size="40" />
+          </a>
           <p style="font-size: 0.88rem; color: var(--text-muted); margin-top: 16px; max-width: 340px; line-height: 1.7;">
             NEON CELL은 세포배양 원천기술 기반 재생의료 기업 주식회사 에스티원(ST1)이 선보이는
             차세대 재생 바이오 통합 브랜드입니다.
@@ -23,13 +25,24 @@
         </div>
 
         <div>
-          <div style="font-weight: 700; font-size: 0.92rem; margin-bottom: 12px; color: var(--text-primary);">
-            Official Channels
+          <div style="font-weight: 700; font-size: 0.96rem; margin-bottom: 12px; color: var(--text-primary);">
+            Sitemap &amp; Channels
           </div>
-          <div style="font-size: 0.84rem; color: var(--text-muted); line-height: 1.9;">
-            Web: <a href="http://www.st-1.co.kr" target="_blank" rel="noopener" style="color: var(--neon-cyan);">www.st-1.co.kr</a><br />
-            Platform: <a href="http://www.artipore.com" target="_blank" rel="noopener" style="color: var(--neon-cyan);">www.artipore.com</a><br />
-            인증: 벤처기업 · 의료기기 제조/판매 · 기업부설연구소
+          <div class="footer-sitemap">
+            <a href="#/brand/bi">BRAND · BI</a>
+            <a href="#/brand/organization">BRAND · 조직도</a>
+            <a href="#/material/exosome">엑소좀 사이언스</a>
+            <a href="#/material/articel">아티셀 스킨 리커버리</a>
+            <a href="#/material/dermapink">더마핑크 멜라닌케어</a>
+            <a href="#/material/winer">위너스템셀 · Y존</a>
+            <a href="#/device/celljet">더셀젯</a>
+            <a href="#/device/neurobrain">뉴로브레인</a>
+            <a href="#/device/dynamic-balance">다이나믹 밸런스</a>
+            <a href="#/partners">PARTNERS</a>
+          </div>
+          <div style="font-size: 0.84rem; color: var(--text-muted); line-height: 1.8; margin-top: 12px;">
+            Web: <a href="http://www.st-1.co.kr" target="_blank" rel="noopener" style="color: var(--neon-cyan);">www.st-1.co.kr</a> ·
+            <a href="http://www.artipore.com" target="_blank" rel="noopener" style="color: var(--neon-cyan);">www.artipore.com</a>
           </div>
         </div>
       </div>

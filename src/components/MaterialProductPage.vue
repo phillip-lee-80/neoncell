@@ -1,37 +1,21 @@
 <template>
-  <section id="solutions" class="section">
+  <section class="section page-section">
     <div class="container">
-      <div class="section-header center">
-        <div class="eyebrow">
-          <span class="eyebrow-dot"></span>
-          SPECIALIZED CARE PORTFOLIO
+      <!-- ==================== ARTICEL ==================== -->
+      <div v-if="product === 'articel'">
+        <div class="section-header">
+          <div class="eyebrow">
+            <span class="eyebrow-dot"></span>
+            MATERIAL · STEM CELL SKIN RECOVERY
+          </div>
+          <h1 class="section-title">
+            아티셀 <span class="gradient-text">스킨 리커버리</span>
+          </h1>
+          <p class="section-desc">
+            의학·생물학·공학 3분야 박사 협업으로 탄생한 병원급 줄기세포 배양액 스킨 리커버리 듀오.
+          </p>
         </div>
-        <h2 class="section-title">
-          피부·멜라닌·Y존·병의원 확장까지<br />
-          <span class="gradient-text">NEON CELL 토탈 라인업</span>
-        </h2>
-        <p class="section-desc">
-          클리닉과 에스테틱 현장에서 즉시 수익화할 수 있는 검증된 특화 솔루션 포트폴리오입니다.
-        </p>
-      </div>
 
-      <div style="text-align: center;">
-        <div class="tab-bar">
-          <button
-            v-for="tab in tabs"
-            :key="tab.id"
-            type="button"
-            class="tab-btn"
-            :class="{ active: activeTab === tab.id }"
-            @click="activeTab = tab.id"
-          >
-            {{ tab.label }}
-          </button>
-        </div>
-      </div>
-
-      <!-- TAB 0: ARTICEL Skin Recovery -->
-      <div v-if="activeTab === 'articel'">
         <div class="lineup-split" style="margin-bottom: 24px;">
           <div class="glass-card" style="overflow: hidden;">
             <img
@@ -46,10 +30,10 @@
                 <span class="cert-pill">미백 · 주름 · 보습 3중 기능성</span>
                 <span class="cert-pill">에어리스 산화차단</span>
               </div>
-              <h3 style="font-size: 1.72rem; margin-bottom: 10px;">
+              <h2 style="font-size: 1.65rem; margin-bottom: 10px;">
                 아티셀 <span class="gradient-text">Awaken the Memory of Light</span>
-              </h3>
-              <p style="font-size: 1.02rem; color: var(--text-secondary); line-height: 1.75;">
+              </h2>
+              <p style="font-size: 1rem; color: var(--text-secondary); line-height: 1.75;">
                 ST1 줄기세포 연구소에서 의학박사·생물학 전문가·기계공학박사가 직접 개발한
                 <strong>병원급 줄기세포 스킨 리커버리 듀오</strong>.
                 병·의원 시술용 줄기세포 배양액을 그대로 담아 세포 본연의 빛과 자생력을 되살립니다.
@@ -69,7 +53,7 @@
                   <div style="font-family: var(--font-mono); font-size: 0.82rem; font-weight: 700; color: var(--neon-cyan);">
                     {{ prod.step }} · {{ prod.volume }}
                   </div>
-                  <h4 style="font-size: 1.38rem; margin-top: 4px;">{{ prod.ko }}</h4>
+                  <h3 style="font-size: 1.38rem; margin-top: 4px;">{{ prod.ko }}</h3>
                   <div style="font-family: var(--font-display); font-size: 0.92rem; color: var(--text-muted);">{{ prod.name }}</div>
                 </div>
                 <div style="text-align: right;">
@@ -99,20 +83,33 @@
         </div>
       </div>
 
-      <!-- TAB 1: DermaPink -->
-      <div v-if="activeTab === 'dermapink'">
+      <!-- ==================== DERMAPINK ==================== -->
+      <div v-else-if="product === 'dermapink'">
+        <div class="section-header">
+          <div class="eyebrow">
+            <span class="eyebrow-dot"></span>
+            MATERIAL · MELANIN RHYTHM CARE
+          </div>
+          <h1 class="section-title">
+            더마핑크 <span class="gradient-rose">멜라닌케어</span>
+          </h1>
+          <p class="section-desc">
+            억지 탈색이 아닌 피부 턴오버 리듬을 회복해 단 3일 만에 자연스러운 핑크빛 생기를 되찾는 저자극 임상 프로토콜.
+          </p>
+        </div>
+
         <div class="lineup-split">
           <div class="glass-card" style="overflow: hidden;">
             <img src="/images/dermapink-kit.jpg" alt="DermaPink Ampoule & Cream Kit" class="lineup-hero-img" />
             <div style="padding: 32px;">
-              <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 10px;">
+              <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 10px; flex-wrap: wrap;">
                 <span class="rose-badge">단 3일 생기 변화</span>
                 <span class="rose-badge">무통 · 저자극</span>
               </div>
-              <h3 style="font-size: 1.65rem; margin-bottom: 12px;">
+              <h2 style="font-size: 1.6rem; margin-bottom: 12px;">
                 더마핑크 <span class="gradient-rose">핑크빛 3단계 멜라닌 케어</span>
-              </h3>
-              <p style="font-size: 1.02rem; color: var(--text-secondary); line-height: 1.75;">
+              </h2>
+              <p style="font-size: 1rem; color: var(--text-secondary); line-height: 1.75;">
                 억지 미백이 아닌 멜라닌 흐름을 부드럽게 정돈하는 임상 프로토콜.
                 전문가용 앰플(2ml×10)과 홈케어 크림(10g)으로 자연스러운 핑크빛 혈색을 완성합니다.
               </p>
@@ -159,20 +156,33 @@
         </div>
       </div>
 
-      <!-- TAB 2: Winer Stem Cell & Lacto W -->
-      <div v-if="activeTab === 'winer'">
+      <!-- ==================== WINER STEM CELL ==================== -->
+      <div v-else>
+        <div class="section-header">
+          <div class="eyebrow">
+            <span class="eyebrow-dot"></span>
+            MATERIAL · Y-ZONE &amp; INNER CELLULAR ANTI-AGING
+          </div>
+          <h1 class="section-title">
+            위너스템셀 · <span class="gradient-rose">Y존 이너케어</span>
+          </h1>
+          <p class="section-desc">
+            여성 시크릿 존 항염·탄력 회복부터 남성 골반저·전립선 활력까지 — US FDA NDC 승인 원료와 특허 질 유산균 pH 4.3 솔루션.
+          </p>
+        </div>
+
         <div class="glass-card card-pad" style="margin-bottom: 24px;">
           <div style="display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 18px; margin-bottom: 30px;">
             <div>
               <div style="font-family: var(--font-mono); font-size: 0.82rem; color: var(--neon-rose); letter-spacing: 0.14em;">
-                Y-ZONE &amp; INNER CELLULAR ANTI-AGING
+                WINER STEM CELL &amp; LACTO W BEAUTY CARE
               </div>
-              <h3 style="font-size: 1.75rem; margin-top: 6px;">
+              <h2 style="font-size: 1.65rem; margin-top: 6px;">
                 위너스템셀(Winer Stem Cell) &amp; 락토W뷰티케어
-              </h3>
-              <p style="font-size: 1.04rem; color: var(--text-secondary); margin-top: 8px; max-width: 740px;">
-                여성 시크릿 존 항염·탄력 회복부터 남성 골반저·전립선 활력까지 —
-                <strong>미국 FDA NDC 승인 원료</strong>와 <strong>KCL 품질검사</strong>로 안전성을 입증했습니다.
+              </h2>
+              <p style="font-size: 1rem; color: var(--text-secondary); margin-top: 8px; max-width: 740px;">
+                <strong>미국 FDA NDC 승인 원료(Puriton)</strong>와 <strong>KCL 품질검사</strong>,
+                글로벌 특허 질 유산균 4종과 면역세포 배양액 콤플렉스로 안전성과 효능을 입증했습니다.
               </p>
             </div>
             <div style="display: flex; gap: 10px; flex-wrap: wrap;">
@@ -235,42 +245,25 @@
           </div>
         </div>
       </div>
-
-      <!-- TAB 3: ST1 Medical & Aesthetic Expansion -->
-      <div v-if="activeTab === 'expansion'">
-        <div class="three-col-grid">
-          <div v-for="prog in expansionPrograms" :key="prog.category" class="glass-card" style="padding: 32px;">
-            <div style="font-size: 2rem; color: var(--neon-cyan); margin-bottom: 14px;">{{ prog.icon }}</div>
-            <h3 style="font-size: 1.32rem; margin-bottom: 18px;">{{ prog.category }}</h3>
-            <ul class="bullet-list">
-              <li v-for="item in prog.items" :key="item">{{ item }}</li>
-            </ul>
-          </div>
-        </div>
-      </div>
     </div>
   </section>
 </template>
 
 <script setup>
-import { ref } from 'vue'
 import {
   articelProducts,
   articelPillars,
   dermaPinkSteps,
   dermaPinkProducts,
-  winerCoreIngredients,
-  expansionPrograms
+  winerCoreIngredients
 } from '../data/neonCellData'
 
-const activeTab = ref('articel')
-
-const tabs = [
-  { id: 'articel', label: '아티셀 스킨 리커버리' },
-  { id: 'dermapink', label: '더마핑크 멜라닌케어' },
-  { id: 'winer', label: '위너스템셀 · Y존 이너케어' },
-  { id: 'expansion', label: '병·의원 & 에스테틱 확장' }
-]
+defineProps({
+  product: {
+    type: String,
+    required: true
+  }
+})
 </script>
 
 <style scoped>
@@ -353,7 +346,7 @@ const tabs = [
 
 .two-col-benefits {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 24px;
 }
 
