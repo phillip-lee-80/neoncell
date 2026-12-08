@@ -18,7 +18,7 @@
 
       <div class="science-grid">
         <div class="science-visual">
-          <img src="/images/exosome-science.jpg" alt="Wharton's Jelly High-Purity Nano Exosome" />
+          <img :src="exosomeImgUrl" alt="Wharton's Jelly High-Purity Nano Exosome" />
           <div class="science-visual-caption">
             <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 10px; flex-wrap: wrap;">
               <span class="badge-chip">PCT 특허 25건</span>
@@ -105,7 +105,9 @@
 <script setup>
 import { ref, computed } from 'vue'
 import { exosomeBenchmarks, exosomeQuestions } from '../data/neonCellData'
+import { assetUrl } from '../utils/router'
 
+const exosomeImgUrl = assetUrl('images/exosome-science.jpg')
 const activeMetric = ref('concentration')
 const currentBenchmark = computed(() => exosomeBenchmarks[activeMetric.value])
 </script>

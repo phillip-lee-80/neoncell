@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <title>NEON CELL | Redirecting...</title>
+    <script>
+      (function () {
+        var path = window.location.pathname || '/';
+        var base = path.indexOf('/neoncell') === 0 ? '/neoncell/' : '/';
+        sessionStorage.setItem('neoncell_spa_redirect', path + window.location.search);
+        window.location.replace(base);
+      })();
+    </script>
+  </head>
+  <body></body>
+</html>

@@ -79,7 +79,7 @@
         <div class="glass-card" style="padding: 28px; display: flex; flex-direction: column; justify-content: space-between; gap: 24px;">
           <div class="device-benefit-grid">
             <div style="border-radius: 18px; overflow: hidden; border: 1px solid var(--border-subtle); background: #0b1829;">
-              <img src="/images/celljet-device.png" alt="THE CELLJET Needle-Free Injector" style="width: 100%; height: 250px; object-fit: cover; object-position: top;" />
+              <img :src="cellJetImgUrl" alt="THE CELLJET Needle-Free Injector" style="width: 100%; height: 250px; object-fit: cover; object-position: top;" />
             </div>
             <div>
               <div style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--neon-cyan); letter-spacing: 0.12em;">
@@ -185,7 +185,9 @@
 <script setup>
 import { ref, computed } from 'vue'
 import { cellJetModes, cellJetFeatures, cellJetComparison } from '../data/neonCellData'
+import { assetUrl } from '../utils/router'
 
+const cellJetImgUrl = assetUrl('images/celljet-device.png')
 const activeMode = ref('face')
 const intensity = ref(5)
 const shotHz = ref(3)

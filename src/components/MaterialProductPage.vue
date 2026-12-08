@@ -19,7 +19,7 @@
         <div class="lineup-split" style="margin-bottom: 24px;">
           <div class="glass-card" style="overflow: hidden;">
             <img
-              src="/images/articel-water.jpg"
+              :src="articelImgUrl"
               alt="ARTICEL Recovery Ampoule & Recovery Cream Duo"
               class="lineup-hero-img"
               style="object-position: center center;"
@@ -100,7 +100,7 @@
 
         <div class="lineup-split">
           <div class="glass-card" style="overflow: hidden;">
-            <img src="/images/dermapink-kit.jpg" alt="DermaPink Ampoule & Cream Kit" class="lineup-hero-img" />
+            <img :src="dermaPinkImgUrl" alt="DermaPink Ampoule & Cream Kit" class="lineup-hero-img" />
             <div style="padding: 32px;">
               <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 10px; flex-wrap: wrap;">
                 <span class="rose-badge">단 3일 생기 변화</span>
@@ -257,6 +257,10 @@ import {
   dermaPinkProducts,
   winerCoreIngredients
 } from '../data/neonCellData'
+import { assetUrl } from '../utils/router'
+
+const articelImgUrl = assetUrl('images/articel-water.jpg')
+const dermaPinkImgUrl = assetUrl('images/dermapink-kit.jpg')
 
 defineProps({
   product: {

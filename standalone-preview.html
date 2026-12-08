@@ -138,7 +138,7 @@
     <!-- Navbar -->
     <header class="navbar" :class="{ scrolled: isScrolled || currentRoute !== '/' }">
       <div class="container nav-inner">
-        <a href="#/" aria-label="NEON CELL Home" @click="closeAll">
+        <a :href="routeHref('/')" aria-label="NEON CELL Home" @click.prevent="go('/')">
           <neon-cell-logo variant="dark" :size="38"></neon-cell-logo>
         </a>
 
@@ -165,18 +165,17 @@
               <a
                 v-for="child in group.children"
                 :key="child.route"
-                :href="'#' + child.route"
+                :href="routeHref(child.route)"
                 class="nav-dropdown-item"
                 :class="{ active: currentRoute === child.route }"
-                @click="closeAll"
+                @click.prevent="go(child.route)"
               >
                 <span>{{ child.label }}</span>
-                <span v-if="child.badge" class="nav-item-badge">{{ child.badge }}</span>
               </a>
             </div>
           </div>
 
-          <a href="#/partners" class="nav-link" :class="{ active: currentRoute === '/partners' }" @click="closeAll">PARTNERS</a>
+          <a :href="routeHref('/partners')" class="nav-link" :class="{ active: currentRoute === '/partners' }" @click.prevent="go('/partners')">PARTNERS</a>
 
           <a href="./public/members.html" target="_blank" rel="noopener" class="nav-link nav-member-link" title="승인된 멤버 외 접근 제한" @click="closeAll">
             🔒 메디컬 솔루션 <span class="nav-member-note">승인된 멤버 외 접근 제한</span>
@@ -194,7 +193,7 @@
       <div v-if="activeMeta" class="page-subnav-wrap">
         <div class="container page-subnav-bar">
           <div class="page-crumb">
-            <a href="#/">HOME</a>
+            <a :href="routeHref('/')" @click.prevent="go('/')">HOME</a>
             <span>/</span>
             <strong>{{ activeMeta.group }}</strong>
             <span>/</span>
@@ -204,9 +203,10 @@
             <a
               v-for="s in activeMeta.siblings"
               :key="s.route"
-              :href="'#' + s.route"
+              :href="routeHref(s.route)"
               class="pill-btn"
               :class="{ active: currentRoute === s.route }"
+              @click.prevent="go(s.route)"
             >
               {{ s.label }}
             </a>
@@ -236,9 +236,9 @@
                 하나로 통합한 <strong>에스티원(ST1)</strong>의 차세대 재생 바이오 플랫폼입니다.
               </p>
               <div class="hero-actions">
-                <a href="#/material/exosome" class="btn btn-primary">솔루션 살펴보기 →</a>
-                <a href="#/brand/bi" class="btn btn-secondary">NEON CELL BI 가이드</a>
-                <a href="#/partners" class="btn btn-secondary">파트너 도입 문의</a>
+                <a :href="routeHref('/material/exosome')" class="btn btn-primary" @click.prevent="go('/material/exosome')">솔루션 살펴보기 →</a>
+                <a :href="routeHref('/brand/bi')" class="btn btn-secondary" @click.prevent="go('/brand/bi')">NEON CELL BI 가이드</a>
+                <a :href="routeHref('/partners')" class="btn btn-secondary" @click.prevent="go('/partners')">파트너 도입 문의</a>
               </div>
             </div>
             <div class="hero-metrics">
@@ -267,9 +267,9 @@
                 <h3 class="pillar-title">{{ pillar.title }}</h3>
                 <p class="pillar-desc">{{ pillar.desc }}</p>
                 <div class="pillar-links">
-                  <a v-for="link in pillar.links" :key="link.href" :href="link.href" class="pillar-link-row">
+                  <a v-for="link in pillar.links" :key="link.route" :href="routeHref(link.route)" class="pillar-link-row" @click.prevent="go(link.route)">
                     <div>
-                      <div class="pillar-link-name">{{ link.label }} <span v-if="link.badge" class="pillar-mini-badge">{{ link.badge }}</span></div>
+                      <div class="pillar-link-name">{{ link.label }}</div>
                       <div class="pillar-link-sub">{{ link.sub }}</div>
                     </div>
                     <span class="pillar-arrow">→</span>
@@ -284,7 +284,7 @@
                 <p style="font-size:0.98rem;color:var(--text-secondary);max-width:640px;">전국 30+ 파트너 병·의원 네트워크, 표준 영업제안서, 데모 시연 및 교육 아카데미까지 주식회사 에스티원(ST1)이 원스톱으로 지원합니다.</p>
               </div>
               <div class="home-cta-actions">
-                <a href="#/partners" class="btn btn-primary">PARTNERS 도입 문의 →</a>
+                <a :href="routeHref('/partners')" class="btn btn-primary" @click.prevent="go('/partners')">PARTNERS 도입 문의 →</a>
                 <a href="./public/members.html" target="_blank" rel="noopener" class="btn btn-secondary">🔒 메디컬 솔루션 (멤버 전용)</a>
               </div>
             </div>
@@ -366,8 +366,8 @@
             <h2 style="font-size:1.45rem;margin-bottom:10px;">조직도 콘텐츠 준비 중입니다</h2>
             <p style="font-size:0.98rem;color:var(--text-secondary);max-width:480px;margin:0 auto 26px;">최신 조직 개편 및 사업부별 담당 체계를 반영하여 곧 업데이트될 예정입니다.</p>
             <div style="display:flex;justify-content:center;gap:12px;flex-wrap:wrap;">
-              <a href="#/brand/bi" class="btn btn-primary btn-sm">BI 가이드 보기</a>
-              <a href="#/" class="btn btn-secondary btn-sm">홈으로 돌아가기</a>
+              <a :href="routeHref('/brand/bi')" class="btn btn-primary btn-sm" @click.prevent="go('/brand/bi')">BI 가이드 보기</a>
+              <a :href="routeHref('/')" class="btn btn-secondary btn-sm" @click.prevent="go('/')">홈으로 돌아가기</a>
             </div>
           </div>
         </div>
@@ -917,8 +917,8 @@
                 <input v-model="form.botcheck" type="text" name="_honey" tabindex="-1" autocomplete="off" style="display:none;" />
                 <div class="form-field"><label class="form-label">기관 / 상호명 *</label><input v-model="form.org" type="text" class="form-input" placeholder="예: 명가 한방병원 / OO클리닉" required /></div>
                 <div class="form-field"><label class="form-label">담당자 성함 *</label><input v-model="form.name" type="text" class="form-input" placeholder="성함 및 직함" required /></div>
-                <div class="form-field"><label class="form-label">연락처 *</label><input v-model="form.phone" type="tel" class="form-input" placeholder="010-0000-0000" required /></div>
-                <div class="form-field"><label class="form-label">회신 이메일 (선택)</label><input v-model="form.email" type="email" class="form-input" placeholder="name@clinic.com" /></div>
+                <div class="form-field"><label class="form-label">연락처 *</label><input :value="form.phone" type="tel" inputmode="numeric" maxlength="13" class="form-input" placeholder="숫자만 입력 (예: 01012345678)" required @input="onPhoneInput" /></div>
+                <div class="form-field"><label class="form-label">회신 이메일 *</label><input v-model="form.email" type="email" class="form-input" placeholder="name@clinic.com" required /></div>
                 <div class="form-field full">
                   <label class="form-label">파트너 유형</label>
                   <select v-model="form.type" class="form-select">
@@ -944,9 +944,12 @@
               <div v-else class="success-panel">
                 <div style="font-size:2.2rem;color:var(--neon-cyan);margin-bottom:10px;">✦</div>
                 <h3 style="font-size:1.35rem;margin-bottom:10px;">제안서 요청 메일이 발송되었습니다</h3>
-                <p style="font-size:1rem;color:var(--text-secondary);margin-bottom:16px;"><strong>{{ form.org }}</strong> ({{ form.name }}) 담당자님, 선택하신 <strong>{{ form.interests.join(', ') || 'NEON CELL 토탈 솔루션' }}</strong> 문의 내역이 ST1 담당 메일(<strong>{{ recipientEmail }}</strong>)로 전달되었습니다.</p>
-                <div v-if="needsActivation" class="activation-note">최초 1회 수신 인증 메일이 <strong>{{ recipientEmail }}</strong>로 발송되었습니다. 메일함(또는 스팸함)에서 <strong>Activate Form</strong>을 한 번 클릭해 주시면 이후 즉시 수신됩니다.</div>
-                <button type="button" class="btn btn-secondary btn-sm" style="margin-top:14px;" @click="resetForm">추가 문의 작성하기</button>
+                <p style="font-size:1rem;color:var(--text-secondary);margin-bottom:16px;"><strong>{{ form.org }}</strong> ({{ form.name }}) 담당자님, 선택하신 <strong>{{ form.interests.join(', ') || 'NEON CELL 토탈 솔루션' }}</strong> 문의 내역이 ST1 담당 메일(<strong>{{ recipientEmail }}</strong>)로 전송되었습니다.</p>
+                <div class="activation-note">
+                  최초 1회 수신 시 <strong>{{ recipientEmail }}</strong> 메일함(또는 스팸함)에 도착한 FormSubmit <strong>Activate Form</strong> 버튼을 한 번 클릭하셔야 이후 메일이 정상 수신됩니다.
+                  <div style="margin-top:8px;"><a :href="mailtoHref" style="color:var(--neon-cyan);text-decoration:underline;">이메일 앱으로 직접 열기 ({{ recipientEmail }})</a></div>
+                </div>
+                <button type="button" class="btn btn-secondary btn-sm" style="margin-top:16px;" @click="resetForm">추가 문의 작성하기</button>
               </div>
             </div>
           </div>
@@ -970,7 +973,7 @@
       <div class="container">
         <div class="footer-grid">
           <div>
-            <a href="#/" aria-label="NEON CELL Home"><neon-cell-logo variant="dark" :size="40"></neon-cell-logo></a>
+            <a :href="routeHref('/')" aria-label="NEON CELL Home" @click.prevent="go('/')"><neon-cell-logo variant="dark" :size="40"></neon-cell-logo></a>
             <p style="font-size:0.9rem;color:var(--text-muted);margin-top:16px;max-width:340px;line-height:1.7;">NEON CELL은 세포배양 원천기술 기반 재생의료 기업 주식회사 에스티원(ST1)이 선보이는 차세대 재생 바이오 통합 브랜드입니다.</p>
           </div>
           <div>
@@ -980,16 +983,16 @@
           <div>
             <div style="font-weight:700;font-size:0.96rem;margin-bottom:12px;">Sitemap &amp; Channels</div>
             <div class="footer-sitemap">
-              <a href="#/brand/bi">BRAND · BI</a>
-              <a href="#/brand/organization">BRAND · 조직도</a>
-              <a href="#/material/exosome">엑소좀 사이언스</a>
-              <a href="#/material/articel">아티셀 스킨 리커버리</a>
-              <a href="#/material/dermapink">더마핑크 멜라닌케어</a>
-              <a href="#/material/winer">위너스템셀 · Y존</a>
-              <a href="#/device/celljet">더셀젯</a>
-              <a href="#/device/neurobrain">뉴로브레인</a>
-              <a href="#/device/dynamic-balance">다이나믹 밸런스</a>
-              <a href="#/partners">PARTNERS</a>
+              <a :href="routeHref('/brand/bi')" @click.prevent="go('/brand/bi')">BRAND · BI</a>
+              <a :href="routeHref('/brand/organization')" @click.prevent="go('/brand/organization')">BRAND · 조직도</a>
+              <a :href="routeHref('/material/exosome')" @click.prevent="go('/material/exosome')">엑소좀 사이언스</a>
+              <a :href="routeHref('/material/articel')" @click.prevent="go('/material/articel')">아티셀 스킨 리커버리</a>
+              <a :href="routeHref('/material/dermapink')" @click.prevent="go('/material/dermapink')">더마핑크 멜라닌케어</a>
+              <a :href="routeHref('/material/winer')" @click.prevent="go('/material/winer')">위너스템셀 · Y존</a>
+              <a :href="routeHref('/device/celljet')" @click.prevent="go('/device/celljet')">더셀젯</a>
+              <a :href="routeHref('/device/neurobrain')" @click.prevent="go('/device/neurobrain')">뉴로브레인</a>
+              <a :href="routeHref('/device/dynamic-balance')" @click.prevent="go('/device/dynamic-balance')">다이나믹 밸런스</a>
+              <a :href="routeHref('/partners')" @click.prevent="go('/partners')">PARTNERS</a>
             </div>
             <div style="font-size:0.84rem;color:var(--text-muted);line-height:1.8;margin-top:12px;">
               Web: <a href="http://www.st-1.co.kr" target="_blank" rel="noopener" style="color:var(--neon-cyan);">www.st-1.co.kr</a> ·
@@ -1075,13 +1078,34 @@
         });
         routeCatalog['/partners'] = { group: 'PARTNERS', label: 'B2B 네트워크 & 도입 문의', siblings: [] };
 
-        const parseHash = () => {
-          const raw = window.location.hash.replace(/^#/, '');
-          if (!raw || raw === '/' || raw === 'top') return '/';
-          return routeCatalog[raw] ? raw : '/';
+        const BASE_PREFIX = (typeof window !== 'undefined' && window.location.pathname.startsWith('/neoncell')) ? '/neoncell' : '';
+        const normalizeRoute = (rawPath) => {
+          if (!rawPath) return '/';
+          let p = rawPath;
+          if (BASE_PREFIX && p.startsWith(BASE_PREFIX)) p = p.slice(BASE_PREFIX.length) || '/';
+          if (p.length > 1 && p.endsWith('/')) p = p.slice(0, -1);
+          if (!p.startsWith('/')) p = '/' + p;
+          return routeCatalog[p] ? p : '/';
+        };
+        const routeHref = (route) => {
+          const clean = !route || route === '/' ? '/' : route.startsWith('/') ? route : '/' + route;
+          if (typeof window !== 'undefined' && window.location.protocol === 'file:') {
+            return clean === '/' ? 'standalone-preview.html' : clean.slice(1);
+          }
+          return `${BASE_PREFIX}${clean}`;
         };
 
-        const currentRoute = ref(parseHash());
+        const currentRoute = ref((() => {
+          if (typeof window === 'undefined') return '/';
+          if (window.location.protocol === 'file:') return '/';
+          const legacyHash = window.location.hash.replace(/^#/, '');
+          if (legacyHash && legacyHash.startsWith('/')) {
+            const clean = normalizeRoute(legacyHash);
+            window.history.replaceState(null, '', routeHref(clean));
+            return clean;
+          }
+          return normalizeRoute(window.location.pathname);
+        })());
         const activeMeta = computed(() => routeCatalog[currentRoute.value] || null);
         const isScrolled = ref(false);
         const mobileOpen = ref(false);
@@ -1101,6 +1125,18 @@
         const onDesktopLeave = () => { if (window.innerWidth > 1024) openGroup.value = ''; };
         const toggleGroup = (key) => { openGroup.value = openGroup.value === key ? '' : key; };
         const closeAll = () => { mobileOpen.value = false; openGroup.value = ''; };
+        const go = (route) => {
+          closeAll();
+          const clean = normalizeRoute(route);
+          if (window.location.protocol !== 'file:') {
+            const target = routeHref(clean);
+            if (window.location.pathname !== target || window.location.hash) {
+              window.history.pushState(null, '', target);
+            }
+          }
+          currentRoute.value = clean;
+          window.scrollTo({ top: 0, behavior: 'auto' });
+        };
 
         const showToast = (msg) => {
           toastMsg.value = msg;
@@ -1109,9 +1145,9 @@
         };
 
         const homePillars = [
-          { code: '01 · BRAND', title: 'BRAND', accent: '#00F0D8', desc: '빛과 세포의 정밀 재생 철학을 담은 NEON CELL 브랜드 아이덴티티와 ST1 조직 체계를 소개합니다.', links: [{ label: 'BI', href: '#/brand/bi', sub: '심볼 마크 · 컬러 팔레트 · 타이포그래피 가이드' }, { label: '조직도', href: '#/brand/organization', sub: 'ST1 · NEON CELL 조직 구성 안내' }] },
-          { code: '02 · MATERIAL', title: 'MATERIAL', accent: '#7B61FF', desc: '상위 1~5% 와튼젤리 엑소좀부터 병원급 스킨 리커버리, 멜라닌·Y존 이너케어 원천 포뮬러.', links: [{ label: '엑소좀 사이언스', href: '#/material/exosome', sub: '5.84×10⁸/mL 고순도 · 115.8nm 초균일 NTA 검증' }, { label: '아티셀 스킨 리커버리', href: '#/material/articel', sub: '줄기세포 배양액 100,000ppm 앰플 & 크림 듀오' }, { label: '더마핑크 멜라닌케어', href: '#/material/dermapink', sub: '단 3일 생기 변화 · 3단계 무통 멜라닌 리듬 케어' }, { label: '위너스템셀 · Y존 이너케어', href: '#/material/winer', sub: 'US FDA NDC 원료 · 특허 유산균 pH 4.3' }] },
-          { code: '03 · DEVICE', title: 'DEVICE', accent: '#FF4D8D', desc: '무바늘 정밀 약물 전달부터 뇌파 뉴로피드백, 요양급여 자동평형검사까지 검증된 메디컬 장비.', links: [{ label: '더셀젯', href: '#/device/celljet', sub: '무바늘 3mm+ 침투 · 1MHz 고주파 · 630nm LED' }, { label: '뉴로브레인', href: '#/device/neurobrain', sub: '95% 정확도 뇌파분석 · 원격 뉴로피드백 · AI 리포트' }, { label: '다이나믹 밸런스', href: '#/device/dynamic-balance', sub: '요양급여 FX731 자동평형검사 · 5-Mode 균형 분석' }] }
+          { code: '01 · BRAND', title: 'BRAND', accent: '#00F0D8', desc: '빛과 세포의 정밀 재생 철학을 담은 NEON CELL 브랜드 아이덴티티와 ST1 조직 체계를 소개합니다.', links: [{ label: 'BI', route: '/brand/bi', sub: '심볼 마크 · 컬러 팔레트 · 타이포그래피 가이드' }, { label: '조직도', route: '/brand/organization', sub: 'ST1 · NEON CELL 조직 구성 안내' }] },
+          { code: '02 · MATERIAL', title: 'MATERIAL', accent: '#7B61FF', desc: '상위 1~5% 와튼젤리 엑소좀부터 병원급 스킨 리커버리, 멜라닌·Y존 이너케어 원천 포뮬러.', links: [{ label: '엑소좀 사이언스', route: '/material/exosome', sub: '5.84×10⁸/mL 고순도 · 115.8nm 초균일 NTA 검증' }, { label: '아티셀 스킨 리커버리', route: '/material/articel', sub: '줄기세포 배양액 100,000ppm 앰플 & 크림 듀오' }, { label: '더마핑크 멜라닌케어', route: '/material/dermapink', sub: '단 3일 생기 변화 · 3단계 무통 멜라닌 리듬 케어' }, { label: '위너스템셀 · Y존 이너케어', route: '/material/winer', sub: 'US FDA NDC 원료 · 특허 유산균 pH 4.3' }] },
+          { code: '03 · DEVICE', title: 'DEVICE', accent: '#FF4D8D', desc: '무바늘 정밀 약물 전달부터 뇌파 뉴로피드백, 요양급여 자동평형검사까지 검증된 메디컬 장비.', links: [{ label: '더셀젯', route: '/device/celljet', sub: '무바늘 3mm+ 침투 · 1MHz 고주파 · 630nm LED' }, { label: '뉴로브레인', route: '/device/neurobrain', sub: '95% 정확도 뇌파분석 · 원격 뉴로피드백 · AI 리포트' }, { label: '다이나믹 밸런스', route: '/device/dynamic-balance', sub: '요양급여 FX731 자동평형검사 · 5-Mode 균형 분석' }] }
         ];
 
         const biThemes = [{ id: 'dark', label: 'Obsidian Dark' }, { id: 'light', label: 'Clinical Light' }, { id: 'accent', label: 'Bio-Cyan' }];
@@ -1238,10 +1274,34 @@
         const form = reactive({ org: '', name: '', phone: '', email: '', type: '병·의원 / 한방병원', interests: ['와튼젤리 고순도 엑소좀', '더셀젯(니들프리 인젝터)'], message: '', botcheck: '' });
         const isSending = ref(false);
         const sendError = ref('');
-        const needsActivation = ref(false);
+        const formatPhoneNumber = (raw) => {
+          const digits = String(raw || '').replace(/\D/g, '');
+          if (!digits) return '';
+          if (digits.startsWith('02')) {
+            const d = digits.slice(0, 10);
+            if (d.length <= 2) return d;
+            if (d.length <= 5) return `${d.slice(0, 2)}-${d.slice(2)}`;
+            if (d.length <= 9) return `${d.slice(0, 2)}-${d.slice(2, 5)}-${d.slice(5)}`;
+            return `${d.slice(0, 2)}-${d.slice(2, 6)}-${d.slice(6)}`;
+          }
+          if (digits.startsWith('1')) {
+            const d = digits.slice(0, 8);
+            return d.length <= 4 ? d : `${d.slice(0, 4)}-${d.slice(4)}`;
+          }
+          const d = digits.slice(0, 11);
+          if (d.length <= 3) return d;
+          if (d.length <= 6) return `${d.slice(0, 3)}-${d.slice(3)}`;
+          if (d.length <= 10) return `${d.slice(0, 3)}-${d.slice(3, 6)}-${d.slice(6)}`;
+          return `${d.slice(0, 3)}-${d.slice(3, 7)}-${d.slice(7)}`;
+        };
+        const onPhoneInput = (e) => {
+          const formatted = formatPhoneNumber(e.target.value);
+          form.phone = formatted;
+          e.target.value = formatted;
+        };
         const mailtoHref = computed(() => {
           const subject = `[NEON CELL 파트너 상담] ${form.org} (${form.name})`;
-          const body = [`기관 / 상호명: ${form.org}`, `담당자 성함: ${form.name}`, `연락처: ${form.phone}`, `회신 이메일: ${form.email || '미입력'}`, `파트너 유형: ${form.type}`, `관심 분야: ${form.interests.join(', ') || 'NEON CELL 토탈 솔루션'}`, '', '상세 문의 내용:', form.message || '(내용 없음)'].join('\n');
+          const body = [`기관 / 상호명: ${form.org}`, `담당자 성함: ${form.name}`, `연락처: ${form.phone}`, `회신 이메일: ${form.email || ''}`, `파트너 유형: ${form.type}`, `관심 분야: ${form.interests.join(', ') || 'NEON CELL 토탈 솔루션'}`, '', '상세 문의 내용:', form.message || '(내용 없음)'].join('\n');
           return `mailto:${recipientEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
         });
 
@@ -1261,71 +1321,82 @@
           const i = form.interests.indexOf(item);
           if (i >= 0) form.interests.splice(i, 1); else form.interests.push(item);
         };
-        const submitForm = async () => {
+        const submitForm = () => {
           if (isSending.value) return;
           isSending.value = true;
           sendError.value = '';
-          needsActivation.value = false;
-          try {
-            if (window.location.protocol === 'file:') throw new Error('FILE_PROTOCOL');
-            const payload = {
-              _subject: `[NEON CELL 파트너 상담] ${form.org} (${form.name})`,
-              _template: 'table',
-              _captcha: 'false',
-              _honey: form.botcheck || '',
-              기관_상호명: form.org,
-              담당자_성함: form.name,
-              연락처: form.phone,
-              이메일: form.email || '미입력',
-              파트너_유형: form.type,
-              관심_분야: form.interests.join(', ') || 'NEON CELL 토탈 솔루션',
-              상세_문의_내용: form.message || '(내용 없음)',
-              접수_페이지: window.location.href
-            };
-            if (form.email && form.email.trim()) payload._replyto = form.email.trim();
-            const res = await fetch(`https://formsubmit.co/ajax/${recipientEmail}`, {
-              method: 'POST',
-              headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-              body: JSON.stringify(payload)
-            });
-            const data = await res.json().catch(() => ({}));
-            const ok = res.ok && (data.success === true || data.success === 'true' || data.ok === true);
-            if (!ok) throw new Error(data.message || 'MAIL_SEND_FAILED');
-            needsActivation.value = typeof data.message === 'string' && /activat/i.test(data.message);
-            submitted.value = true;
-            showToast(`${recipientEmail}로 맞춤 제안서 요청이 발송되었습니다.`);
-          } catch (err) {
-            sendError.value = err.message === 'FILE_PROTOCOL'
-              ? '로컬 파일(file://) 환경에서는 웹 메일 API가 제한됩니다. 아래 버튼으로 메일 앱을 열어 발송하거나 배포 사이트에서 이용해 주세요.'
-              : '메일 서버 연결 중 일시적인 오류가 발생했습니다. 잠시 후 다시 시도하시거나 아래 버튼으로 직접 발송해 주세요.';
-          } finally {
+          const iframeName = `neoncell_mail_${Date.now()}`;
+          const iframe = document.createElement('iframe');
+          iframe.name = iframeName;
+          iframe.style.display = 'none';
+          document.body.appendChild(iframe);
+          const fields = {
+            _subject: `[NEON CELL 파트너 상담] ${form.org} (${form.name})`,
+            _template: 'table',
+            _captcha: 'false',
+            _honey: form.botcheck || '',
+            _replyto: (form.email || '').trim(),
+            기관_상호명: form.org,
+            담당자_성함: form.name,
+            연락처: form.phone,
+            회신_이메일: (form.email || '').trim(),
+            파트너_유형: form.type,
+            관심_분야: form.interests.join(', ') || 'NEON CELL 토탈 솔루션',
+            상세_문의_내용: form.message || '(내용 없음)',
+            접수_페이지: window.location.href
+          };
+          const formEl = document.createElement('form');
+          formEl.action = `https://formsubmit.co/${recipientEmail}`;
+          formEl.method = 'POST';
+          formEl.target = iframeName;
+          formEl.style.display = 'none';
+          Object.entries(fields).forEach(([k, v]) => {
+            if (!v && k !== '_honey') return;
+            const input = document.createElement('input');
+            input.type = 'hidden';
+            input.name = k;
+            input.value = String(v);
+            formEl.appendChild(input);
+          });
+          document.body.appendChild(formEl);
+          let finished = false;
+          const finish = () => {
+            if (finished) return;
+            finished = true;
+            setTimeout(() => { formEl.remove(); iframe.remove(); }, 600);
             isSending.value = false;
-          }
+            submitted.value = true;
+            showToast(`${recipientEmail}로 맞춤 제안서 요청이 전송되었습니다.`);
+          };
+          iframe.addEventListener('load', finish, { once: true });
+          setTimeout(finish, 2500);
+          formEl.submit();
         };
-        const resetForm = () => { form.org = ''; form.name = ''; form.phone = ''; form.email = ''; form.message = ''; form.botcheck = ''; sendError.value = ''; needsActivation.value = false; submitted.value = false; };
+        const resetForm = () => { form.org = ''; form.name = ''; form.phone = ''; form.email = ''; form.message = ''; form.botcheck = ''; sendError.value = ''; submitted.value = false; };
 
         const onScroll = () => { isScrolled.value = window.scrollY > 24; };
-        const onHashChange = () => {
-          currentRoute.value = parseHash();
+        const onPopState = () => {
+          if (window.location.protocol === 'file:') return;
+          currentRoute.value = normalizeRoute(window.location.pathname);
           window.scrollTo({ top: 0, behavior: 'auto' });
         };
 
         onMounted(() => {
           window.addEventListener('scroll', onScroll, { passive: true });
-          window.addEventListener('hashchange', onHashChange);
+          window.addEventListener('popstate', onPopState);
         });
         onUnmounted(() => {
           window.removeEventListener('scroll', onScroll);
-          window.removeEventListener('hashchange', onHashChange);
+          window.removeEventListener('popstate', onPopState);
         });
 
         return {
           menuGroups, currentRoute, activeMeta, isScrolled, mobileOpen, openGroup, activeTheme, activeMetric, activeMode, intensity, shotHz, activeNbTab, submitted, toastMsg,
-          isGroupActive, onDesktopEnter, onDesktopLeave, toggleGroup, closeAll,
+          routeHref, go, isGroupActive, onDesktopEnter, onDesktopLeave, toggleGroup, closeAll,
           homePillars, biThemes, nbTabs, mriSteps, heroMetrics, brandColors, exosomeBenchmarks, exosomeQuestions,
           cellJetModes, cellJetFeatures, cellJetComparison, articelProducts, articelPillars, dermaPinkSteps, dermaPinkProducts, winerCoreIngredients,
           neuroBrainStats, neuroBrainDevices, neuroBrainReports, neuroBrainTargets, dynamicBalanceModes, dynamicBalanceProtocols,
-          expansionPrograms, partnerSteps, interestOptions, recipientEmail, form, isSending, sendError, needsActivation, mailtoHref, currentBenchmark, currentMode, activeLevelBand, estimatedDepth,
+          expansionPrograms, partnerSteps, interestOptions, recipientEmail, form, isSending, sendError, mailtoHref, onPhoneInput, currentBenchmark, currentMode, activeLevelBand, estimatedDepth,
           copyColor, toggleInterest, submitForm, resetForm
         };
       }

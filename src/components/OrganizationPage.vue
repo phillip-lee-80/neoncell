@@ -21,13 +21,17 @@
           최신 조직 개편 및 사업부별 담당 체계를 반영하여 곧 업데이트될 예정입니다.
         </p>
         <div style="display: flex; justify-content: center; gap: 12px; flex-wrap: wrap;">
-          <a href="#/brand/bi" class="btn btn-primary btn-sm">BI 가이드 보기</a>
-          <a href="#/" class="btn btn-secondary btn-sm">홈으로 돌아가기</a>
+          <a :href="routeHref('/brand/bi')" class="btn btn-primary btn-sm" @click.prevent="navigate('/brand/bi')">BI 가이드 보기</a>
+          <a :href="routeHref('/')" class="btn btn-secondary btn-sm" @click.prevent="navigate('/')">홈으로 돌아가기</a>
         </div>
       </div>
     </div>
   </section>
 </template>
+
+<script setup>
+import { routeHref, navigate } from '../utils/router'
+</script>
 
 <style scoped>
 .org-empty-card {

@@ -1,7 +1,7 @@
 <template>
   <header class="navbar" :class="{ scrolled: isScrolled || currentRoute !== '/' }">
     <div class="container nav-inner">
-      <a href="#/" aria-label="NEON CELL Home" @click="closeAll">
+      <a :href="routeHref('/')" aria-label="NEON CELL Home" @click.prevent="go('/')">
         <NeonCellLogo variant="dark" :size="38" />
       </a>
 
@@ -28,28 +28,27 @@
             <a
               v-for="child in group.children"
               :key="child.route"
-              :href="'#' + child.route"
+              :href="routeHref(child.route)"
               class="nav-dropdown-item"
               :class="{ active: currentRoute === child.route }"
-              @click="closeAll"
+              @click.prevent="go(child.route)"
             >
               <span>{{ child.label }}</span>
-              <span v-if="child.badge" class="nav-item-badge">{{ child.badge }}</span>
             </a>
           </div>
         </div>
 
         <a
-          href="#/partners"
+          :href="routeHref('/partners')"
           class="nav-link"
           :class="{ active: currentRoute === '/partners' }"
-          @click="closeAll"
+          @click.prevent="go('/partners')"
         >
           PARTNERS
         </a>
 
         <a
-          href="./members.html"
+          :href="membersUrl"
           target="_blank"
           rel="noopener"
           class="nav-link nav-member-link"
@@ -76,6 +75,7 @@
 <script setup>
 import { ref, onMounted, onUnmounted } from 'vue'
 import NeonCellLogo from './NeonCellLogo.vue'
+import { routeHref, assetUrl, navigate } from '../utils/router'
 
 const props = defineProps({
   currentRoute: {
@@ -87,6 +87,7 @@ const props = defineProps({
 const isScrolled = ref(false)
 const mobileOpen = ref(false)
 const openGroup = ref('')
+const membersUrl = assetUrl('members.html')
 
 const menuGroups = [
   {
@@ -138,6 +139,11 @@ const toggleGroup = (key) => {
 const closeAll = () => {
   mobileOpen.value = false
   openGroup.value = ''
+}
+
+const go = (route) => {
+  closeAll()
+  navigate(route)
 }
 
 const onScroll = () => {

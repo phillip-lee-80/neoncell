@@ -7,7 +7,7 @@
       <div v-if="activeMeta" class="page-subnav-wrap">
         <div class="container page-subnav-bar">
           <div class="page-crumb">
-            <a href="#/">HOME</a>
+            <a :href="routeHref('/')" @click.prevent="navigate('/')">HOME</a>
             <span>/</span>
             <strong>{{ activeMeta.group }}</strong>
             <span>/</span>
@@ -17,9 +17,10 @@
             <a
               v-for="s in activeMeta.siblings"
               :key="s.route"
-              :href="'#' + s.route"
+              :href="routeHref(s.route)"
               class="pill-btn"
               :class="{ active: currentRoute === s.route }"
+              @click.prevent="navigate(s.route)"
             >
               {{ s.label }}
             </a>
@@ -54,6 +55,7 @@
 
 <script setup>
 import { ref, computed, onMounted, onUnmounted } from 'vue'
+import { currentRoute, routeCatalog, routeHref, navigate, syncRouteFromLocation } from './utils/router'
 import NavbarSection from './components/NavbarSection.vue'
 import HomePage from './components/HomePage.vue'
 import BrandIdentitySection from './components/BrandIdentitySection.vue'
@@ -66,114 +68,10 @@ import DynamicBalancePage from './components/DynamicBalancePage.vue'
 import PartnerEcosystemSection from './components/PartnerEcosystemSection.vue'
 import FooterSection from './components/FooterSection.vue'
 
-const routeCatalog = {
-  '/brand/bi': {
-    group: 'BRAND',
-    label: 'BI',
-    siblings: [
-      { label: 'BI', route: '/brand/bi' },
-      { label: '조직도', route: '/brand/organization' }
-    ]
-  },
-  '/brand/organization': {
-    group: 'BRAND',
-    label: '조직도',
-    siblings: [
-      { label: 'BI', route: '/brand/bi' },
-      { label: '조직도', route: '/brand/organization' }
-    ]
-  },
-  '/material/exosome': {
-    group: 'MATERIAL',
-    label: '엑소좀 사이언스',
-    siblings: [
-      { label: '엑소좀 사이언스', route: '/material/exosome' },
-      { label: '아티셀 스킨 리커버리', route: '/material/articel' },
-      { label: '더마핑크 멜라닌케어', route: '/material/dermapink' },
-      { label: '위너스템셀 · Y존 이너케어', route: '/material/winer' }
-    ]
-  },
-  '/material/articel': {
-    group: 'MATERIAL',
-    label: '아티셀 스킨 리커버리',
-    siblings: [
-      { label: '엑소좀 사이언스', route: '/material/exosome' },
-      { label: '아티셀 스킨 리커버리', route: '/material/articel' },
-      { label: '더마핑크 멜라닌케어', route: '/material/dermapink' },
-      { label: '위너스템셀 · Y존 이너케어', route: '/material/winer' }
-    ]
-  },
-  '/material/dermapink': {
-    group: 'MATERIAL',
-    label: '더마핑크 멜라닌케어',
-    siblings: [
-      { label: '엑소좀 사이언스', route: '/material/exosome' },
-      { label: '아티셀 스킨 리커버리', route: '/material/articel' },
-      { label: '더마핑크 멜라닌케어', route: '/material/dermapink' },
-      { label: '위너스템셀 · Y존 이너케어', route: '/material/winer' }
-    ]
-  },
-  '/material/winer': {
-    group: 'MATERIAL',
-    label: '위너스템셀 · Y존 이너케어',
-    siblings: [
-      { label: '엑소좀 사이언스', route: '/material/exosome' },
-      { label: '아티셀 스킨 리커버리', route: '/material/articel' },
-      { label: '더마핑크 멜라닌케어', route: '/material/dermapink' },
-      { label: '위너스템셀 · Y존 이너케어', route: '/material/winer' }
-    ]
-  },
-  '/device/celljet': {
-    group: 'DEVICE',
-    label: '더셀젯',
-    siblings: [
-      { label: '더셀젯', route: '/device/celljet' },
-      { label: '뉴로브레인', route: '/device/neurobrain' },
-      { label: '다이나믹 밸런스', route: '/device/dynamic-balance' }
-    ]
-  },
-  '/device/neurobrain': {
-    group: 'DEVICE',
-    label: '뉴로브레인',
-    siblings: [
-      { label: '더셀젯', route: '/device/celljet' },
-      { label: '뉴로브레인', route: '/device/neurobrain' },
-      { label: '다이나믹 밸런스', route: '/device/dynamic-balance' }
-    ]
-  },
-  '/device/dynamic-balance': {
-    group: 'DEVICE',
-    label: '다이나믹 밸런스',
-    siblings: [
-      { label: '더셀젯', route: '/device/celljet' },
-      { label: '뉴로브레인', route: '/device/neurobrain' },
-      { label: '다이나믹 밸런스', route: '/device/dynamic-balance' }
-    ]
-  },
-  '/partners': {
-    group: 'PARTNERS',
-    label: 'B2B 네트워크 & 도입 문의',
-    siblings: []
-  }
-}
-
-const parseHash = () => {
-  const raw = window.location.hash.replace(/^#/, '')
-  if (!raw || raw === '/' || raw === 'top') return '/'
-  if (routeCatalog[raw]) return raw
-  return '/'
-}
-
-const currentRoute = ref(parseHash())
 const activeMeta = computed(() => routeCatalog[currentRoute.value] || null)
 
-const onHashChange = () => {
-  currentRoute.value = parseHash()
-  window.scrollTo({ top: 0, behavior: 'auto' })
-}
-
-onMounted(() => window.addEventListener('hashchange', onHashChange))
-onUnmounted(() => window.removeEventListener('hashchange', onHashChange))
+onMounted(() => window.addEventListener('popstate', syncRouteFromLocation))
+onUnmounted(() => window.removeEventListener('popstate', syncRouteFromLocation))
 
 const toastMsg = ref('')
 let toastTimer = null

@@ -1,7 +1,7 @@
 <template>
   <section id="top" class="hero">
     <div class="hero-bg">
-      <img src="/images/hero-biocell.jpg" alt="NEON CELL Nano-Exosome Bio-Cell Visualization" />
+      <img :src="heroImgUrl" alt="NEON CELL Nano-Exosome Bio-Cell Visualization" />
       <div class="hero-overlay"></div>
       <div class="hero-grid-bg"></div>
     </div>
@@ -26,13 +26,13 @@
         </p>
 
         <div class="hero-actions">
-          <a href="#/material/exosome" class="btn btn-primary">
+          <a :href="routeHref('/material/exosome')" class="btn btn-primary" @click.prevent="navigate('/material/exosome')">
             솔루션 살펴보기 →
           </a>
-          <a href="#/brand/bi" class="btn btn-secondary">
+          <a :href="routeHref('/brand/bi')" class="btn btn-secondary" @click.prevent="navigate('/brand/bi')">
             NEON CELL BI 가이드
           </a>
-          <a href="#/partners" class="btn btn-secondary">
+          <a :href="routeHref('/partners')" class="btn btn-secondary" @click.prevent="navigate('/partners')">
             파트너 도입 문의
           </a>
         </div>
@@ -53,4 +53,7 @@
 
 <script setup>
 import { heroMetrics } from '../data/neonCellData'
+import { routeHref, assetUrl, navigate } from '../utils/router'
+
+const heroImgUrl = assetUrl('images/hero-biocell.jpg')
 </script>

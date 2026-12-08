@@ -73,12 +73,21 @@
 
             <div class="form-field">
               <label class="form-label">연락처 *</label>
-              <input v-model="form.phone" type="tel" class="form-input" placeholder="010-0000-0000" required />
+              <input
+                :value="form.phone"
+                type="tel"
+                inputmode="numeric"
+                maxlength="13"
+                class="form-input"
+                placeholder="숫자만 입력 (예: 01012345678)"
+                required
+                @input="onPhoneInput"
+              />
             </div>
 
             <div class="form-field">
-              <label class="form-label">회신 이메일 (선택)</label>
-              <input v-model="form.email" type="email" class="form-input" placeholder="name@clinic.com" />
+              <label class="form-label">회신 이메일 *</label>
+              <input v-model="form.email" type="email" class="form-input" placeholder="name@clinic.com" required />
             </div>
 
             <div class="form-field full">
@@ -139,13 +148,18 @@
             <p style="font-size: 1rem; color: var(--text-secondary); margin-bottom: 16px;">
               <strong>{{ form.org }}</strong> ({{ form.name }}) 담당자님,
               선택하신 <strong>{{ form.interests.join(', ') || 'NEON CELL 토탈 솔루션' }}</strong> 문의 내역이
-              ST1 담당 메일(<strong>{{ recipientEmail }}</strong>)로 전달되었습니다.
+              ST1 담당 메일(<strong>{{ recipientEmail }}</strong>)로 전송되었습니다.
             </p>
-            <div v-if="needsActivation" class="activation-note">
-              최초 1회 수신 인증 메일이 <strong>{{ recipientEmail }}</strong>로 발송되었습니다.
-              메일함(또는 스팸함)에서 <strong>Activate Form</strong>을 한 번 클릭해 주시면 이후 즉시 수신됩니다.
+            <div class="activation-note">
+              최초 1회 수신 시 <strong>{{ recipientEmail }}</strong> 메일함(또는 스팸함)에 도착한 FormSubmit
+              <strong>Activate Form</strong> 버튼을 한 번 클릭하셔야 이후 메일이 정상 수신됩니다.
+              <div style="margin-top: 8px;">
+                <a :href="mailtoHref" style="color: var(--neon-cyan); text-decoration: underline;">
+                  이메일 앱으로 직접 열기 ({{ recipientEmail }})
+                </a>
+              </div>
             </div>
-            <button type="button" class="btn btn-secondary btn-sm" style="margin-top: 14px;" @click="resetForm">
+            <button type="button" class="btn btn-secondary btn-sm" style="margin-top: 16px;" @click="resetForm">
               추가 문의 작성하기
             </button>
           </div>
@@ -175,7 +189,7 @@
 <script setup>
 import { ref, reactive, computed } from 'vue'
 import { partnerSteps, expansionPrograms } from '../data/neonCellData'
-import { PARTNER_RECIPIENT_EMAIL, buildMailtoHref, sendPartnerInquiry } from '../utils/mailService'
+import { PARTNER_RECIPIENT_EMAIL, formatPhoneNumber, buildMailtoHref, sendPartnerInquiry } from '../utils/mailService'
 
 const emit = defineEmits(['notify'])
 const recipientEmail = PARTNER_RECIPIENT_EMAIL
@@ -204,8 +218,13 @@ const form = reactive({
 const submitted = ref(false)
 const isSending = ref(false)
 const sendError = ref('')
-const needsActivation = ref(false)
 const mailtoHref = computed(() => buildMailtoHref(form))
+
+const onPhoneInput = (e) => {
+  const formatted = formatPhoneNumber(e.target.value)
+  form.phone = formatted
+  e.target.value = formatted
+}
 
 const toggleInterest = (item) => {
   const idx = form.interests.indexOf(item)
@@ -217,18 +236,14 @@ const submitForm = async () => {
   if (isSending.value) return
   isSending.value = true
   sendError.value = ''
-  needsActivation.value = false
 
   try {
-    const result = await sendPartnerInquiry(form)
-    needsActivation.value = result.needsActivation
+    await sendPartnerInquiry(form)
     submitted.value = true
-    emit('notify', `${recipientEmail}로 맞춤 제안서 요청이 발송되었습니다.`)
+    emit('notify', `${recipientEmail}로 맞춤 제안서 요청이 전송되었습니다.`)
   } catch (err) {
     sendError.value =
-      err.message === 'FILE_PROTOCOL'
-        ? '로컬 파일(file://) 환경에서는 웹 메일 API가 제한됩니다. 아래 버튼으로 메일 앱을 열어 발송하거나 배포 사이트에서 이용해 주세요.'
-        : '메일 서버 연결 중 일시적인 오류가 발생했습니다. 잠시 후 다시 시도하시거나 아래 버튼으로 직접 발송해 주세요.'
+      '메일 서버 연결 중 오류가 발생했습니다. 아래 버튼으로 메일 앱에서 직접 발송해 주세요.'
   } finally {
     isSending.value = false
   }
@@ -242,7 +257,6 @@ const resetForm = () => {
   form.message = ''
   form.botcheck = ''
   sendError.value = ''
-  needsActivation.value = false
   submitted.value = false
 }
 </script>

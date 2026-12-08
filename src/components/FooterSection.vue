@@ -3,7 +3,7 @@
     <div class="container">
       <div class="footer-grid">
         <div>
-          <a href="#/" aria-label="NEON CELL Home">
+          <a :href="routeHref('/')" aria-label="NEON CELL Home" @click.prevent="navigate('/')">
             <NeonCellLogo variant="dark" :size="40" />
           </a>
           <p style="font-size: 0.88rem; color: var(--text-muted); margin-top: 16px; max-width: 340px; line-height: 1.7;">
@@ -29,16 +29,16 @@
             Sitemap &amp; Channels
           </div>
           <div class="footer-sitemap">
-            <a href="#/brand/bi">BRAND · BI</a>
-            <a href="#/brand/organization">BRAND · 조직도</a>
-            <a href="#/material/exosome">엑소좀 사이언스</a>
-            <a href="#/material/articel">아티셀 스킨 리커버리</a>
-            <a href="#/material/dermapink">더마핑크 멜라닌케어</a>
-            <a href="#/material/winer">위너스템셀 · Y존</a>
-            <a href="#/device/celljet">더셀젯</a>
-            <a href="#/device/neurobrain">뉴로브레인</a>
-            <a href="#/device/dynamic-balance">다이나믹 밸런스</a>
-            <a href="#/partners">PARTNERS</a>
+            <a :href="routeHref('/brand/bi')" @click.prevent="navigate('/brand/bi')">BRAND · BI</a>
+            <a :href="routeHref('/brand/organization')" @click.prevent="navigate('/brand/organization')">BRAND · 조직도</a>
+            <a :href="routeHref('/material/exosome')" @click.prevent="navigate('/material/exosome')">엑소좀 사이언스</a>
+            <a :href="routeHref('/material/articel')" @click.prevent="navigate('/material/articel')">아티셀 스킨 리커버리</a>
+            <a :href="routeHref('/material/dermapink')" @click.prevent="navigate('/material/dermapink')">더마핑크 멜라닌케어</a>
+            <a :href="routeHref('/material/winer')" @click.prevent="navigate('/material/winer')">위너스템셀 · Y존</a>
+            <a :href="routeHref('/device/celljet')" @click.prevent="navigate('/device/celljet')">더셀젯</a>
+            <a :href="routeHref('/device/neurobrain')" @click.prevent="navigate('/device/neurobrain')">뉴로브레인</a>
+            <a :href="routeHref('/device/dynamic-balance')" @click.prevent="navigate('/device/dynamic-balance')">다이나믹 밸런스</a>
+            <a :href="routeHref('/partners')" @click.prevent="navigate('/partners')">PARTNERS</a>
           </div>
           <div style="font-size: 0.84rem; color: var(--text-muted); line-height: 1.8; margin-top: 12px;">
             Web: <a href="http://www.st-1.co.kr" target="_blank" rel="noopener" style="color: var(--neon-cyan);">www.st-1.co.kr</a> ·
@@ -57,4 +57,5 @@
 
 <script setup>
 import NeonCellLogo from './NeonCellLogo.vue'
+import { routeHref, navigate } from '../utils/router'
 </script>

@@ -32,6 +32,13 @@ jobs:
       - name: Build Vue app
         run: npm run build
 
+      - name: Create static route entrypoints for clean URLs
+        run: |
+          for route in brand/bi brand/organization material/exosome material/articel material/dermapink material/winer device/celljet device/neurobrain device/dynamic-balance partners; do
+            mkdir -p "dist/$route"
+            cp dist/index.html "dist/$route/index.html"
+          done
+
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:

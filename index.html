@@ -14,8 +14,19 @@
     />
     <meta name="author" content="주식회사 에스티원 (ST1 INC.)" />
     <meta name="theme-color" content="#060B14" />
-    <link rel="icon" type="image/svg+xml" href="./logo-neon-cell.svg" />
+    <link rel="icon" type="image/svg+xml" href="%BASE_URL%logo-neon-cell.svg" />
     <link rel="canonical" href="https://phillip-lee-80.github.io/neoncell/" />
+    <script>
+      (function () {
+        var redirect = sessionStorage.getItem('neoncell_spa_redirect');
+        if (redirect) {
+          sessionStorage.removeItem('neoncell_spa_redirect');
+          if (redirect !== window.location.pathname) {
+            window.history.replaceState(null, '', redirect);
+          }
+        }
+      })();
+    </script>
 
     <!-- Open Graph (KakaoTalk, Facebook, LinkedIn) -->
     <meta property="og:type" content="website" />

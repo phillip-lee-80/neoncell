@@ -31,9 +31,10 @@
             <div class="pillar-links">
               <a
                 v-for="link in pillar.links"
-                :key="link.href"
-                :href="link.href"
+                :key="link.route"
+                :href="routeHref(link.route)"
                 class="pillar-link-row"
+                @click.prevent="navigate(link.route)"
               >
                 <div>
                   <div class="pillar-link-name">
@@ -64,9 +65,9 @@
             </p>
           </div>
           <div class="home-cta-actions">
-            <a href="#/partners" class="btn btn-primary">PARTNERS 도입 문의 →</a>
+            <a :href="routeHref('/partners')" class="btn btn-primary" @click.prevent="navigate('/partners')">PARTNERS 도입 문의 →</a>
             <a
-              href="./members.html"
+              :href="membersUrl"
               target="_blank"
               rel="noopener"
               class="btn btn-secondary"
@@ -83,6 +84,9 @@
 
 <script setup>
 import HeroSection from './HeroSection.vue'
+import { routeHref, assetUrl, navigate } from '../utils/router'
+
+const membersUrl = assetUrl('members.html')
 
 const pillars = [
   {
@@ -91,8 +95,8 @@ const pillars = [
     accent: '#00F0D8',
     desc: '빛과 세포의 정밀 재생 철학을 담은 NEON CELL 브랜드 아이덴티티와 ST1 조직 체계를 소개합니다.',
     links: [
-      { label: 'BI', href: '#/brand/bi', sub: '심볼 마크 · 컬러 팔레트 · 타이포그래피 가이드' },
-      { label: '조직도', href: '#/brand/organization', sub: 'ST1 · NEON CELL 조직 구성 안내' }
+      { label: 'BI', route: '/brand/bi', sub: '심볼 마크 · 컬러 팔레트 · 타이포그래피 가이드' },
+      { label: '조직도', route: '/brand/organization', sub: 'ST1 · NEON CELL 조직 구성 안내' }
     ]
   },
   {
@@ -101,10 +105,10 @@ const pillars = [
     accent: '#7B61FF',
     desc: '상위 1~5% 와튼젤리 엑소좀부터 병원급 스킨 리커버리, 멜라닌·Y존 이너케어 원천 포뮬러.',
     links: [
-      { label: '엑소좀 사이언스', href: '#/material/exosome', sub: '5.84×10⁸/mL 고순도 · 115.8nm 초균일 NTA 검증' },
-      { label: '아티셀 스킨 리커버리', href: '#/material/articel', sub: '줄기세포 배양액 100,000ppm 앰플 & 크림 듀오' },
-      { label: '더마핑크 멜라닌케어', href: '#/material/dermapink', sub: '단 3일 생기 변화 · 3단계 무통 멜라닌 리듬 케어' },
-      { label: '위너스템셀 · Y존 이너케어', href: '#/material/winer', sub: 'US FDA NDC 원료 · 특허 유산균 pH 4.3' }
+      { label: '엑소좀 사이언스', route: '/material/exosome', sub: '5.84×10⁸/mL 고순도 · 115.8nm 초균일 NTA 검증' },
+      { label: '아티셀 스킨 리커버리', route: '/material/articel', sub: '줄기세포 배양액 100,000ppm 앰플 & 크림 듀오' },
+      { label: '더마핑크 멜라닌케어', route: '/material/dermapink', sub: '단 3일 생기 변화 · 3단계 무통 멜라닌 리듬 케어' },
+      { label: '위너스템셀 · Y존 이너케어', route: '/material/winer', sub: 'US FDA NDC 원료 · 특허 유산균 pH 4.3' }
     ]
   },
   {
@@ -113,9 +117,9 @@ const pillars = [
     accent: '#FF4D8D',
     desc: '무바늘 정밀 약물 전달부터 뇌파 뉴로피드백, 요양급여 자동평형검사까지 검증된 메디컬 장비.',
     links: [
-      { label: '더셀젯', href: '#/device/celljet', sub: '무바늘 3mm+ 침투 · 1MHz 고주파 · 630nm LED' },
-      { label: '뉴로브레인', href: '#/device/neurobrain', sub: '95% 정확도 뇌파분석 · 원격 뉴로피드백 · AI 리포트' },
-      { label: '다이나믹 밸런스', href: '#/device/dynamic-balance', sub: '요양급여 FX731 자동평형검사 · 5-Mode 균형 분석' }
+      { label: '더셀젯', route: '/device/celljet', sub: '무바늘 3mm+ 침투 · 1MHz 고주파 · 630nm LED' },
+      { label: '뉴로브레인', route: '/device/neurobrain', sub: '95% 정확도 뇌파분석 · 원격 뉴로피드백 · AI 리포트' },
+      { label: '다이나믹 밸런스', route: '/device/dynamic-balance', sub: '요양급여 FX731 자동평형검사 · 5-Mode 균형 분석' }
     ]
   }
 ]
