@@ -144,22 +144,14 @@
 
           <div v-else class="success-panel">
             <div style="font-size: 2.2rem; color: var(--neon-cyan); margin-bottom: 10px;">✦</div>
-            <h4 style="font-size: 1.35rem; margin-bottom: 10px;">제안서 요청 메일이 발송되었습니다</h4>
-            <p style="font-size: 1rem; color: var(--text-secondary); margin-bottom: 16px;">
+            <h4 style="font-size: 1.35rem; margin-bottom: 10px;">제안서 요청 메일이 정상 발송되었습니다</h4>
+            <p style="font-size: 1rem; color: var(--text-secondary); margin-bottom: 20px;">
               <strong>{{ form.org }}</strong> ({{ form.name }}) 담당자님,
               선택하신 <strong>{{ form.interests.join(', ') || 'NEON CELL 토탈 솔루션' }}</strong> 문의 내역이
-              ST1 담당 메일(<strong>{{ recipientEmail }}</strong>)로 전송되었습니다.
+              ST1 담당 메일(<strong>{{ recipientEmail }}</strong>)로 정상 접수되었습니다.
+              입력하신 이메일(<strong>{{ form.email }}</strong>)로 빠르게 회신드리겠습니다.
             </p>
-            <div class="activation-note">
-              최초 1회 수신 시 <strong>{{ recipientEmail }}</strong> 메일함(또는 스팸함)에 도착한 FormSubmit
-              <strong>Activate Form</strong> 버튼을 한 번 클릭하셔야 이후 메일이 정상 수신됩니다.
-              <div style="margin-top: 8px;">
-                <a :href="mailtoHref" style="color: var(--neon-cyan); text-decoration: underline;">
-                  이메일 앱으로 직접 열기 ({{ recipientEmail }})
-                </a>
-              </div>
-            </div>
-            <button type="button" class="btn btn-secondary btn-sm" style="margin-top: 16px;" @click="resetForm">
+            <button type="button" class="btn btn-secondary btn-sm" @click="resetForm">
               추가 문의 작성하기
             </button>
           </div>

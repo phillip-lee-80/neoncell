@@ -1,5 +1,6 @@
 <template>
   <div class="home-view">
+    <HomeBannerSlider />
     <HeroSection />
 
     <!-- Concise 3-Pillar Architecture Gateway -->
@@ -83,6 +84,7 @@
 </template>
 
 <script setup>
+import HomeBannerSlider from './HomeBannerSlider.vue'
 import HeroSection from './HeroSection.vue'
 import { routeHref, assetUrl, navigate } from '../utils/router'
 

@@ -1,5 +1,6 @@
 export const PARTNER_RECIPIENT_EMAIL = 'loveforeun@gmail.com'
-export const FORMSUBMIT_FORM_URL = `https://formsubmit.co/${PARTNER_RECIPIENT_EMAIL}`
+const WEB3FORMS_API_URL = 'https://api.web3forms.com/submit'
+const WEB3FORMS_ACCESS_KEY = '6b578fdc-0e2f-4e3c-b74d-ebdbf8e91439'
 
 export function formatPhoneNumber(raw) {
   const digits = String(raw || '').replace(/\D/g, '')
@@ -45,60 +46,36 @@ export function buildMailtoHref(form) {
   return `mailto:${PARTNER_RECIPIENT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(bodyLines.join('\n'))}`
 }
 
-export function sendPartnerInquiry(form) {
-  return new Promise((resolve) => {
-    const iframeName = `neoncell_mail_${Date.now()}`
-    const iframe = document.createElement('iframe')
-    iframe.name = iframeName
-    iframe.style.display = 'none'
-    document.body.appendChild(iframe)
+export async function sendPartnerInquiry(form) {
+  const payload = {
+    access_key: WEB3FORMS_ACCESS_KEY,
+    subject: `[NEON CELL 파트너 상담] ${form.org} (${form.name})`,
+    from_name: 'NEON CELL 파트너 상담',
+    replyto: (form.email || '').trim(),
+    botcheck: Boolean(form.botcheck),
+    기관_상호명: form.org,
+    담당자_성함: form.name,
+    연락처: form.phone,
+    이메일: (form.email || '').trim(),
+    파트너_유형: form.type,
+    관심_분야: form.interests.join(', ') || 'NEON CELL 토탈 솔루션',
+    상세_문의_내용: form.message || '(내용 없음)',
+    접수_페이지: typeof window !== 'undefined' ? window.location.href : ''
+  }
 
-    const fields = {
-      _subject: `[NEON CELL 파트너 상담] ${form.org} (${form.name})`,
-      _template: 'table',
-      _captcha: 'false',
-      _honey: form.botcheck || '',
-      _replyto: (form.email || '').trim(),
-      기관_상호명: form.org,
-      담당자_성함: form.name,
-      연락처: form.phone,
-      회신_이메일: (form.email || '').trim(),
-      파트너_유형: form.type,
-      관심_분야: form.interests.join(', ') || 'NEON CELL 토탈 솔루션',
-      상세_문의_내용: form.message || '(내용 없음)',
-      접수_페이지: typeof window !== 'undefined' ? window.location.href : ''
-    }
-
-    const formEl = document.createElement('form')
-    formEl.action = FORMSUBMIT_FORM_URL
-    formEl.method = 'POST'
-    formEl.target = iframeName
-    formEl.style.display = 'none'
-
-    Object.entries(fields).forEach(([key, val]) => {
-      if (!val && key !== '_honey') return
-      const input = document.createElement('input')
-      input.type = 'hidden'
-      input.name = key
-      input.value = String(val)
-      formEl.appendChild(input)
-    })
-
-    document.body.appendChild(formEl)
-
-    let finished = false
-    const cleanupAndResolve = () => {
-      if (finished) return
-      finished = true
-      setTimeout(() => {
-        formEl.remove()
-        iframe.remove()
-      }, 600)
-      resolve({ ok: true })
-    }
-
-    iframe.addEventListener('load', cleanupAndResolve, { once: true })
-    setTimeout(cleanupAndResolve, 2500)
-    formEl.submit()
+  const res = await fetch(WEB3FORMS_API_URL, {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+      Accept: 'application/json'
+    },
+    body: JSON.stringify(payload)
   })
+
+  const data = await res.json().catch(() => ({}))
+  if (!res.ok || !data.success) {
+    throw new Error(data.message || 'MAIL_SEND_FAILED')
+  }
+
+  return data
 }
