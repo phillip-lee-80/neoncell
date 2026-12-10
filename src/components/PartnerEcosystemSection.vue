@@ -144,13 +144,7 @@
 
           <div v-else class="success-panel">
             <div style="font-size: 2.2rem; color: var(--neon-cyan); margin-bottom: 10px;">✦</div>
-            <h4 style="font-size: 1.35rem; margin-bottom: 10px;">제안서 요청 메일이 정상 발송되었습니다</h4>
-            <p style="font-size: 1rem; color: var(--text-secondary); margin-bottom: 20px;">
-              <strong>{{ form.org }}</strong> ({{ form.name }}) 담당자님,
-              선택하신 <strong>{{ form.interests.join(', ') || 'NEON CELL 토탈 솔루션' }}</strong> 문의 내역이
-              ST1 담당 메일(<strong>{{ recipientEmail }}</strong>)로 정상 접수되었습니다.
-              입력하신 이메일(<strong>{{ form.email }}</strong>)로 빠르게 회신드리겠습니다.
-            </p>
+            <h4 style="font-size: 1.35rem; margin-bottom: 20px;">제안서 요청 메일이 정상 발송되었습니다</h4>
             <button type="button" class="btn btn-secondary btn-sm" @click="resetForm">
               추가 문의 작성하기
             </button>
