@@ -1,10 +1,11 @@
 <template>
   <section class="banner-slider-section" aria-label="ST1 핵심 역량 배너 슬라이드">
-    <div
-      class="banner-slider"
-      @mouseenter="stopTimer"
-      @mouseleave="startTimer"
-    >
+    <div class="container">
+      <div
+        class="banner-slider"
+        @mouseenter="stopTimer"
+        @mouseleave="startTimer"
+      >
       <div
         v-for="(slide, idx) in slides"
         :key="slide.id"
@@ -48,6 +49,7 @@
         </div>
         <span class="banner-counter">0{{ current + 1 }} / 0{{ slides.length }}</span>
       </div>
+    </div>
     </div>
   </section>
 </template>
@@ -125,17 +127,19 @@ onUnmounted(stopTimer)
 
 <style scoped>
 .banner-slider-section {
-  padding-top: 76px;
+  padding: 96px 0 28px;
   background: #060b14;
-  border-bottom: 1px solid var(--border-subtle);
 }
 
 .banner-slider {
   position: relative;
   width: 100%;
-  aspect-ratio: 3 / 1;
-  min-height: 380px;
-  max-height: 580px;
+  max-width: 1050px;
+  margin: 0 auto;
+  aspect-ratio: 3 / 2;
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-card);
   overflow: hidden;
   background: #060b14;
 }
@@ -174,11 +178,12 @@ onUnmounted(stopTimer)
 .banner-overlay-inner {
   position: relative;
   z-index: 2;
+  padding: 0 56px;
 }
 
 .banner-copy {
-  max-width: 560px;
-  padding: 12px 16px 34px 0;
+  max-width: 440px;
+  padding: 12px 12px 34px 0;
 }
 
 .banner-eyebrow {
@@ -305,15 +310,22 @@ onUnmounted(stopTimer)
 }
 
 @media (max-width: 768px) {
+  .banner-slider-section {
+    padding: 84px 0 18px;
+  }
   .banner-slider {
-    aspect-ratio: auto;
-    min-height: 290px;
+    border-radius: var(--radius-md);
+    min-height: 300px;
   }
   .banner-mobile-scrim {
     background: linear-gradient(180deg, rgba(6, 11, 20, 0.78) 0%, rgba(6, 11, 20, 0.88) 100%);
   }
+  .banner-overlay-inner {
+    padding: 0 38px;
+  }
   .banner-copy {
-    padding: 20px 34px 44px;
+    max-width: 100%;
+    padding: 20px 0 46px;
   }
   .banner-arrow {
     width: 32px;
