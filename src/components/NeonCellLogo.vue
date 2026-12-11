@@ -6,7 +6,7 @@
       viewBox="0 0 64 64"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
-      aria-label="NEON CELL Symbol Mark"
+      aria-label="SUPER CELL Symbol Mark"
     >
       <defs>
         <linearGradient :id="`ncGrad-${uid}`" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
@@ -38,9 +38,9 @@
         stroke-linecap="round"
       />
 
-      <!-- Precision Jet Pulse & N-Diagonal Axis -->
+      <!-- Precision Jet Pulse & S-Core Axis -->
       <path
-        d="M25.5 40V24L38.5 40V24"
+        d="M37.5 25.5C36.2 24 34.2 23.5 31.8 23.5C28.4 23.5 26 25.2 26 27.6C26 30.2 28.6 31.2 32.2 32C35.8 32.8 38.2 34 38.2 36.8C38.2 39.4 35.6 41 32 41C29.4 41 27.3 40.2 25.8 38.6"
         :stroke="wordmarkColor"
         stroke-width="2.2"
         stroke-linecap="round"
@@ -60,7 +60,7 @@
 
     <div v-if="!iconOnly" class="nc-wordmark-wrap">
       <div class="nc-wordmark" :style="{ color: wordmarkColor, fontSize: `${Math.round(size * 0.44)}px` }">
-        NEON<span class="nc-cell-accent" :style="{ color: accentTextColor }">CELL</span>
+        SUPER<span class="nc-cell-accent" :style="{ color: accentTextColor }">CELL</span>
       </div>
       <div v-if="showSub" class="nc-sub" :style="{ color: subColor }">
         BY ST1 · BIO REGENERATION

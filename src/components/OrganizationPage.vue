@@ -7,10 +7,10 @@
           BRAND · ORGANIZATION
         </div>
         <h1 class="section-title">
-          ST1 · NEON CELL <span class="gradient-text">조직도</span>
+          ST1 · SUPER CELL <span class="gradient-text">조직도</span>
         </h1>
         <p class="section-desc">
-          주식회사 에스티원(ST1) 및 NEON CELL 사업본부 조직 구성 안내 페이지입니다.
+          주식회사 에스티원(ST1) 및 SUPER CELL 사업본부 조직 구성 안내 페이지입니다.
         </p>
       </div>
 

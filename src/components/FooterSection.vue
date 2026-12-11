@@ -3,11 +3,11 @@
     <div class="container">
       <div class="footer-grid">
         <div>
-          <a :href="routeHref('/')" aria-label="NEON CELL Home" @click.prevent="navigate('/')">
+          <a :href="routeHref('/')" aria-label="SUPER CELL Home" @click.prevent="navigate('/')">
             <NeonCellLogo variant="dark" :size="40" />
           </a>
           <p style="font-size: 0.88rem; color: var(--text-muted); margin-top: 16px; max-width: 340px; line-height: 1.7;">
-            NEON CELL은 세포배양 원천기술 기반 재생의료 기업 주식회사 에스티원(ST1)이 선보이는
+            SUPER CELL은 세포배양 원천기술 기반 재생의료 기업 주식회사 에스티원(ST1)이 선보이는
             차세대 재생 바이오 통합 브랜드입니다.
           </p>
         </div>
@@ -48,7 +48,7 @@
       </div>
 
       <div style="border-top: 1px solid var(--border-subtle); padding-top: 24px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; font-size: 0.8rem; color: var(--text-muted);">
-        <span>© 2026 ST1 INC. · NEON CELL. All rights reserved.</span>
+        <span>© 2026 ST1 INC. · SUPER CELL. All rights reserved.</span>
         <span>Regenerative Bio × AI-Driven Anti-Aging Platform</span>
       </div>
     </div>

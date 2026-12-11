@@ -31,14 +31,14 @@ export function formatPhoneNumber(raw) {
 }
 
 export function buildMailtoHref(form) {
-  const subject = `[NEON CELL 파트너 상담] ${form.org} (${form.name})`
+  const subject = `[SUPER CELL 파트너 상담] ${form.org} (${form.name})`
   const bodyLines = [
     `기관 / 상호명: ${form.org}`,
     `담당자 성함: ${form.name}`,
     `연락처: ${form.phone}`,
     `회신 이메일: ${form.email || ''}`,
     `파트너 유형: ${form.type}`,
-    `관심 분야: ${form.interests.join(', ') || 'NEON CELL 토탈 솔루션'}`,
+    `관심 분야: ${form.interests.join(', ') || 'SUPER CELL 토탈 솔루션'}`,
     '',
     '상세 문의 내용:',
     form.message || '(내용 없음)'
@@ -49,8 +49,8 @@ export function buildMailtoHref(form) {
 export async function sendPartnerInquiry(form) {
   const payload = {
     access_key: WEB3FORMS_ACCESS_KEY,
-    subject: `[NEON CELL 파트너 상담] ${form.org} (${form.name})`,
-    from_name: 'NEON CELL 파트너 상담',
+    subject: `[SUPER CELL 파트너 상담] ${form.org} (${form.name})`,
+    from_name: 'SUPER CELL 파트너 상담',
     replyto: (form.email || '').trim(),
     botcheck: Boolean(form.botcheck),
     기관_상호명: form.org,
@@ -58,7 +58,7 @@ export async function sendPartnerInquiry(form) {
     연락처: form.phone,
     이메일: (form.email || '').trim(),
     파트너_유형: form.type,
-    관심_분야: form.interests.join(', ') || 'NEON CELL 토탈 솔루션',
+    관심_분야: form.interests.join(', ') || 'SUPER CELL 토탈 솔루션',
     상세_문의_내용: form.message || '(내용 없음)',
     접수_페이지: typeof window !== 'undefined' ? window.location.href : ''
   }

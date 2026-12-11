@@ -144,7 +144,7 @@
               <th>구분</th>
               <th>수술 · 침습 시술</th>
               <th>기존 에어젯 / HIFU</th>
-              <th class="col-neon">NEON CELL × THE CELLJET</th>
+              <th class="col-neon">SUPER CELL × THE CELLJET</th>
             </tr>
           </thead>
           <tbody>
@@ -163,7 +163,7 @@
         <div v-for="row in cellJetComparison" :key="row.metric" class="glass-card compare-m-card">
           <div class="compare-m-title">{{ row.metric }}</div>
           <div class="compare-m-neon">
-            <span class="compare-m-badge">NEON CELL × THE CELLJET</span>
+            <span class="compare-m-badge">SUPER CELL × THE CELLJET</span>
             <div class="compare-m-neon-val">{{ row.neon }}</div>
           </div>
           <div class="compare-m-others">

@@ -7,10 +7,10 @@
           BRAND IDENTITY SYSTEM
         </div>
         <h2 class="section-title">
-          <span class="gradient-text">NEON CELL</span> 브랜드 아이덴티티
+          <span class="gradient-text">SUPER CELL</span> 브랜드 아이덴티티
         </h2>
         <p class="section-desc">
-          <strong>NEO(새로운 재생) · NEON(630nm 빛 에너지) · CELL(고순도 엑소좀)</strong>.<br />
+          <strong>SUPER(초격차 줄기세포·바이오 원천기술) · CELL(고순도 엑소좀 &amp; 정밀 재생)</strong>.<br />
           메디컬의 신뢰감과 미래적 바이오 감도를 하나로 통합한 ST1 공식 브랜드 시스템입니다.
         </p>
       </div>
@@ -81,7 +81,7 @@
             <div class="type-row">
               <div class="type-meta">DISPLAY / WORDMARK</div>
               <div style="font-family: var(--font-display); font-weight: 800; font-size: clamp(1.35rem, 3vw, 1.95rem); letter-spacing: 0.06em;">
-                Outfit · NEON CELL
+                Outfit · SUPER CELL
               </div>
             </div>
 

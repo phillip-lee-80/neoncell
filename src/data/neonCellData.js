@@ -65,7 +65,7 @@ export const exosomeBenchmarks = {
     higherIsBetter: true,
     insight: '선별된 상위 1~5% 엘리트 와튼젤리 줄기세포 유래 고농도 엑소좀 (타사 K 대비 2.9배)',
     items: [
-      { name: 'NEON CELL (CEN EV)', display: '5.84e+08', value: 5.84, max: 6.5, highlight: true },
+      { name: 'SUPER CELL (CEN EV)', display: '5.84e+08', value: 5.84, max: 6.5, highlight: true },
       { name: '타사 E Exosome', display: '5.26e+08', value: 5.26, max: 6.5, highlight: false },
       { name: '타사 K Exosome', display: '2.00e+08', value: 2.0, max: 6.5, highlight: false }
     ]
@@ -76,7 +76,7 @@ export const exosomeBenchmarks = {
     higherIsBetter: false,
     insight: '50~200nm 핵심 나노 구간에 정확히 안착한 115.8nm 초미세 입자로 높은 피부 침투율 구현',
     items: [
-      { name: 'NEON CELL (CEN EV)', display: '115.8 nm', value: 115.8, max: 320, highlight: true },
+      { name: 'SUPER CELL (CEN EV)', display: '115.8 nm', value: 115.8, max: 320, highlight: true },
       { name: '타사 K Exosome', display: '189.6 nm', value: 189.6, max: 320, highlight: false },
       { name: '타사 E Exosome', display: '302.2 nm', value: 302.2, max: 320, highlight: false }
     ]
@@ -87,7 +87,7 @@ export const exosomeBenchmarks = {
     higherIsBetter: false,
     insight: '중간값 106.5nm — 불순물 응집 없이 순수 나노 엑소좀 중심으로 정제됨을 입증',
     items: [
-      { name: 'NEON CELL (CEN EV)', display: '106.5 nm', value: 106.5, max: 260, highlight: true },
+      { name: 'SUPER CELL (CEN EV)', display: '106.5 nm', value: 106.5, max: 260, highlight: true },
       { name: '타사 K Exosome', display: '126.2 nm', value: 126.2, max: 260, highlight: false },
       { name: '타사 E Exosome', display: '235.4 nm', value: 235.4, max: 260, highlight: false }
     ]
@@ -98,7 +98,7 @@ export const exosomeBenchmarks = {
     higherIsBetter: false,
     insight: '편차 34.0nm의 압도적 균일도 — 타사 E(123.9nm) 대비 3.6배 정밀한 단일 피크 분포',
     items: [
-      { name: 'NEON CELL (CEN EV)', display: '34.0 nm', value: 34.0, max: 140, highlight: true },
+      { name: 'SUPER CELL (CEN EV)', display: '34.0 nm', value: 34.0, max: 140, highlight: true },
       { name: '타사 K Exosome', display: '89.9 nm', value: 89.9, max: 140, highlight: false },
       { name: '타사 E Exosome', display: '123.9 nm', value: 123.9, max: 140, highlight: false }
     ]
@@ -420,7 +420,7 @@ export const partnerSteps = [
   },
   {
     num: '02',
-    title: '2차 NEON CELL 재생 프로토콜',
+    title: '2차 SUPER CELL 재생 프로토콜',
     desc: '진단 결과에 맞춰 와튼젤리 고순도 엑소좀, 무바늘 더셀젯, 더마핑크 멜라닌케어, 위너스템셀 등 고부가가치 맞춤형 솔루션을 적용합니다.'
   },
   {

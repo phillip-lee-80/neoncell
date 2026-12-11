@@ -52,7 +52,7 @@
           <div style="font-family: var(--font-mono); font-size: 0.82rem; color: var(--neon-cyan); letter-spacing: 0.14em;">
             PARTNERSHIP &amp; DEMO REQUEST
           </div>
-          <h3 style="font-size: 1.5rem; margin: 6px 0 10px;">NEON CELL 도입 · 제휴 상담 신청</h3>
+          <h3 style="font-size: 1.5rem; margin: 6px 0 10px;">SUPER CELL 도입 · 제휴 상담 신청</h3>
           <p style="font-size: 0.98rem; color: var(--text-secondary); margin-bottom: 26px;">
             병·의원, 한방병원, 에스테틱 샵, 대리점 및 아카데미 문의를 남겨주시면
             ST1 전담 컨설턴트가 맞춤형 제안서와 데모 일정을 안내해 드립니다.
@@ -137,7 +137,7 @@
 
             <div class="form-field full" style="margin-top: 8px;">
               <button type="submit" class="btn btn-primary" style="width: 100%;" :disabled="isSending">
-                {{ isSending ? '전송 중입니다...' : 'NEON CELL 맞춤 제안서 요청하기' }}
+                {{ isSending ? '전송 중입니다...' : 'SUPER CELL 맞춤 제안서 요청하기' }}
               </button>
             </div>
           </form>

@@ -1,7 +1,7 @@
 <template>
   <header class="navbar" :class="{ scrolled: isScrolled || currentRoute !== '/' }">
     <div class="container nav-inner">
-      <a :href="routeHref('/')" aria-label="NEON CELL Home" @click.prevent="go('/')">
+      <a :href="routeHref('/')" aria-label="SUPER CELL Home" @click.prevent="go('/')">
         <NeonCellLogo variant="dark" :size="38" />
       </a>
 

@@ -9,7 +9,7 @@
         <div class="section-header center">
           <div class="eyebrow">
             <span class="eyebrow-dot"></span>
-            NEON CELL ARCHITECTURE
+            SUPER CELL ARCHITECTURE
           </div>
           <h2 class="section-title">
             브랜드·바이오 원료·정밀 디바이스<br />
@@ -95,10 +95,10 @@ const pillars = [
     code: '01 · BRAND',
     title: 'BRAND',
     accent: '#00F0D8',
-    desc: '빛과 세포의 정밀 재생 철학을 담은 NEON CELL 브랜드 아이덴티티와 ST1 조직 체계를 소개합니다.',
+    desc: '빛과 세포의 정밀 재생 철학을 담은 SUPER CELL 브랜드 아이덴티티와 ST1 조직 체계를 소개합니다.',
     links: [
       { label: 'BI', route: '/brand/bi', sub: '심볼 마크 · 컬러 팔레트 · 타이포그래피 가이드' },
-      { label: '조직도', route: '/brand/organization', sub: 'ST1 · NEON CELL 조직 구성 안내' }
+      { label: '조직도', route: '/brand/organization', sub: 'ST1 · SUPER CELL 조직 구성 안내' }
     ]
   },
   {
